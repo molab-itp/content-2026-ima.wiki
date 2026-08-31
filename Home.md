@@ -1,1 +1,12 @@
 Welcome to the content-2026-ima wiki!
+
+## Week 01 Homework
+
+- work on swift fundamentals
+- enter required links below
+- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/01_intro.md#homework-week01)
+
+**Week 01 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week01)
+- jht -- [week 1 playground](xxx)

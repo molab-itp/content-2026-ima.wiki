@@ -1,4 +1,2 @@
-i've used html, css, javascript, and a little bit of swift. 
-
-favorite mobile app is duolingo bc i love the gamified nature of it. 
-
+maggiesapplejuice -- [week1 hw](Link to your homework repo molab-2026-ima-nickname/week01)
+maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-2026-ima-jht/tree/main/Week01/MyPlayground.playground)

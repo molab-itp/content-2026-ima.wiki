@@ -1,6 +1,6 @@
 **lab01 (04/09/2026)**
 
-100 days of Swift UI - day1
+The Swift Programming Language - A Swift Tour (1 hour)
 
 **homework01 (11/09/2026)**
 

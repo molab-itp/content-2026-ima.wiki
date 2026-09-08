@@ -1,1 +1,1 @@
-Siksaka
+Siksaka [week 1 playground](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week01.playground/Pages)

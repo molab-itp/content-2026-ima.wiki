@@ -18,3 +18,4 @@ Welcome to the content-2026-ima wiki!
 - Johnny -- [week 1 playground](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week01)
 - ryan -- [week 1 playground](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week1/Week1-Playground.playground)
 - Amina -- [week 1 playground](https://github.com/am13870/molab-2026-ima-amina/blob/main/week01/MyPlayground1.playground/Pages/test%20playground.xcplaygroundpage/Contents.swift)
+- Silvia Zhou -- [week 1 playground](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week1random-pattern.playground)

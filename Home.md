@@ -23,3 +23,4 @@ Welcome to the content-2026-ima wiki!
 - Joyce Li- [week 01 playground](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week01)
 - Darmen - [week 01 playground]()
 - Mukhlisa -  ([week 1](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/swift/week1/MyPlayground.playground/Contents.swift))
+- Maggie -- [https://github.com/jht9629-nyu/molab-2026-ima-jht/tree/main/Week01/MyPlayground.playground]

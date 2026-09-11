@@ -1,1 +1,1 @@
-Manda
+https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week1/MyPlayground1.playground/Pages

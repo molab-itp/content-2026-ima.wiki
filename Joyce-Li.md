@@ -1,5 +1,5 @@
 ## Week 01 Progress
-* Resource: [[W3Schools Swift Strings](https://www.w3schools.com/swift/swift_strings.asp)](https://www.w3schools.com/swift/swift_strings.asp)
+* Resource: [W3Schools Swift Strings](https://www.w3schools.com/swift/swift_strings.asp)](https://www.w3schools.com/swift/swift_strings.asp)
 * Progress: Went over the Swift Basics section and parts of Swift Types and Functions, approximately equivalent to the topics from Days 1–7 of 100 Days of SwiftUI.
 * Time spent: 4 hours
 * Project:  [week 01 playground](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week01)

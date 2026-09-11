@@ -21,3 +21,4 @@ Welcome to the content-2026-ima wiki!
 - Silvia Zhou -- [week 1 playground](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week1random-pattern.playground)
 - oddhorse -- [week 1 playground](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week01/typing.playground)
 - Joyce Li- [week 01 playground](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week01)
+- Darmen - [week 01 playground]()

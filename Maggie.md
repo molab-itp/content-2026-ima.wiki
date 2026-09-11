@@ -1,2 +1,2 @@
-maggiesapplejuice -- [week1 hw](Link to your homework repo molab-2026-ima-nickname/week01)
+maggiesapplejuice -- [week1 hw](https://github.com/maggiesapplejuice/molar-2026-ima-maggiesapplejuice)
 maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-2026-ima-jht/tree/main/Week01/MyPlayground.playground)

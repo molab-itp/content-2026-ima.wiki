@@ -15,5 +15,3 @@ Welcome to the content-2026-ima wiki!
 - Claire -- [week 1 assignment](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week01/Week01Playground.playground)
 - lucastricanico -- [week 1 text art playground (Uruguay flag)](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week01/MyPlayground.playground)
 - M-Manda -- [week 1 playground](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week1/MyPlayground1.playground/Pages)
-
-## Week 02 Homework

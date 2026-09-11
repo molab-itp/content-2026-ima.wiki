@@ -22,4 +22,4 @@ Welcome to the content-2026-ima wiki!
 - oddhorse -- [week 1 playground](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week01/typing.playground)
 - Joyce Li- [week 01 playground](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week01)
 - Darmen - [week 01 playground]()
-- Mukhlisa - [week 01 playground] (https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/swift/week1/MyPlayground.playground/Contents.swift)
+- Mukhlisa -  ([week 1](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/swift/week1/MyPlayground.playground/Contents.swift))

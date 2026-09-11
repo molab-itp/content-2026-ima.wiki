@@ -12,4 +12,4 @@ Welcome to the content-2026-ima wiki!
 - jht -- [week 1 playground](https://github.com/jht9629-nyu/molab-2026-ima-jht/tree/main/Week01/MyPlayground.playground)
 - siksaka -- [week 1 playground](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week01.playground/Pages)
 - wl3512-lab -- [week 1 text art playground](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week01/MyPlayground.playground)
-- Claire -- [week 1 assignment](https://github.com/hungrykoala3/molab-2026-ima Claire/blob/main/Week01/Week01Playground.playground/Contents.swift)
+- Claire -- [week 1 assignment](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week01/Week01Playground.playground)

@@ -4,6 +4,7 @@ I’ve coded before, but Swift is new to me. I’m using A Swift Tour, starting 
 ## Fruit Machine
 I wanted to make a small game for the text-art assignment. This playground prints a slot machine and plays three rounds with random fruit symbols. A pair gets 3 points and three matching fruits get 10.
 The code is split into functions for spinning, checking matches, and drawing the machine. A loop runs the rounds and keeps the total score. The machine is drawn with text, so the button is just part of the picture.
+
 Playground: [link](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week01)
 
 ## This week’s notes

@@ -16,3 +16,4 @@ Welcome to the content-2026-ima wiki!
 - lucastricanico -- [week 1 text art playground (Uruguay flag)](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week01/MyPlayground.playground)
 - M-Manda -- [week 1 playground](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week1/MyPlayground1.playground/Pages)
 - Johnny -- [week 1 playground](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week01)
+- ryan -- [week 1 playground](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week1/Week1-Playground.playground)

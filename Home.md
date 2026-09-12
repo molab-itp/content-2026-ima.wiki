@@ -26,3 +26,4 @@ Welcome to the content-2026-ima wiki!
 - Maggie -- [week 01 Playground](https://github.com/maggiesapplejuice/molar-2026-ima-maggiesapplejuice)
 
 ## Week 02
+- Silvia Zhou -- [week 2 ascii](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)

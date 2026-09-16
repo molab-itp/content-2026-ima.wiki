@@ -7,6 +7,7 @@ Welcome to the content-2026-ima wiki!
 **Week 02 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week02)
+- Silvia Zhou -- [week 2 ascii](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)
 
 ## Week 01 Homework
 
@@ -32,6 +33,3 @@ Welcome to the content-2026-ima wiki!
 - Darmen - [week 01 playground](https://github.com/darveloff/mobile-app-class/blob/main/MyPlayground.playground/Contents.swift)
 - Mukhlisa - [week 1](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/swift/week1/MyPlayground.playground/Contents.swift)
 - Maggie -- [week 01 Playground](https://github.com/maggiesapplejuice/molar-2026-ima-maggiesapplejuice)
-
-## Week 02
-- Silvia Zhou -- [week 2 ascii](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)

@@ -1,5 +1,9 @@
 Welcome to the content-2026-ima wiki!
 
+## Week 02 Homework
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week02)
+
 ## Week 01 Homework
 
 - work on swift fundamentals

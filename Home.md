@@ -2,6 +2,10 @@ Welcome to the content-2026-ima wiki!
 
 ## Week 02 Homework
 
+- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/02_swift.md#homework-week02)
+
+**Week 02 Homework Links**
+
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week02)
 
 ## Week 01 Homework

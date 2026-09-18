@@ -8,6 +8,7 @@ Welcome to the content-2026-ima wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week02)
 - Silvia Zhou -- [week 2 ascii](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)
+- oddhorse -- [week 2](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week02)
 
 ## Week 01 Homework
 

@@ -18,6 +18,7 @@ Chapters: A Swift Tour -> The Functions
 
 Total hours: 9
 
+
 **homework01 (11/09/2026)**
 
 week 1 playground -- [text art inspired by Dmitriy Prigov's poetry](https://github.com/am13870/molab-2026-ima-amina/blob/main/week01/MyPlayground1.playground/Pages/test%20playground.xcplaygroundpage/Contents.swift)
@@ -44,6 +45,7 @@ Chapters: Closures -> Inheritance
 | 7 | Inheritance | 1 | none |
 
 Total hours: 9
+
 
 **homework02 (18/09/2026)**
 

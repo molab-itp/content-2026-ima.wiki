@@ -17,6 +17,7 @@ Welcome to the content-2026-ima wiki!
 - siksaka -- [week 2](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week01.playground/Pages/HomeworkWeek2.xcplaygroundpage)
 - Claire -- [week 2 assignment](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week02/Week02Playground.playground)
 - Manda -- [week 2](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week02)
+- lucastricanico -- [week 2 ascii art playground (sun + mate)](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week02/AsciiArt.playground)
 
 
 ## Week 01 Homework

@@ -7,14 +7,14 @@ Chapters: A Swift Tour -> The Functions
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
 | 1 | A Swift Tour | 2 | none |
-| 2 | The Basics |  | none |
-| 3 | Basic Operators |  | none |
-| 4 | Strings and Characters |  | none |
-| 5 | Collection Types |  | none |
-| 6 | Control FLow |  | none |
-| 7 | Functions |  | none |
+| 2 | The Basics | 2 | none |
+| 3 | Basic Operators | 1 | none |
+| 4 | Strings and Characters | 1 | none |
+| 5 | Collection Types | 1 | none |
+| 6 | Control FLow | 1 | none |
+| 7 | Functions | 1 | none |
 
-Total hours: 
+Total hours: 9
 
 **homework01 (11/09/2026)**
 
@@ -27,14 +27,14 @@ Chapters: Closures -> Inheritance
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
 | 1 | Closures | 2 | none |
-| 2 | Enumerations |  | none |
-| 3 | Structures and Classes |  | none |
-| 4 | Properties |  | none |
-| 5 | Methods |  | none |
-| 6 | Subscripts |  | none |
-| 7 | Inheritance |  | none |
+| 2 | Enumerations | 1 | none |
+| 3 | Structures and Classes | 2 | none |
+| 4 | Properties | 1 | none |
+| 5 | Methods | 1 | none |
+| 6 | Subscripts | 1 | none |
+| 7 | Inheritance | 1 | none |
 
-Total hours: 
+Total hours: 9
 
 **homework02 (18/09/2026)**
 

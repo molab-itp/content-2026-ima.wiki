@@ -22,6 +22,9 @@ Total hours: 9
 
 week 1 playground -- [text art inspired by Dmitriy Prigov's poetry](https://github.com/am13870/molab-2026-ima-amina/blob/main/week01/MyPlayground1.playground/Pages/test%20playground.xcplaygroundpage/Contents.swift)
 
+* I tried to work with the shape of text, inspired by Dmitriy Prigov’s [visual poems.](https://www.xibtmagazine.com/2018/10/dmitri-prigov-riding-by-bike-on-the-edge-of-the-abyss/) Coming up with indent logic for the rhombus was the most challenging part.
+
+* I would want to explore more shapes and effects further, potentially adding some randomness to the way the shape is generated.
 
 
 # week 02
@@ -45,4 +48,8 @@ Total hours: 9
 **homework02 (18/09/2026)**
 
 week 2 playground -- [ascii character monologue](https://github.com/am13870/molab-2026-ima-amina/blob/main/week02/MyPlayground2.playground/Pages/homework_week02.xcplaygroundpage/Contents.swift)
+
+* I have created the face myself in a separate text editor first, then imported it to Xcode and worked on adding the bubble.
+* The trickiest part was to combine the head illustration and the text bubble line by line, so that nothing shifts.
+
 

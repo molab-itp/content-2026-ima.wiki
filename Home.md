@@ -19,6 +19,7 @@ Welcome to the content-2026-ima wiki!
 - Manda -- [week 2](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week02)
 - lucastricanico -- [week 2 ascii art playground (sun + mate)](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week02/AsciiArt.playground)
 - Mukhlisa -- [week 2](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/commit/40a49ec60a7c94f0de844310275be05ae8b007ad#diff-a3571e094a710bb21c1a490eb1431f21fee502e892e51c309cd472a71dc7fdeb)
+- Joyce Li -- [Week 2](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2002%20UIRender)
 
 
 ## Week 01 Homework

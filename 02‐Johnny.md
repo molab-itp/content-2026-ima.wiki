@@ -7,7 +7,7 @@ The code is split into functions for spinning, checking matches, and drawing the
 
 Playground: [link](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week01)
 
-## This week’s notes
+## Notes
 - Time spent: 5hr
 - What I covered: I focused on Simple Values, Control Flow, and basic functions. Haven’t covered closures yet.
 - Swift syntax I’m focusing on: `let` and `var`, array types, ranges, and function argument labels.

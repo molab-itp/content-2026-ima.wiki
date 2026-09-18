@@ -37,14 +37,14 @@ Chapters: Closures -> Inheritance
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
 | 1 | Closures | 2 | none |
-| 2 | Enumerations | 1 | none |
+| 2 | Enumerations | 2 | none |
 | 3 | Structures and Classes | 2 | none |
 | 4 | Properties | 1 | none |
 | 5 | Methods | 1 | none |
 | 6 | Subscripts | 1 | none |
 | 7 | Inheritance | 1 | none |
 
-Total hours: 9
+Total hours: 10
 
 
 **homework02 (18/09/2026)**

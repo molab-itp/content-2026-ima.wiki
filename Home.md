@@ -15,6 +15,7 @@ Welcome to the content-2026-ima wiki!
 - maggiesapplejuice -- [week 2](https://github.com/maggiesapplejuice/molar-2026-ima-maggiesapplejuice/tree/main/week2.playground)
 - Johnny -- [Week 2 ascii](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week02/Fruits.playground)
 - siksaka -- [week 2](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week01.playground/Pages/HomeworkWeek2.xcplaygroundpage)
+- Claire -- [week 2 assignment] (https://github.com/hungrykoala3/molab-2026-ima Claire/blob/main/Week02/Week02Playground.playground/Contents.swift)
 
 
 ## Week 01 Homework

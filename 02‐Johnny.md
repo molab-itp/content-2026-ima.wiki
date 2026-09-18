@@ -35,6 +35,6 @@ Playground: [link](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/
 - Time spent: 4 hr
 - What I covered: Reading resource files, splitting strings into arrays, and combining text with loops.
 - Swift syntax I’m focusing on: `for`, `if`, `.count`, `.split(separator:)`, and `String(repeating:count:)`.
-- Changes I tried: Displaying the fruits separately, then arranging them together on a table. I also used some sample ascii paint as reference [[reference drawing](https://ascii.co.uk/art/banana)](https://ascii.co.uk/art/banana).
+- Changes I tried: Displaying the fruits separately, then arranging them together on a table. I also used some sample ascii paint as reference [reference drawing](https://ascii.co.uk/art/banana).
 
 One thing I’d like to try next is letting the user choose which fruits appear on the table.

@@ -12,6 +12,8 @@ Welcome to the content-2026-ima wiki!
 - Amina -- [week 2 playground](https://github.com/am13870/molab-2026-ima-amina/blob/main/week02/MyPlayground2.playground/Pages/homework_week02.xcplaygroundpage/Contents.swift)
 - lucy -- [week 2](https://github.com/wl3512-lab/Swift-Sparkle)
 - ryan -- [week 2](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week2.playground)
+- maggiesapplejuice -- [week 2](https://github.com/maggiesapplejuice/molab-2026-ima-jrhan/tree/main/week2.playground)
+
 
 ## Week 01 Homework
 

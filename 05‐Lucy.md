@@ -27,3 +27,6 @@ Total hours:
 — variables, for-loops and functions; sine-wave shading, a triangle, and a random band.
 
 Issues / errors:
+
+## Week 02
+

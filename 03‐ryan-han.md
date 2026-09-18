@@ -9,3 +9,10 @@ On the first week, I spent approximately 25-30 minutes per day. I've learned all
 ### PART TWO: Patterns generator
 
 link: https://github.com/jiruiryanhan/molab-2026-ima-jrhan/blob/main/week1/Week1-Playground.playground/Contents.swift
+
+## WEEK 2:
+
+Documentations of learning
+
+this week i went through the day 8–14 swift tutorials, learning more about functions, closures, structs, classes and optionals. some parts feels similar to JavaScript, but protocols and optionals are still a bit confusing for me. i also made a random color grid in playground, it helped me practice loops and using random values.
+

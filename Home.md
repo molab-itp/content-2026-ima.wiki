@@ -10,7 +10,7 @@ Welcome to the content-2026-ima wiki!
 - Silvia Zhou -- [week 2 ascii](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)
 - oddhorse -- [week 2](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week02)
 - Amina -- [week 2 playground](https://github.com/am13870/molab-2026-ima-amina/blob/main/week02/MyPlayground2.playground/Pages/homework_week02.xcplaygroundpage/Contents.swift)
-- lucy -- [week 2] (https://github.com/wl3512-lab/Swift-Sparkle)
+- lucy -- [week 2](https://github.com/wl3512-lab/Swift-Sparkle)
 
 ## Week 01 Homework
 

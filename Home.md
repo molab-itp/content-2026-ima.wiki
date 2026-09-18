@@ -13,6 +13,7 @@ Welcome to the content-2026-ima wiki!
 - lucy -- [week 2](https://github.com/wl3512-lab/Swift-Sparkle)
 - ryan -- [week 2](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week2.playground)
 - maggiesapplejuice -- [week 2](https://github.com/maggiesapplejuice/molar-2026-ima-maggiesapplejuice/tree/main/week2.playground)
+- Johnny -- [Week 2 ascii](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week02/Fruits.playground)
 
 
 ## Week 01 Homework

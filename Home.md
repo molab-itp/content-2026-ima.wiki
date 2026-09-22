@@ -3,6 +3,7 @@ Welcome to the content-2026-ima wiki!
 ## Week 03 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/03_swiftui.md#homework-week03)
+- Silvia -- [Week2](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week03-hw)
 
 **Week 03 Homework Links**
 

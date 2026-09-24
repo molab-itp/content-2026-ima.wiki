@@ -9,6 +9,19 @@ classwork repo: [molab-2026-ima-wl3512-lab](https://github.com/wl3512-lab/molab-
 
 **Final project concept (early):** a phone-only gym logger you can run one-handed between sets, offline in a basement weight room. Might rebuild a web version I already have as a native SwiftUI app so I can use haptics and the rest timer properly.
 
+## Weekly practice tracker
+
+Running summary of Swift practice and what shipped each week. Hours are practice only (100 Days of SwiftUI, TRY exercises, Unwrap); the project column is the graded homework.
+
+| Week | Swift practice | Hrs | Project | Status |
+| --- | --- | --- | --- | --- |
+| 01 | 100 Days, Days 1–7 (fundamentals) | 6.5 | [Text art playground](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week01/MyPlayground.playground) | Submitted |
+| 02 | 100 Days, Days 8–14 (closures, structs, protocols, optionals) | 7.5 | [UIRender image playground](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week02) | Submitted |
+| 03 | Unwrap review + TRY exercises + Days 15–16 (first SwiftUI) | 4.5 | [Canvas-Explore, multi-view](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/week03/homework-week3) | Submitted late |
+| 04 | Days 17–19 (WeSplit finish, Guess the Flag) — planned | — | Time / audio app, 2+ pages — not started | In progress |
+
+Running total: 18.5 hours of fundamentals practice. Days 1–16 of 100 Days of SwiftUI complete.
+
 ## How I'm approaching Swift fundamentals
 
 I picked option 2, [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui), Days 1–14, because each day is about an hour and ends in a checkpoint I can't fake. I do the day's videos in a playground with the video paused, retype every example instead of copying, then do the checkpoint on paper first. When I hit an error I paste the exact message into a `// ERROR:` comment above the line so I can find it again for this page.
@@ -89,10 +102,37 @@ Did the first block of `TRY:` exercises in [00-molab-2026-jht](https://github.co
 | What | Hours | Notes |
 | --- | --- | --- |
 | Unwrap app, Swift fundamentals review | 1.0 | Scored worst on closures and optionals, which matches Days 9 and 14 above. Redid both. |
-| Days 15–16 of 100 Days (Swift review day + first SwiftUI project, WeSplit) | 2.0 | First real SwiftUI: `@State`, `Form`, `NavigationStack`, `Picker`. The `some View` return type and the trailing-closure `body` are Day 9 and Day 13 showing up again. |
-| Week 03 project: multi-view SwiftUI app with a random-element image, based on [03-Canvas-Explore](https://github.com/molab-itp/03-Canvas-Explore) | in progress | Plan: a `Canvas` view drawing a 10print-style maze from an array of random `Bool`s, a second view that changes cell size and palette with sliders, a tab bar between them. Link goes in `Week03/` and on the home page when done. |
+| In-class counter app | 0.5 | First `@State`: a count, two buttons, and an SF Symbol that swaps on `count == 0`. Small, but it is the first time the view redrew because a value changed rather than because I told it to. |
+| Days 15–16 of 100 Days (Swift review day + WeSplit) | 2.0 | First real SwiftUI: `@State`, `Form`, `NavigationStack`, `Picker`. The `some View` return type and the trailing-closure `body` are Day 9 and Day 13 showing up again. |
+
+**Part 2 — multi-view Canvas app**
+
+[week03/homework-week3](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/week03/homework-week3) — built on [03-Canvas-Explore](https://github.com/molab-itp/03-Canvas-Explore). A `TabView` with four screens:
+
+- **10 Print** — the whole grid of random diagonals generated up front into a 2D `[[TenPrintCell]]`, then drawn in one `Canvas` pass. Model and rendering kept separate on purpose.
+- **Circles** — 80 circles, each with random centre, radius, colour and opacity, held in an array of `CircleSpec` and redrawn by a Regenerate button.
+- **Animated** — the same 10PRINT idea driven forward one slash per `TimelineView` tick, then cleared and restarted.
+- **Shapes** — the starter view, kept as a fourth tab.
+
+Issues / errors:
+
+- Answered my own question from last week: the `Canvas` closure runs on every redraw, so anything random generated *inside* it reshuffles constantly. Storing the array in `@State` and only regenerating on `onAppear` or a button press is what makes the image hold still.
+- `Canvas` has no size until it is laid out, so the grid maths ran against zero. Wrapping it in `GeometryReader` and capturing `geo.size` in `onAppear` fixed it.
+- Grid coordinates to canvas points: `x = col * cellSize`, not `col * ncols`. Off by a whole grid the first time.
+- `build/` ended up inside the project folder and nearly got committed. It is already in `.gitignore`; I had added the folder before that line existed.
+
+Submitted late — the app was finished on my laptop on the 21st but I did not push it until the 24th.
+
+## Week 04
+
+**Assignment:** a SwiftUI app of my own using time and/or audio playback, at least two pages. [Details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/04_swiftui.md#homework-week04)
+
+**Plan:** a rest timer, taken out of the gym app I keep describing as a final project. Page one is the timer itself (a ring that drains, a short tone when it ends); page two is the set of presets you pick from and edit. That gives me `TimelineView` again from Week 03, plus `AVAudioPlayer` and the background-audio question, and it is a piece of the final project rather than a throwaway.
+
+Practice: Days 17–19 of 100 Days (finish WeSplit, Guess the Flag) for `@State` in lists and navigation between pages.
 
 Questions for class:
 
-- When a `Canvas` redraws on a `@State` change, does the closure run again with new random values? Do I need to store the random array in state so it does not reshuffle on every redraw?
-- Is `Double` vs `CGFloat` something I should care about, or ignore it?
+- Does a `Timer` keep firing when the app goes to the background, or do I need to record the end time and recompute on return?
+- For a short end-of-rest sound, is `AVAudioPlayer` the right tool or is there something lighter for one-shot system sounds?
+- `Double` vs `CGFloat`: still unsure whether this matters in SwiftUI or whether I can ignore it.

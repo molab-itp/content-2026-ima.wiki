@@ -7,6 +7,7 @@ Welcome to the content-2026-ima wiki!
 **Week 03 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week03)
+- lucy -- [week 3 Canvas-Explore, multi-view](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/week03/homework-week3)
 - Silvia -- [Week3](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week03-hw)
 
 ## Week 02 Homework

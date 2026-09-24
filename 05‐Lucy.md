@@ -17,8 +17,7 @@ Running summary of Swift practice and what shipped each week. Hours are practice
 | --- | --- | --- | --- | --- |
 | 01 | 100 Days, Days 1–7 (fundamentals) | 6.5 | [Text art playground](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week01/MyPlayground.playground) | Submitted |
 | 02 | 100 Days, Days 8–14 (closures, structs, protocols, optionals) | 7.5 | [UIRender image playground](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week02) | Submitted |
-| 03 | Unwrap review + TRY exercises + Days 15–16 (first SwiftUI) | 4.5 | [Canvas-Explore, multi-view](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/week03/homework-week3) | Submitted late |
-| 04 | Days 17–19 (WeSplit finish, Guess the Flag) — planned | — | Time / audio app, 2+ pages — not started | In progress |
+| 03 | Unwrap review + TRY exercises + Days 15–16 (first SwiftUI) | 4.5 | [Canvas-Explore, multi-view](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/week03/homework-week3) | Submitted |
 
 Running total: 18.5 hours of fundamentals practice. Days 1–16 of 100 Days of SwiftUI complete.
 
@@ -121,18 +120,7 @@ Issues / errors:
 - Grid coordinates to canvas points: `x = col * cellSize`, not `col * ncols`. Off by a whole grid the first time.
 - `build/` ended up inside the project folder and nearly got committed. It is already in `.gitignore`; I had added the folder before that line existed.
 
-Submitted late — the app was finished on my laptop on the 21st but I did not push it until the 24th.
-
-## Week 04
-
-**Assignment:** a SwiftUI app of my own using time and/or audio playback, at least two pages. [Details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/04_swiftui.md#homework-week04)
-
-**Plan:** a rest timer, taken out of the gym app I keep describing as a final project. Page one is the timer itself (a ring that drains, a short tone when it ends); page two is the set of presets you pick from and edit. That gives me `TimelineView` again from Week 03, plus `AVAudioPlayer` and the background-audio question, and it is a piece of the final project rather than a throwaway.
-
-Practice: Days 17–19 of 100 Days (finish WeSplit, Guess the Flag) for `@State` in lists and navigation between pages.
-
 Questions for class:
 
-- Does a `Timer` keep firing when the app goes to the background, or do I need to record the end time and recompute on return?
-- For a short end-of-rest sound, is `AVAudioPlayer` the right tool or is there something lighter for one-shot system sounds?
+- Does the `Canvas` closure rerun on every redraw? I think the answer is yes, which is why the random array has to live in `@State`, but I want to hear it said.
 - `Double` vs `CGFloat`: still unsure whether this matters in SwiftUI or whether I can ignore it.

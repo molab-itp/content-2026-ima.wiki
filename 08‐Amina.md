@@ -62,19 +62,19 @@ week 2 playground -- [ascii character monologue](https://github.com/am13870/mola
 
 **practice03**
 
-"Hacking with IOS: SwiftUI Edition"
+"SwiftUI by Example"
 
-Chapters: Project 1: WeSplit
+Chapters: Building a Complete Project
 
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
-| 1 | WeSplit: Introduction | 1 | none |
-| 2 | Understanding the basic structure of a SwiftUI app | 1 | none |
-| 3 | Creating a form, Adding navigation bar | 1 | none |
-| 4 | Modifying program state | 1 | none |
-| 5 | Binding state to UI control | 1 | none |
-| 6 | Creating views in a loop | 1 | none |
-| 7 | Reading text from the user with TextField | 1 | none |
+| 1 | SwiftUI tutorial, Building a menu using list| 1 | none |
+| 2 | Composing views to create a list row | 1 | none |
+| 3 | Polishing designs with fonts and colours | 1 | none |
+| 4 | Displaying a detail screen with NavigationLink | 1 | none |
+| 5 | Observable objects, environment objects, and @Publsihed | 1 | none |
+| 6 | Adding items to an order with @EnvironmentObject | 1 | none |
+| 7 | Adding TabView and tabItem() | 1 | none |
 
 Total hours: 7
 

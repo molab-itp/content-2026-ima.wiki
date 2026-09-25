@@ -19,3 +19,15 @@ time spent: 5 hours
 project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/weeek2%20copy.playground
 
 issues: i ran into a problem where i could not upload my work on github which was solved after realizing tahat i was saving it as a repository
+
+# week 3
+
+resource: https://www.hackingwithswift.com/quick-start/swiftui
+
+progress: watched video lessons about animation
+
+time spent: 5 hours
+
+project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%203/week%203/week%203/ContentView.swift
+
+issues: it was pretty confusing to figure out how to make the circles appear randomly and give them direction. I watched a YouTube video in Noah Does Coding channel where he was creating infinite circles which gave me inspiration and direction of what to do next. I tried recreating what he did but it was more challenging than I expected and I stuck to my initial idea of circles appearing from one point and going different ways

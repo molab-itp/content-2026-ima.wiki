@@ -12,7 +12,7 @@ Welcome to the content-2026-ima wiki!
 - lucastricanico -- [week 3 random grid art, multi-view](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week03/RandomArt)
 - siksaka - [week 3](https://github.com/siksakas/molab-ima-2026/tree/main/molab-ima-2026)
 - Manda - [week 3](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week3)
-- Maggie - [week 3](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week3)
+- Maggie - [week 3](https://github.com/maggiesapplejuice/molar-2026-ima-maggiesapplejuice/tree/main/week%203)
 - ryan - [week 3](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week3-demo)
 
 ## Week 02 Homework

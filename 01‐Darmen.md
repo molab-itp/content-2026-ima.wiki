@@ -10,3 +10,6 @@ encountered issues. emojis are two characters wide, spaces are one - my shapes c
 
 https://docs.swift.org/swift-book/documentation/the-swift-programming-language/functions - on this website did everything till "Functions". It is a bit different from Python, but kind of similar still.
 
+# Week 3
+random pattern using / and \ slashes. https://github.com/darveloff/mobile-app-class/tree/main/week03/week3app
+

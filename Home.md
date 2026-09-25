@@ -15,6 +15,7 @@ Welcome to the content-2026-ima wiki!
 - Maggie - [week 3](https://github.com/maggiesapplejuice/molar-2026-ima-maggiesapplejuice/tree/main/week%203)
 - ryan - [week 3](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week3-demo)
 - Johnny - [Week 03](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week03)
+- Joyce - [Week 03](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2003%20multi%20View/ima-week03-HW)
 
 ## Week 02 Homework
 

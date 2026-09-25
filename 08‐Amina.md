@@ -13,11 +13,12 @@ Chapters: A Swift Tour -> The Functions
 | 3 | Basic Operators | 1 | none |
 | 4 | Strings and Characters | 1 | none |
 | 5 | Collection Types | 1 | none |
-| 6 | Control FLow | 1 | none |
+| 6 | Control Flow | 1 | none |
 | 7 | Functions | 1 | none |
 
 Total hours: 9
 
+Reflection: I did not run into any errors during these sessions and was able to complete most of the short experiments. I did have difficulties understanding how the type specification works in some cases (e.g. "let explicitDouble: Double = 70"), but I tried converting a few values into different types and it makes sense now.
 
 **homework01 (11/09/2026)**
 
@@ -45,6 +46,8 @@ Chapters: Closures -> Inheritance
 | 7 | Inheritance | 1 | none |
 
 Total hours: 10
+
+Reflection:
 
 
 **homework02 (18/09/2026)**

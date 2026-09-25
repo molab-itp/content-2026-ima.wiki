@@ -51,3 +51,26 @@ Total hours: 16
 — loads two ascii pictures (a sun and a mate cup) from the playground's Resources folder, prints each one, then combines them side by side by padding each line of the sun art out to a fixed width and appending the matching mate line.
 
 Issues / errors: none
+
+## Week 03
+
+**Part 1 — Swift fundamentals & starting SwiftUI**
+
+100 Days of SwiftUI (https://www.hackingwithswift.com/100/swiftui), Days 16-18 — going with the "Hacking" path for the SwiftUI tutorials.
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 16 | Starting SwiftUI - Project 1 (We Split), part one | 2 | none |
+| 17 | Project 1 (We Split), part two | 2 | none |
+| 18 | Project 1 (We Split), part three | 2 | none |
+
+Total hours: 6
+
+**Part 2 — Multi-view SwiftUI app: random grid art**
+
+[Week03/RandomArt](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week03/RandomArt)
+— a TabView app with two screens: About (explains the project) and Art. The Art screen uses TimelineView + Canvas to fill a grid over time, one cell per frame, where each cell picks a random shape (slash, backslash, or dot) and a random color from an array — same idea as the 10print maze from class (03-Canvas-Explore), with an extra random choice and a Uruguay-flag-ish palette (sky blue, white, sun yellow/orange, mate green). Built and run in the iOS Simulator.
+
+Issues / errors: none
+
+Questions: none

@@ -17,6 +17,7 @@ Welcome to the content-2026-ima wiki!
 - Johnny - [Week 03](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week03)
 - Joyce - [Week 03](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2003%20multi%20View/ima-week03-HW)
 - Mukhlisa [week 3](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%203/week%203/week%203/ContentView.swift)
+- Darmen [week03] (https://github.com/darveloff/mobile-app-class/tree/main/week03/week3app)
 
 ## Week 02 Homework
 
@@ -25,6 +26,7 @@ Welcome to the content-2026-ima wiki!
 **Week 02 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week02)
+- Darmen -- [week02(https://github.com/darveloff/mobile-app-class/blob/main/week02/MyPlayground.playground/Contents.swift)
 - Silvia Zhou -- [week 2 ascii](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)
 - oddhorse -- [week 2](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week02)
 - Amina -- [week 2 playground](https://github.com/am13870/molab-2026-ima-amina/blob/main/week02/MyPlayground2.playground/Pages/homework_week02.xcplaygroundpage/Contents.swift)

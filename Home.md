@@ -18,6 +18,7 @@ Welcome to the content-2026-ima wiki!
 - Joyce - [Week 03](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2003%20multi%20View/ima-week03-HW)
 - Mukhlisa [week 3](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%203/week%203/week%203/ContentView.swift)
 - Darmen [week03](https://github.com/darveloff/mobile-app-class/tree/main/week03/week3app)
+- Amina [week03](https://github.com/am13870/molab-2026-ima-amina/tree/main/week03/homework_week03/homework_week03)
 
 ## Week 02 Homework
 

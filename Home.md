@@ -20,6 +20,7 @@ Welcome to the content-2026-ima wiki!
 - Darmen [week03](https://github.com/darveloff/mobile-app-class/tree/main/week03/week3app)
 - Amina [week03](https://github.com/am13870/molab-2026-ima-amina/tree/main/week03/homework_week03/homework_week03)
 - Claire [week03](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week03/Week03/Week03)
+- john [week 3](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week03)
 
 ## Week 02 Homework
 

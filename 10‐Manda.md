@@ -6,3 +6,10 @@ https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week1/MyPlayground1.p
 Did 100 days Swift from 7 to 14.
 I made a dino game animation. It prints out new frames every second. I the each individual items separately, and printed them next to each other. Each line is the first line of each item, then the second line of each item and so on working like a printer. The cactuses and birds show up randomly and they pass by one by one giving the illusion of dino walking. Dino jumps up and down on every frame. On odd frames it jumps down, and on even frames it jumps up.
 https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week02
+
+# Week 3
+Did 100 days Swift 16, 17, 18. Made the WeSplit app. I think it's actually very useful to have it on my phone. Plus, I can brag about it to my friends when we have a dinner together.
+
+Completed two challenges from Grid Playground from the [00-molab-2026-jht](https://github.com/molab-itp/00-molab-2026-jht). I made a checkerboard and changed [[String]] to [String].
+
+Made 2 10print images. One has \\ / pattern and the other one has - | pattern. The slider adjusts the thickness and the "Again" button redraws the picture. Canvas10print is based on https://github.com/molab-itp/03-Canvas-Explore and the sider was from Page7 of https://github.com/molab-itp/03-ImageUiDemo-1-symbols

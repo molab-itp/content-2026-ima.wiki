@@ -69,7 +69,7 @@ Total hours: 6
 **Part 2 — Multi-view SwiftUI app: random grid art**
 
 [Week03/RandomArt](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week03/RandomArt)
-— a TabView app with two screens: About (explains the project) and Art. The Art screen uses TimelineView + Canvas to fill a grid over time, one cell per frame, where each cell picks a random shape (slash, backslash, or dot) and a random color from an array — same idea as the 10print maze from class (03-Canvas-Explore), with an extra random choice and a Uruguay-flag-ish palette (sky blue, white, sun yellow/orange, mate green). Built and run in the iOS Simulator.
+— a TabView app with two screens: About and Art. The Art screen uses TimelineView + Canvas to fill a grid over time, one cell per frame, where each cell picks a random shape (slash, backslash, or dot) and a random color from an array — same idea as the 10print maze from class (03-Canvas-Explore), with an extra random shape choice on top of the color randomization. Built and run in the iOS Simulator.
 
 Issues / errors: none
 

@@ -80,6 +80,6 @@ Total hours: 7
 
 Reflection: 
 
-**homework02 (25/09/2026)**
+**homework03 (25/09/2026)**
 
 week 3 app -- [random grid art]

@@ -13,7 +13,7 @@ Welcome to the content-2026-ima wiki!
 - siksaka - [week 3](https://github.com/siksakas/molab-ima-2026/tree/main/molab-ima-2026)
 - Manda - [week 3](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week3)
 - Maggie - [week 3](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week3)
-
+- ryan - [week 3](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week3-demo)
 
 ## Week 02 Homework
 

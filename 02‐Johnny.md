@@ -38,3 +38,12 @@ Playground: [link](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/
 - Changes I tried: Displaying the fruits separately, then arranging them together on a table. I also used some sample ascii paint as reference [reference drawing](https://ascii.co.uk/art/banana).
 
 One thing I’d like to try next is letting the user choose which fruits appear on the table.
+
+# Week 03 — JohnnyC
+This week I started working with SwiftUI, focusing on views, state, and drawing with Canvas.
+
+## Stained Glass
+
+I wanted to make a random pattern inspired by church stained-glass windows. The app draws colorful triangles inside a pointed arch, with dark outlines separating the pieces.
+I used the class’s Canvas example as a reference. Each grid cell is divided into two triangles in a random direction, and the colors are chosen from an array of six colors.
+The New Window button generates another pattern. There are two tabs: Window displays the artwork, and About explains the idea and shows the palette. The current pattern stays the same when switching tabs.

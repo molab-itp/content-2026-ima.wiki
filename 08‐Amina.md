@@ -68,17 +68,17 @@ Chapters: Building a Complete Project
 
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
-| 1 | SwiftUI tutorial, Building a menu using list| 1 | none |
-| 2 | Composing views to create a list row | 1 | none |
+| 1 | SwiftUI tutorial, Building a menu using list| 0.5 | none |
+| 2 | Composing views to create a list row | 0.5 | none |
 | 3 | Polishing designs with fonts and colours | 1 | none |
 | 4 | Displaying a detail screen with NavigationLink | 1 | none |
-| 5 | Observable objects, environment objects, and @Publsihed | 1 | none |
-| 6 | Adding items to an order with @EnvironmentObject | 1 | none |
+| 5 | Observable objects, environment objects, and @Publsihed | 0.5 | none |
+| 6 | Adding items to an order with @EnvironmentObject | 0.5 | none |
 | 7 | Adding TabView and tabItem() | 1 | none |
 
-Total hours: 7
+Total hours: 5
 
-Reflection: 
+Reflection: This week I was exploring the video tutorials and researching more about the use of fonts and colours, e.g. gradients. I want to experiment with less classic Apple visual language designs going further, as now it seems that most UI solutions are very unified.
 
 **homework03 (25/09/2026)**
 

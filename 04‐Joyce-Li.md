@@ -14,7 +14,18 @@
 * Resource: [W3Schools Swift Strings](https://www.w3schools.com/swift/swift_strings.asp)](https://www.w3schools.com/swift/swift_strings.asp)
 * Progress: scan through the rest of 8-14 topic, but didn't get time to practice any. finally figured out mac and have it fully setup.
 * Time spent: 10 hours (mostly computer setup)
-* Project: [week 01 playground](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2002%20UIRender)
+* Project: [week 02](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2002%20UIRender)
 * Testing: running simulation on playground, seeing if the vision word 
 * Issues:
 I think the way I'm going git repo is wrong? I used AI + terminal commend to redirect the folder to right repo, and I will need to go back and practice the right way. 
+
+## Week 03 Progress
+
+* Resource: [W3Schools Swift Strings](https://www.w3schools.com/swift/swift_strings.asp)](https://www.w3schools.com/swift/swift_strings.asp)
+* Progress: used almost like dictionary for things I'm not sure. Also I used AI for suggesting better coding option aften I code my self.
+* Time spent: 5 hours
+* Project: [week 03 multi View ](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2003%20multi%20View/ima-week03-HW)
+* Testing: running simulation on simulator, seeing if the vision work
+* Issues:
+my folder seems to have some extra layer/unnessary files I need to look into. 
+

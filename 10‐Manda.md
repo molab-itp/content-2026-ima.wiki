@@ -10,6 +10,6 @@ https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week02
 # Week 3
 Did 100 days Swift 16, 17, 18. Made the WeSplit app. I think it's actually very useful to have it on my phone. Plus, I can brag about it to my friends when we have a dinner together.
 
-Completed two challenges from Grid Playground from the [00-molab-2026-jht](https://github.com/molab-itp/00-molab-2026-jht). I made a checkerboard and changed \[[String]\] to [String].
+Completed two challenges from Grid Playground from the [00-molab-2026-jht](https://github.com/molab-itp/00-molab-2026-jht). I made a checkerboard and changed \[ [String] \] to [String].
 
 Made 2 10print images. One has \\ / pattern and the other one has - | pattern. The slider adjusts the thickness and the "Again" button redraws the picture. Canvas10print is based on https://github.com/molab-itp/03-Canvas-Explore and the sider was from Page7 of https://github.com/molab-itp/03-ImageUiDemo-1-symbols

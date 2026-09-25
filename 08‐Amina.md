@@ -82,4 +82,4 @@ Reflection:
 
 **homework03 (25/09/2026)**
 
-week 3 app -- [random grid art]
+week 3 app -- [random grid art](https://github.com/am13870/molab-2026-ima-amina/tree/main/week03/homework_week03/homework_week03)

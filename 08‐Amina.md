@@ -58,3 +58,28 @@ week 2 playground -- [ascii character monologue](https://github.com/am13870/mola
 * The trickiest part was to combine the head illustration and the text bubble line by line, so that nothing shifts.
 
 
+# week 01
+
+**practice03**
+
+"Hacking with IOS: SwiftUI Edition"
+
+Chapters: Project 1: WeSplit
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 1 | WeSplit: Introduction | 1 | none |
+| 2 | Understanding the basic structure of a SwiftUI app | 1 | none |
+| 3 | Creating a form, Adding navigation bar | 1 | none |
+| 4 | Modifying program state | 1 | none |
+| 5 | Binding state to UI control | 1 | none |
+| 6 | Creating views in a loop | 1 | none |
+| 7 | Reading text from the user with TextField | 1 | none |
+
+Total hours: 7
+
+Reflection: 
+
+**homework02 (25/09/2026)**
+
+week 3 app -- [random grid art]

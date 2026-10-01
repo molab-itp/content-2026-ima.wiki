@@ -26,7 +26,6 @@ how I learn: ~1 hr a day, retype every example, checkpoints on paper first. comi
 - **page 2:** now playing. cover, progress slider with elapsed / remaining time (drag to skip around), play/pause, back/next. the next song plays when one ends
 - audio is `AVAudioPlayer`, time is a `Timer` ticking 4x a sec to move the slider
 - the slider keeps its own value while you drag so the timer doesn't yank it back, then it seeks when you let go
-- claude helped write + explain the code, the `//` comments in the code walk through all of it
 
 questions:
 - `Timer` vs `TimelineView` (used that last week) for a progress bar, which is better?

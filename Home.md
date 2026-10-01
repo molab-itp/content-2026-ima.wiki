@@ -8,6 +8,7 @@ Welcome to the content-2026-ima wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week04)
 - [Silvia week04](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week04-silvia)
+- lucy -- [week 4 SongPlayer, music player](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week04)
 
 ## Week 03 Homework
 

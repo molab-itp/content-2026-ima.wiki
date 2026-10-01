@@ -3,11 +3,11 @@ Welcome to the content-2026-ima wiki!
 ## Week 04 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/04_swiftui.md#homework-week04)
-- [Silvia week04](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week04-silvia)
 
 **Week 04 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week04)
+- [Silvia week04](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week04-silvia)
 
 ## Week 03 Homework
 

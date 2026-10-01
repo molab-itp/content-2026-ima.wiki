@@ -16,3 +16,7 @@ This first one happened when I was picking a random element from an array to add
 ## WEEK 2-3
 
 During this time I ended up following the [Develop in Swift](https://developer.apple.com/tutorials/develop-in-swift) tutorials created by Apple. Here they had me practice more of the basics of SwiftUI, and I also completed the Data Modeling chapter, so I learned to work with SwiftData models for persistent data between app launches.
+
+## WEEK 4
+
+This week I created a flashcard review app. I used the knowledge I got from Develop in Swift, and also from this [WWDC2020](https://developer.apple.com/videos/play/wwdc2020/10022/?time=175) video.

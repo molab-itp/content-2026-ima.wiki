@@ -26,7 +26,7 @@ how I learn: ~1 hr a day, retype every example, checkpoints on paper first. comi
 - **page 2:** now playing. cover, progress slider with elapsed / remaining time (drag to skip around), play/pause, back/next. the next song plays when one ends
 - audio is `AVAudioPlayer`, time is a `Timer` ticking 4x a sec to move the slider
 - the slider keeps its own value while you drag so the timer doesn't yank it back, then it seeks when you let go
-- claude set up the xcode project and wrote most of the code this week, I picked the songs
+- claude helped write + explain the code, the `//` comments in the code walk through all of it
 
 questions:
 - `Timer` vs `TimelineView` (used that last week) for a progress bar, which is better?
@@ -55,7 +55,6 @@ questions:
 - hit `mutating`, `super.init` order, and protocol `{ get }` errors, all fixed
 - symbol drew black → needed `.alwaysOriginal` for the tint to work
 - hue is 0–1 not 0–360, so everything came out red at first
-- claude helped with the repo layout + pushing
 
 ## week 01: text art playground
 
@@ -66,4 +65,3 @@ questions:
 - `Int * Double` won't compile, swift never converts number types for you
 - `0...y` vs `0..<y` off-by-one on the triangle
 - forgot to normalize the sine waves so everything was the darkest block
-- claude helped with the checkerboard trick + git

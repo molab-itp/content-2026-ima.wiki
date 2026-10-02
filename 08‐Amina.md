@@ -97,7 +97,7 @@ Chapters: Building a Complete Project
 
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
-| 1 | Bindings and forms | 0.5 | none |
+| 1 | Bindings and forms | 1 | none |
 | 2 | Two-way bindings in SwiftUI | 1 | none |
 | 3 | Formatting interpolated strings in SwiftUI | 0.5 | none |
 | 4 | Presenting an alert | 1 | none |

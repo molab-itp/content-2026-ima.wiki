@@ -115,4 +115,3 @@ week 4 app -- [Music to Sleep](https://github.com/am13870/molab-2026-ima-amina/t
 * Music Library allows user to switch between three tracks, pause/play them, and loop. Looping was a complex part as I had to figure out how to make the toggle change the isLooping in the whole app, not only the library page. This week I studied "Two-way binding in SwiftUI" from the SwiftUI by Example, which helped me to figure out binding for this specific case.
 * One aspect I will pay more attention to in future apps is making their layout responsive - this time I struggled with spacing setup and ended up using padding with specific values for different pages.
 
-

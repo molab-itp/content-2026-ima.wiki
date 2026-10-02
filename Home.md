@@ -7,7 +7,7 @@ Welcome to the content-2026-ima wiki!
 **Week 04 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week04)
-- [Silvia week04](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week04-silvia)
+- Silvia -- [week04](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week04-silvia)
 - lucy -- [week 4 SongPlayer, music player](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week04)
 - ryan -- [week4](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week4)
 - lucastricanico -- [week 4 mate round timer + chime](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week04/MateTimer)

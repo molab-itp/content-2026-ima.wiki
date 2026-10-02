@@ -16,3 +16,8 @@ ascii art using an eagle and the sun https://github.com/darveloff/mobile-app-cla
 https://docs.swift.org/latest/documentation/the-swift-programming-language/methods - on this website revised everything until 'Methods'. I didn't encounter any issues. (around 2h)
 
 random pattern using / and \ slashes. https://github.com/darveloff/mobile-app-class/tree/main/week03/week3app (around 2h)
+
+# Week 4
+https://docs.swift.org/latest/documentation/the-swift-programming-language/optionalchaining - on this website revised everything until 'optional chaining'. I didn't encounter any issues. (around 2h)
+
+current time and 10 sec timer as my homework assignment to work on my own SwiftUI App

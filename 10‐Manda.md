@@ -13,3 +13,6 @@ Did 100 days Swift 16, 17, 18. Made the WeSplit app. I think it's actually very 
 Completed two challenges from Grid Playground from the [00-molab-2026-jht](https://github.com/molab-itp/00-molab-2026-jht). I made a checkerboard and changed \[ [String] \] to [String]. Here's the link to [Grid](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week3/grid.playground)
 
 Made 2 10print images. One has \\ / pattern and the other one has - | pattern. The slider adjusts the thickness and the "Again" button redraws the picture. Canvas10print is based on https://github.com/molab-itp/03-Canvas-Explore and the sider was from Page7 of https://github.com/molab-itp/03-ImageUiDemo-1-symbols. Here's the link to [Patterns](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week3/Pattern)
+
+# Week 4
+I made Vivaldi four seasons themed trees. When you play four seasons, the trees switch between seasons changing the music and their leaves color. The Autumn one playes a tree's leave falling animation. [week4](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week4)

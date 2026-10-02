@@ -16,3 +16,7 @@ Made 2 10print images. One has \\ / pattern and the other one has - | pattern. T
 
 # Week 4
 I made Vivaldi four seasons themed trees. When you play four seasons, the trees switch between seasons changing the music and their leaves color. The Autumn one playes a tree's leave falling animation. [week4](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week4)
+
+I used the random pattern from week3's homework. They have random placement, length and slope. It checks if the leaf is in the tree area and if it's not, it doesn't draw that leaf.
+
+It was challenging to make the audios fade in and fade out.

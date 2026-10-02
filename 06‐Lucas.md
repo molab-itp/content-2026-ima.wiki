@@ -92,7 +92,7 @@ Total hours: 6
 **Part 2 — Mate round timer with audio**
 
 [Week04/MateTimer](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week04/MateTimer)
-— a two-tab app (Timer, Rounds) sharing one `@Observable` model via `@Environment`, following the data modeling approach from class. The Timer tab counts down a mate round (tap the time to add 30s, Start/Reset, same pattern as CountDownTimerView), and plays a short bundled chime with AVAudioPlayer when it reaches zero, same bundled-audio technique as PlayAudioView in 04-Audio-State-Demo. Completing a round bumps a shared count that the Rounds tab displays and can reset. Built and run in the iOS Simulator.
+— a two-tab app (Timer, Rounds) sharing one `@Observable` model via `@Environment`, following the data modeling approach from class.
 
 Issues / errors: none
 

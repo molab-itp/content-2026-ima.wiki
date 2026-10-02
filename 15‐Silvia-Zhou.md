@@ -1,12 +1,16 @@
 ## Silvia Week01 HW Documentation
-**Part 1 - begin study of swift fundamentals
-**Course:100 Days of SwiftUI
+**Part 1 - begin study of swift fundamentals**
+**Course:100 Days of SwiftUI**
 - Week1 Sep 5-11 Day1-5
 - Week2 Sep 12-18 Day6-14 finish all intro part
-- Week3 Sep 19-25 catch up\
-**Course:100 Days of SwiftUI Day1-5
+- Week3 Sep 19-25 catch up
+
+**Course:100 Days of SwiftUI Day1-5**
+
 Hours Spent: 15h
+
 **Part 2 - create a playground that produces text art**
+
 - demonstrate use of variables, for-loops, and functions example: 01-Playground generative random,document issues/errors in comments,save source of any errors.\
 [Visit Week1 Playground](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week1.playground)
 * Practiced Swift basics such as variables, constants, strings, arrays, and printing.
@@ -17,8 +21,11 @@ Hours Spent: 15h
 
 ## Silvia Week02 HW Documentation
 [The night owl](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)
-**Course:100 Days of SwiftUI Day6-14
+
+**Course:100 Days of SwiftUI Day6-14**
+
 Hours Spent: 10h
+
 * Continued Swift Language Fundamentals.
 * Practiced arrays and Set.
 * Learned how Sets remove duplicate values.
@@ -27,8 +34,10 @@ Hours Spent: 10h
 * Challenge: understanding the difference between an Array and a Set and when each should be used.
 
 ## Silvia Week03 HW Documentation
-**Course:100 Days of SwiftUI  catch up
+**Course:100 Days of SwiftUI  catch up**
+
 Hours Spent: 8h
+
 - Silvia -- [Week3](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week03-hw)
 * Started working with SwiftUI and multiple views.
 * Experimented with the professor’s Canvas / 10PRINT example.

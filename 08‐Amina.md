@@ -58,7 +58,7 @@ week 2 playground -- [ascii character monologue](https://github.com/am13870/mola
 * The trickiest part was to combine the head illustration and the text bubble line by line, so that nothing shifts.
 
 
-# week 01
+# week 03
 
 **practice03**
 
@@ -86,3 +86,28 @@ week 3 app -- [random grid art](https://github.com/am13870/molab-2026-ima-amina/
 * The app has two pages - one titled "Geometry Mash", a reference to the Geometry Dash game, in which you get a random grid of different coloured shapes - rectangle, ellipse, and capsule (Canvas-Explore class program was used as a reference). The second is "Weather Guesser", in which you get 7 random weather-related symbols of different colours and sizes. They work as a "prediction" for the week's forecast, one symbol for each day, and their size illustrates the probability of a certain weather condition. There is no link to the actual database, so the guess is totally random - it is a joke on how the actual Weather app seems to work the same way sometimes.
 * One challenging part was to understand how to work with symbols if they were shapes, because I was placing them on a canvas, so they had to be converted into the format that draw function accepts. I found out how to do this on The SwiftUI Lab's page about Canvas(https://swiftui-lab.com/swiftui-animations-part5/), and I used the resolve(_): method to turn icons into drawable shapes. 
 * Going back to the explicit conversion that I found challenging during the first week, I had to use it when turning a grid position into a screen position and multiplying a double (cell column) by an int (width of the cell). So turning an int into a double fixed the binary operator error.
+
+# week 04
+
+**practice04**
+
+"SwiftUI by Example"
+
+Chapters: Building a Complete Project
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 1 | Bindings and forms | 0.5 | none |
+| 2 | Two-way bindings in SwiftUI | 1 | none |
+| 3 | Formatting interpolated strings in SwiftUI | 0.5 | none |
+| 4 | Presenting an alert | 1 | none |
+| 5 | Adding swipe to delete and EditButton | 0.5 | none |
+
+Total hours: 4
+
+Reflection: 
+
+**homework04 (02/10/2026)**
+
+week 4 app -- 
+

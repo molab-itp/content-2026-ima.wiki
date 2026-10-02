@@ -1,4 +1,4 @@
-## Silvia Week01 HW
+## Silvia Week01 HW Documentation
 ### Part 1 - begin study of swift fundamentals
 #### Course:100 Days of SwiftUI
 - Week1 Sep 5-11 Day1-5
@@ -15,7 +15,7 @@ Hours Spent: 15h
 * Learned that Swift strings need special indexing rather than normal integer indexing.
 * Challenge: understanding how functions and string indexing work together.
 
-## Silvia Week02 HW
+## Silvia Week02 HW Documentation
 [The night owl](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)
 #### Course:100 Days of SwiftUI Day6-14
 Hours Spent: 10h
@@ -26,7 +26,7 @@ Hours Spent: 10h
 * Continued experimenting with random pattern generation.
 * Challenge: understanding the difference between an Array and a Set and when each should be used.
 
-## Silvia Week03 Documentation
+## Silvia Week03 HW Documentation
 #### Course:100 Days of SwiftUI  catch up
 Hours Spent: 8h
 - Silvia -- [Week3](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week03-hw)
@@ -37,7 +37,7 @@ Hours Spent: 8h
 * Challenge: the thoughts were refreshing too quickly, so I experimented with controlling their update speed separately from the visual animation.
 * Also cleaned up the Git repository and updated .gitignore so files such as .DS_Store and xcuserdata would not be tracked.
 
-## Silvia Week04 HW Progress
+## Silvia Week04 HW Documentation
 * Built a SwiftUI app with multiple pages.
 * Added local .mp3 audio using AVFoundation and AVAudioPlayer.
 * At first, the sound did not work because the actual audio file had not been added to the Xcode project.

@@ -49,3 +49,5 @@ Hours Spent: 8h
 
 For this project, I wanted to experiment with both audio and time in SwiftUI.I started by creating a simple two-page app called **Sound of the Day**. On the home page, the user can choose between three moods: Rainy, Cozy, and Sleepy. Each option uses a `NavigationLink` to open the second page.On the second page, I used `AVAudioPlayer` to play a different audio file based on the mood selected. I also used `@State` to keep track of whether the sound is playing and to switch the button between Play and Stop.
 During testing, I noticed that after I started playing a sound and pressed the back button to return to the home page, the sound would continue playing in the background. I didn't want the audio to keep playing after leaving the sound page, so I added `.onDisappear` to stop the audio and reset the playing state when the user returns to the home page. I also incorporated time into the app. The home page gets the current time using `Date()` and uses `Calendar` to check the current hour. Based on the time of day, an `if / else` statement changes the greeting and emoji between morning, afternoon, and evening.
+
+## Silvia Week05 HW Documentation

@@ -13,6 +13,7 @@ Welcome to the content-2026-ima wiki!
 - lucastricanico -- [week 4 mate round timer + chime](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week04/MateTimer)
 - siksaka - [week 4](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week4/Week4/Week4)
 - Johnny - [Week 04](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week04)
+- Maggie - [Week 04](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%204)
 
 ## Week 03 Homework
 

@@ -97,17 +97,22 @@ Chapters: Building a Complete Project
 
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
-| 1 | Bindings and forms | 1 | none |
+| 1 | Bindings and forms | 0.5 | none |
 | 2 | Two-way bindings in SwiftUI | 1 | none |
 | 3 | Formatting interpolated strings in SwiftUI | 0.5 | none |
 | 4 | Presenting an alert | 1 | none |
-| 5 | Adding swipe to delete and EditButton | 0.5 | none |
+| 5 | Adding swipe to delete and EditButton | 1 | none |
 
 Total hours: 4
 
-Reflection: 
+Reflection: This week I was interested in chapters that would add more layers of interaction with the user. I want to try implementing alerts in future exercises, and adding swipe to delete and EditButton was a more complex section to understand.
 
 **homework04 (02/10/2026)**
 
-week 4 app -- 
+week 4 app -- [Music to Sleep](https://github.com/am13870/molab-2026-ima-amina/tree/main/week04/homework_week04/homework_week4/homework_week04)
+* One function that I use a lot on Spotify is Sleep Timer - I prefer to fall asleep to music, but I do not want it to play for the whole night. This exercise was a perfect opportunity to try replicating this feature in a simplified way.
+* My app has two pages - music library with three songs (that I actually listen to when I fall asleep), and a sleep timer.
+* Music Library allows user to switch between three tracks, pause/play them, and loop. Looping was a complex part as I had to figure out how to make the toggle change the isLooping in the whole app, not only the library page. This week I studied "Two-way binding in SwiftUI" from the SwiftUI by Example, which helped me to figure out binding for this specific case.
+* One aspect I will pay more attention to in future apps is making their layout responsive - this time I struggled with spacing setup and ended up using padding with specific values for different pages.
+
 

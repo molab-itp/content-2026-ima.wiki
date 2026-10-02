@@ -29,3 +29,12 @@ I think the way I'm going git repo is wrong? I used AI + terminal commend to red
 * Issues:
 my folder seems to have some extra layer/unnessary files I need to look into. 
 
+## Week 04 Progress
+
+* Resource: [W3Schools Swift Strings](https://www.w3schools.com/swift/swift_strings.asp)](https://www.w3schools.com/swift/swift_strings.asp)
+* Progress: just play around with things I learned to get more fluent 
+* Time spent: 6 hours
+* Project: [week 04 sound and time ](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2004%20time%2Bsound/ima-week04-HW/ima-week04-HW)
+* Testing: running simulation on simulator, seeing if the vision work
+* Issues:
+I didn't realize simulator can added stop point, and throught my code was breaking for an hour...

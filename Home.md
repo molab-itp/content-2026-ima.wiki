@@ -18,7 +18,7 @@ Welcome to the content-2026-ima wiki!
 - Manda - [Week 04](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week4)
 - Claire - [Week04](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week04/Week04)
 - Mukhlisa - [week 4](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%204/pomodoro%20technique/pomodoro%20technique)
-- Darmen - [week 4](https://github.com/darveloff/molab-2026-ima-darmen/blob/main/week%2004/week04.swiftpm/ContentView.swift)
+- Darmen - [week 4](https://github.com/darveloff/molab-2026-ima-darmen/blob/main/week%2004/week04/week04/ContentView.swift)
 - Amina - [week 04: Music to Sleep](https://github.com/am13870/molab-2026-ima-amina/tree/main/week04/homework_week04/homework_week4/homework_week04)
 - John - [week 4: birds](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week04/birds)
 

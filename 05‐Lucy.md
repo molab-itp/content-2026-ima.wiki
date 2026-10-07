@@ -14,9 +14,9 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 02 | 100 Days, days 8–14 | 7.5 | [image playground](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week02) |
 | 03 | Unwrap + TRY + days 15–16 | 4.5 | [Canvas-Explore](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/week03/homework-week3) |
 | 04 | – | – | [SongPlayer](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week04) |
-| 05 | – | – | [BasicNav](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week05) |
+| 05 | – | 3 | [BasicNav](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week05) |
 
-18.5 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
+21.5 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
 
 ## week 05: BasicNav + AppStorage

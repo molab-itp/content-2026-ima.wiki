@@ -14,9 +14,35 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 02 | 100 Days, days 8–14 | 7.5 | [image playground](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week02) |
 | 03 | Unwrap + TRY + days 15–16 | 4.5 | [Canvas-Explore](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/week03/homework-week3) |
 | 04 | – | – | [SongPlayer](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week04) |
+| 05 | – | – | [BasicNav](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week05) |
 
 18.5 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
+
+## week 05: BasicNav + AppStorage
+
+[Week05](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week05): missed class so I put BasicNav together from the class notes (claude helped set up the project), then added `@AppStorage` to it
+
+progress:
+- home is a `NavigationStack` list linking to every page: the 8 shape pages from 03-ImageUiDemo, the `UIGraphicsImageRenderer` page, and `PlayAudioView` from 04-Audio-State-Demo
+- part 2: page 8 saves the shape, size + fill with `@AppStorage`, and the audio page remembers which sound you picked. close the app, open it again, still there
+- `@AppStorage` is basically `@State` that saves to `UserDefaults`, it's like a one word change
+
+problems:
+- missed class, so I had to work out from the bullet list what BasicNav was even supposed to be
+- pages 5 + 6 had their own `NavigationView` inside the home one → 2 nav bars stacked. took them out
+- the audio page had `soundIndex` and `soundFile` as 2 separate `@State`s that had to stay in sync. made `soundFile` come from the index so only 1 thing gets saved
+
+plans:
+- Swift Language Fundamentals (need to find out which one, see questions)
+- final project, "what can you only do on your phone?" → for the gym logger: haptics on the rest timer, works offline in a basement gym, maybe count reps with the motion sensors (like the BubbleLevel / Seismometer demos)
+- watch Meet MapKit for SwiftUI + What's new in SwiftUI on wwdcnotes
+- next week's JSON demo → save a whole workout log, not just a few settings
+
+questions:
+- which Swift Language Fundamentals are we supposed to do? couldn't find a link
+- `@AppStorage` is only for simple stuff (Int, String, Bool...) right? a list of workouts would need JSON / a file?
+- does `UserDefaults` get wiped if you delete the app?
 
 ## week 04: SongPlayer
 

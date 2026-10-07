@@ -28,6 +28,16 @@ progress:
 - part 2: page 8 saves the shape, size + fill with `@AppStorage`, and the audio page remembers which sound you picked. close the app, open it again, still there
 - `@AppStorage` is basically `@State` that saves to `UserDefaults`, it's like a one word change
 
+new stuff this week:
+- `NavigationStack` + `NavigationLink`: the newer `NavigationView`. you only want 1, at the top. pages you push into don't get their own
+- `List` + `Section` for the grouped home screen, `ForEach` over an array of SF Symbol names for the shape pages
+- `UserDefaults` = a small key → value store on the phone, only for this app. `@AppStorage("len")` reads + writes it, and the view redraws when it changes. same key in 2 views = same value
+- `$len` still works with `@AppStorage` like with `@State`, so the `Slider` / `Toggle` / `Picker` code didn't change at all
+- a computed property instead of 2 variables you have to keep in sync (`soundFile` comes from `soundIndex`). `%` wraps back to the first sound
+- bundled audio: `Bundle.main.path(forResource:)` finds the file inside the app, `AVAudioPlayer` plays it, `TimelineView` keeps the time display updating
+- `UIGraphicsImageRenderer` (UIKit) draws a `UIImage` → `Image(uiImage:)` shows it in SwiftUI
+- all the files in an app share 1 namespace, so 2 `ContentView`s = "invalid redeclaration". renamed the graphics one to `GraphicsView`
+
 problems:
 - missed class, so I had to work out from the bullet list what BasicNav was even supposed to be
 - pages 5 + 6 had their own `NavigationView` inside the home one → 2 nav bars stacked. took them out

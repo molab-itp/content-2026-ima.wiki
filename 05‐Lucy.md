@@ -45,7 +45,7 @@ problems:
 
 plans:
 - Swift Language Fundamentals (need to find out which one, see questions)
-- final project, "what can you only do on your phone?" → for the gym logger: haptics on the rest timer, works offline in a basement gym, maybe count reps with the motion sensors (like the BubbleLevel / Seismometer demos)
+- final project, "what can you only do on your phone?" → for the gym logger: haptics on the rest timer, works offline in a basement gym, maybe a push-up counter: phone on the floor under your face, the proximity sensor counts every time you go down
 - watch Meet MapKit for SwiftUI + What's new in SwiftUI on wwdcnotes
 - next week's JSON demo → save a whole workout log, not just a few settings
 

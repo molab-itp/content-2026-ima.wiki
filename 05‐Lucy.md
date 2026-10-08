@@ -3,7 +3,7 @@
 github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3512-lab](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab)
 
 - **coded before:** mostly JS / p5.js, some Python, a bit of Arduino. swift is new
-- **fav app:** I Am Sober. on day one it asks *why* you're quitting and shows it back to you on bad days. stole that idea for a gym app
+- **fav app:** I Am Sober. on day one it asks why you're quitting and shows it back to you on bad days. stole that idea for a gym app
 - **final project idea:** a one-handed gym logger that works offline in a basement gym. maybe a native version of a web app I already made (haptics + rest timer)
 
 ## tracker

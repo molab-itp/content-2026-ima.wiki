@@ -143,7 +143,10 @@ week 5 app -- [Music to Sleep Update](https://github.com/am13870/molab-2026-ima-
 * Testing part was an important step here: first of all, I realised that the shuffle feature was a little unclear, since there was no visual proof that the song was switched. As such, I added a text that displays which song is on now and whether it is playing or was paused by the stillness counter.
 * While testing I also noticed that the counter could go past the limit and the progress bar had nowhere left to fill. When no music was playing, the && was false, so nothing reset. When I got back to Xcode I got a warning (see screenshot). I ended up changing the if statement a little, so that the counter resets at the limit now and the music is stopped only if it is playing. 
 <img width="507" height="96" alt="image" src="https://github.com/user-attachments/assets/c4042fe1-6067-4765-8f44-21685e7610a4" />
+
 Warning screenshot
+
 <img width="508" height="139" alt="image" src="https://github.com/user-attachments/assets/3b1f78e7-53bb-462b-8b2c-98c2a532c5c0" />
+
 Updated if statement
 

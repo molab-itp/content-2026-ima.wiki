@@ -16,6 +16,7 @@ Welcome to the content-2026-ima wiki!
 - Maggie - [week 5](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%205/week%205)
 - ryan - [week 5](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week5/week5.xcodeproj)
 - lucastricanico -- [week 5 mate timer + AppStorage settings](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week05/MateTimer)
+- Darmen - [week 5](https://github.com/darveloff/molab-2026-ima-darmen/blob/main/week%205/week5/week5/ContentView.swift)
 ## Week 04 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/04_swiftui.md#homework-week04)

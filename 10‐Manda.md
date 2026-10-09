@@ -20,3 +20,6 @@ I made Vivaldi four seasons themed trees. When you play four seasons, the trees 
 I used the random pattern from week3's homework. They have random placement, length and slope. It checks if the leaf is in the tree area and if it's not, it doesn't draw that leaf.
 
 It was challenging to make the audios fade in and fade out.
+
+# Week 5
+I made a Simon Says game. I heavily relied on the class examples [05-TimerDemo](https://github.com/molab-itp/05-TimerDemo) and [05-Heart-Shapes](https://github.com/molab-itp/05-Heart-Shapes). I used Button for the game, but I think I should switch to .onTapGesture.

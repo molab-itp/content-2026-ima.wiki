@@ -38,7 +38,7 @@ resource: https://www.hackingwithswift.com/quick-start/swiftui
 
 time spent: 6 hours
 
-project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%203/week%203/week%203/ContentView.swift
+project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%204
 
 progress and issues: I created a study timer app that let's users choose sounds and set a timer for 25 minutes, which is why it's called pomodoro. some of the issues I ran into was that I couldn't transfer the sounds to the other screen, so when you exit sound view, the sounds just stop. another issue that I couldn't fix is that sounds overlap, and don't automatically stop when the next sound plays. 
 
@@ -48,5 +48,6 @@ resource: https://www.hackingwithswift.com/quick-start/swiftui
 
 time spent: 4 hours
 
-project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%205/pomodoro%20technique/pomodoro%20technique/ContentView.swift
+project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%205
+
 progress and issues: this week I continued working with last week's project to expand it with the class examples. I added App storage so it remembers the sound picked last time. furthermore, I added motion detection on phone, so when you shake your phone the timer resets. some of the issues I ran into was figuring out all the class materials because I skipped the previous classing it took me some time to cover all the examples. 

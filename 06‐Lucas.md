@@ -97,3 +97,28 @@ Total hours: 6
 Issues / errors: none
 
 Questions: none
+
+## Week 05
+
+**Part 1 — Swift fundamentals & SwiftUI**
+
+100 Days of SwiftUI (https://www.hackingwithswift.com/100/swiftui), Days 22-24
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 22 | Project 2 (Guess the Flag), part three | 2 | none |
+| 23 | Project 3 (Views and Modifiers), part one | 2 | none |
+| 24 | Project 3 (Views and Modifiers), part two | 2 | none |
+
+Total hours: 6
+
+**Part 2 — Mate timer + AppStorage**
+
+[Week05/MateTimer](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week05/MateTimer)
+— took the Week 04 mate timer and added `@AppStorage` from 05-AppStorageDemo. The round count is saved now so it survives closing the app, and it goes back to 0 on a new day. Added a third Settings tab where the round length (stepper, 30s-10min) and the chime on/off toggle are saved the same way.
+
+Problems: `@AppStorage` doesn't work inside an `@Observable` class, so the saved values moved out of the model and into the views. Views using the same key stay in sync with each other on their own. `Date` can't be stored with `@AppStorage`, so the day the rounds were counted on is saved as a string like "2026-10-09". The running countdown stays in the model on purpose so it doesn't come back running after a relaunch.
+
+Plans: try the BubbleLevel and Seismometer sensor demos on my phone, and start researching the final project (something that only makes sense on a phone).
+
+Questions: none

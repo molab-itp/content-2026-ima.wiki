@@ -1,10 +1,34 @@
 # Week 1
 
-https://docs.swift.org/swift-book/documentation/the-swift-programming-language/stringsandcharacters/ - on this website did everything till Strings and Characters. No issues since I have background in Javascript and Python. (around 2h)
+**practice01**
 
-playground with emojis and different forms like triangle, rhombus, and a box - https://github.com/darveloff/mobile-app-class/blob/main/MyPlayground.playground/Contents.swift (around 1h)
+"The Swift Programming Language"
 
-encountered issues. emojis are two characters wide, spaces are one - my shapes came out leaning, so every indent had to be " " instead of " ".
+Chapters: About Swift -> Strings and Characters
+
+| Day | Topic | Hours | Issues / errors |
+|-----|-------|-------|-----------------|
+| 1 | About Swift | 0.5 | none |
+| 2 | Version Compatibility | 0.5 | none |
+| 3 | A Swift Tour | 2 | none |
+| 4 | The Basics | 2 | the difference between `let` and `var`, and type annotations, was confusing at first |
+| 5 | Basic Operators | 1 | none |
+| 6 | Strings and Characters | 1 | none |
+
+Total hours: 7
+
+Reflection: Most of the chapters were easy to follow, and I tried small examples while reading. The Basics took me the longest, because I had to understand when to use `let` and when to use `var`, and how types work. Strings and Characters was very useful for my playground, because I built every shape by adding emojis to a string one by one.
+
+**homework01 (11/09/2026)**
+
+week 1 playground -- emoji shapes
+
+- I made three shapes out of emojis: a **triangle**, a **rhombus** and a hollow **box** with a ✨ frame.
+- The triangle and rhombus use a list of emojis (🌸 🌿 🍀 🌺 ⭐️) and go back to the first one when the list runs out, using `%`.
+- I wrote small functions like `makeLine`, `triangle`, `rhombus` and `box`, so I can change the size of every shape with one number.
+
+- The most challenging part was the rhombus: working out how many spaces to put before each row so the shape stays centred. An emoji is about two characters wide, so I had to use two spaces for each step.
+- Next I want to try more shapes and maybe choose the emojis at random.
 
 # Week 2
 

@@ -115,3 +115,28 @@ week 4 app -- [Music to Sleep](https://github.com/am13870/molab-2026-ima-amina/t
 * Music Library allows user to switch between three tracks, pause/play them, and loop. Looping was a complex part as I had to figure out how to make the toggle change the isLooping in the whole app, not only the library page. This week I studied "Two-way binding in SwiftUI" from the SwiftUI by Example, which helped me to figure out binding for this specific case.
 * One aspect I will pay more attention to in future apps is making their layout responsive - this time I struggled with spacing setup and ended up using padding with specific values for different pages.
 
+
+# week 05
+
+**practice05**
+
+"SwiftUI by Example"
+
+Chapters: Working with static text
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 1 | How to create static labels with a text view | 0.5 | none |
+| 2 | How to style text views with fonts, colors, line spacing, and more | 0.5 | none |
+| 3 | How to add advanced text styling using AttributedString | 0.5 | none |
+| 4 | How to adjust text alignment using multilineTextAlignment() | 1 | none |
+| 5 | How to format text inside text views, How to add spacing between letters in text, How to format dates inside text views | 1.5 | none |
+
+Total hours: 4
+
+Reflection: This chapter was very helpful for the week's project - I have already used text and text alignment in my apps before, but struggled to make the layout responsive, especially when longer paragraphs with explanations of features are added. Text formatting is one interesting feature to play with, as I am coming from a graphic design background, I want to explore custom fonts and typography moving forward with my final project.
+
+**homework05 (09/10/2026)**
+
+week 5 app -- [Music to Sleep Update]()
+

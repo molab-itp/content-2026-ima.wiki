@@ -18,9 +18,33 @@ https://docs.swift.org/latest/documentation/the-swift-programming-language/metho
 random pattern using / and \ slashes. https://github.com/darveloff/mobile-app-class/tree/main/week03/week3app (around 2h)
 
 # Week 4
-https://docs.swift.org/latest/documentation/the-swift-programming-language/optionalchaining - on this website revised everything until 'optional chaining'. I didn't encounter any issues. (around 2h)
+**practice04**
 
-current time and 10 sec timer as my homework assignment to work on my own SwiftUI App
+"The Swift Programming Language"
+
+Chapters: Subscripts -> Optional Chaining
+
+| Day | Topic | Hours | Issues / errors |
+|-----|-------|-------|-----------------|
+| 1 | Subscripts | 1 | none |
+| 2 | Inheritance | 1 | none |
+| 3 | Initialization | 2 | confused about when to use `super.init` |
+| 4 | Deinitialization | 1 | none |
+| 5 | Optional Chaining | 1 | none |
+
+Total hours: 6
+
+Reflection: Most topics were clear and I tried small examples for each one. Initialization was the longest chapter and the hardest for me, because a subclass has to set its own properties before calling `super.init`. After writing a few small classes it made more sense. Optional chaining was useful, because with `?.` I can safely get a value that might be `nil` without the app crashing.
+
+**homework04 (02/10/2026)**
+
+week 4 app -- my first SwiftUI app with 2 pages (tabs)
+
+- **Clock** – shows the current time and updates every second using a `Timer`.
+- **Timer** – a 10 second countdown with Start, Stop and Reset buttons. It shows "Time is up!" in red when it reaches 0.
+
+- The most challenging part was making the countdown stop at 0 and only count down while it is running.
+- Next I want to add more pages, try different fonts, and save data in the app.
 
 # Week 5
 

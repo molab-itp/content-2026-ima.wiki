@@ -13,9 +13,33 @@ https://docs.swift.org/swift-book/documentation/the-swift-programming-language/f
 ascii art using an eagle and the sun https://github.com/darveloff/mobile-app-class/blob/main/week02/MyPlayground.playground/Contents.swift (around 1h)
 
 # Week 3
-https://docs.swift.org/latest/documentation/the-swift-programming-language/methods - on this website revised everything until 'Methods'. I didn't encounter any issues. (around 2h)
+**practice03**
 
-random pattern using / and \ slashes. https://github.com/darveloff/mobile-app-class/tree/main/week03/week3app (around 2h)
+"The Swift Programming Language"
+
+Chapters: Closures -> Methods
+
+| Day | Topic | Hours | Issues / errors |
+|-----|-------|-------|-----------------|
+| 1 | Closures | 2 | the short closure syntax (`$0`, `$1`) was confusing at first |
+| 2 | Enumerations | 1 | none |
+| 3 | Structures and Classes | 1 | none |
+| 4 | Properties | 1 | none |
+| 5 | Methods | 1 | none |
+
+Total hours: 6
+
+Reflection: Closures were the hardest topic for me, because there are many ways to write the same closure. After writing a few small examples step by step it made more sense. Structures and Classes was the most useful chapter, because I learned that a struct is copied and a class is shared. I used a struct in my app this week to store each line of the pattern.
+
+**homework03 (25/09/2026)**
+
+week 3 app -- a "10 Print" random pattern app with 2 pages (tabs)
+
+- **Pattern** – draws a grid of random lines, `\` or `/`, in random colors (red, green, yellow, blue, black) using a `Canvas`. Each line is saved as a `Slash` struct in an array. The "New Pattern" button makes a new random picture.
+- **About** – a short text that explains how the pattern works.
+
+- The most challenging part was calculating the start and end point of each line, so that every line fits exactly inside its cell.
+- Next I want to try more shapes and colors, and maybe animate the pattern.
 
 # Week 4
 **practice04**

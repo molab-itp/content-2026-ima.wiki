@@ -31,3 +31,13 @@ time spent: 5 hours
 project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%203/week%203/week%203/ContentView.swift
 
 issues: it was pretty confusing to figure out how to make the circles appear randomly and give them direction. I watched a YouTube video in Noah Does Coding channel where he was creating infinite circles which gave me inspiration and direction of what to do next. I tried recreating what he did but it was more challenging than I expected and I stuck to my initial idea of circles appearing from one point and going different ways
+
+# week 4
+
+resource: https://www.hackingwithswift.com/quick-start/swiftui
+
+time spent: 5 hours
+
+project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%203/week%203/week%203/ContentView.swift
+
+progress and issues: I created a study timer app that let's users choose sounds and set a timer for 25 minutes, which is why it's called pomodoro. some of the issues I ran into was that I couldn't transfer the sounds to the other screen, so when you exit sound view, the sounds just stop. another issue that I couldn't fix is that sounds overlap, and don't automatically stop when the next sound plays. 

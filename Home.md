@@ -18,6 +18,8 @@ Welcome to the content-2026-ima wiki!
 - lucastricanico -- [week 5 mate timer + AppStorage settings](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week05/MateTimer)
 - Darmen - [week 5](https://github.com/darveloff/molab-2026-ima-darmen/blob/main/week%205/week5/week5/ContentView.swift)
 - Amina - [week 5](https://github.com/am13870/molab-2026-ima-amina/tree/main/week05/homework_week05)
+- Joyce - [Week 05] (https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2005%20paint%20game)
+
 ## Week 04 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/04_swiftui.md#homework-week04)

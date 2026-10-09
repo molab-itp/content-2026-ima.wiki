@@ -13,7 +13,7 @@ Welcome to the content-2026-ima wiki!
 - Manda -- [week05](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week5/Stars/week5)
 - Johnny -- [week05](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week05)
 - siksaka - [week 5](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week4/Week4/Week4)
-
+- Maggie - [week 5](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%205/week%205)
 ## Week 04 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/04_swiftui.md#homework-week04)

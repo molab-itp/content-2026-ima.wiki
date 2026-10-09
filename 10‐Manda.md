@@ -9,6 +9,8 @@ https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week02
 
 # Week 3
 Did 100 days Swift 16, 17, 18. Made the WeSplit app. I think it's actually very useful to have it on my phone. Plus, I can brag about it to my friends when we have a dinner together. Here's a the link to [WeSplit](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week3/WeSplit)
+You play by clicking on the start button first, and the app will play a sequence of 5 color taps. You click them on reverse order to get it correct. I thought that would be more challenging.
+For the final project, I also want to make a game.
 
 Completed two challenges from Grid Playground from the [00-molab-2026-jht](https://github.com/molab-itp/00-molab-2026-jht). I made a checkerboard and changed \[ [String] \] to [String]. Here's the link to [Grid](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week3/grid.playground)
 

@@ -41,7 +41,7 @@ I didn't realize simulator can added stop point, and throught my code was breaki
 
 ## Week 05 Progress
 
-* Resource: [[Creating an Interactive Gravity Ball Animation in SwiftUI with CoreMotion](https://suryadevsingh24032000.medium.com/creating-an-interactive-gravity-ball-animation-in-swiftui-with-coremotion-f918cfe1eb09)](https://suryadevsingh24032000.medium.com/creating-an-interactive-gravity-ball-animation-in-swiftui-with-coremotion-f918cfe1eb09), [[05-BubbleLevel](https://github.com/molab-itp/05-BubbleLevel)](https://github.com/molab-itp/05-BubbleLevel)
+* Resource: [Creating an Interactive Gravity Ball Animation in SwiftUI with CoreMotion](https://suryadevsingh24032000.medium.com/creating-an-interactive-gravity-ball-animation-in-swiftui-with-coremotion-f918cfe1eb09)[05-BubbleLevel](https://github.com/molab-itp/05-BubbleLevel)
 * Progress: Used an online tutorial to learn how to move a ball using the phone's motion sensors.
 * Time spent: 3hr
 * Project: [[week 05 Fall game](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2005%20paint%20game)

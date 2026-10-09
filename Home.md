@@ -10,6 +10,7 @@ Welcome to the content-2026-ima wiki!
 - Silvia -- [week05](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week05-hw/week05App)
 - lucy -- [week 05 BasicNav + AppStorage](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week05)
 - Mukhlisa -- [week 5](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%205/pomodoro%20technique/pomodoro%20technique/ContentView.swift)
+- Manda -- [week05])(https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week5/Stars/week5)
 
 ## Week 04 Homework
 

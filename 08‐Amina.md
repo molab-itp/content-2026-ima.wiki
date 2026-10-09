@@ -150,3 +150,7 @@ Warning screenshot
 
 Updated if statement
 
+**final project brainstorming**
+* I want to keep working on this music app to see where I can go with it by adding more features. One thing I want to explore is adding live audio editing, like a pocket DJ station.
+* Adding animations would be another important step - a DJ app would have to be very dependent on the user's input and interactions, so I will be delving deeper into the User Interface Controls and Animation chapters in SwiftUI by example.
+

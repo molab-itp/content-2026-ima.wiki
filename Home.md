@@ -14,6 +14,7 @@ Welcome to the content-2026-ima wiki!
 - Johnny -- [week05](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week05)
 - siksaka - [week 5](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week4/Week4/Week4)
 - Maggie - [week 5](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%205/week%205)
+- ryan - [week 5](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week5/week5.xcodeproj)
 ## Week 04 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/04_swiftui.md#homework-week04)

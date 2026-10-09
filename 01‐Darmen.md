@@ -49,7 +49,7 @@ week 5 app -- a SwiftUI app with 4 pages (tabs)
 
 - **Clock** – shows the current time and updates every second using a `Timer`.
 - **Timer** – a 10 second countdown with Start, Stop and Reset buttons.
-- **Fonts** – shows different fonts: a built-in iOS font (Telugu MN), the system font, and a font I downloaded from Google Fonts (Pacifico). I loaded the font in code, so I did not need to change the Info.plist.
+- **Fonts** – shows different fonts: the system font, and a font I downloaded from Google Fonts (Pacifico). I loaded the font in code, so I did not need to change the Info.plist.
 - **Score** – you log in with your name and change a score with + and − buttons. The page shows your best score and an emoji that changes with the score. I used `@AppStorage`, so the name and score are saved after the app is closed.
 
 - The most challenging part was getting the custom font to work, because you have to use the font's exact PostScript name.

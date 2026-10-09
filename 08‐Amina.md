@@ -140,6 +140,7 @@ Reflection: This chapter was very helpful for the week's project - I have alread
 
 week 5 app -- [Music to Sleep Update](https://github.com/am13870/molab-2026-ima-amina/tree/main/week05/homework_week05)
 * I extended last week's app by adding another page - sleep monitor. It uses motion detector sensor data for two new features: stillness timer, which turns the music off when the phone is untouched for a certain number of seconds, and shuffle, which is triggered by shaking the phone and switches to the next song in the queue.
+* Seismometer class example was an important reference for my Motion Detector page.
 * Testing part was an important step here: first of all, I realised that the shuffle feature was a little unclear, since there was no visual proof that the song was switched. As such, I added a text that displays which song is on now and whether it is playing or was paused by the stillness counter.
 * While testing I also noticed that the counter could go past the limit and the progress bar had nowhere left to fill. When no music was playing, the && was false, so nothing reset. When I got back to Xcode I got a warning (see screenshot). I ended up changing the if statement a little, so that the counter resets at the limit now and the music is stopped only if it is playing. 
 <img width="507" height="96" alt="image" src="https://github.com/user-attachments/assets/c4042fe1-6067-4765-8f44-21685e7610a4" />

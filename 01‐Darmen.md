@@ -8,9 +8,32 @@ encountered issues. emojis are two characters wide, spaces are one - my shapes c
 
 # Week 2
 
-https://docs.swift.org/swift-book/documentation/the-swift-programming-language/functions - on this website did everything till "Functions". It is a bit different from Python, but kind of similar still. (around 2h)
+**practice02**
 
-ascii art using an eagle and the sun https://github.com/darveloff/mobile-app-class/blob/main/week02/MyPlayground.playground/Contents.swift (around 1h)
+"The Swift Programming Language"
+
+Chapters: Collection Types -> Functions
+
+| Day | Topic | Hours | Issues / errors |
+|-----|-------|-------|-----------------|
+| 1 | Collection Types | 1 | none |
+| 2 | Control Flow | 1 | none |
+| 3 | Functions | 2 | argument labels (like `saying text:`) were confusing at first |
+
+Total hours: 4
+
+Reflection: Collection Types and Control Flow were easy to follow, and I used arrays and `for` loops a lot in my playground this week. Functions took longer, because a parameter can have two names: one used when you call the function and one used inside it. After writing my own functions like `bubble(saying:)` it made sense, and the code became much easier to read.
+
+**homework02 (18/09/2026)**
+
+week 2 playground -- ASCII art conversation between a sun and an eagle
+
+- I loaded two ASCII drawings (a sun and an eagle) from text files and split them into an array of lines.
+- I wrote small functions to put two drawings side by side, add empty rows above a drawing, and make a speech bubble that fits the text.
+- The sun says "hey. you are in my sky." and the eagle answers "i was here first, bird." At the end both are shown together.
+
+- The most challenging part was lining up two drawings next to each other, because each line has a different length and needs extra spaces.
+- Next I want to add more characters and maybe make the conversation random.
 
 # Week 3
 **practice03**

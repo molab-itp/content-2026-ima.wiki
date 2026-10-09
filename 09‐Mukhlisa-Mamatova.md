@@ -48,6 +48,5 @@ resource: https://www.hackingwithswift.com/quick-start/swiftui
 
 time spent: 4 hours
 
-project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%203/week%203/week%203/ContentView.swift
-
+project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%205/pomodoro%20technique/pomodoro%20technique/ContentView.swift
 progress and issues: this week I continued working with last week's project to expand it with the class examples. I added App storage so it remembers the sound picked last time. furthermore, I added motion detection on phone, so when you shake your phone the timer resets. some of the issues I ran into was figuring out all the class materials because I skipped the previous classing it took me some time to cover all the examples. 

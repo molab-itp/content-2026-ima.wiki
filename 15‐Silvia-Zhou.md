@@ -1,7 +1,17 @@
+
+## Silvia Week06 HW Documentation
+
+This week, I continued developing my Coffee Test app from Week 05. The app was already using @AppStorage to save the user’s best time, so this week I explored another way of saving local data using JSON. I created a TestResult model using Codable and used JSONEncoder and JSONDecoder to save and load multiple test results. Each time the user spills the coffee, the survival time is added to the saved test history.
+I also added a new Test History page. Users can access the history from the home page or directly after finishing a test. The saved results remain available after closing and reopening the app.
+
+One challenge was understanding the difference between @AppStorage and saving data as JSON. @AppStorage worked well for a single value like bestTime, but I needed JSON to save a collection of previous test results.I also had some Xcode project and installation issues while testing the app on my iPhone, which I fixed before continuing to test the data-saving feature.
+- Silvia -- [week06](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week06-hw/week06/week06storage)
+
 ## Silvia Week05 HW Documentation
 his week, I worked with NavigationStack, NavigationLink, AppStorage, and device motion in SwiftUI. I first created a basic navigation app with multiple views and used @AppStorage to save information even after the app is closed. I then explored Apple’s Bubble Level sample and used CoreMotion to read the phone’s X and Y tilt values.Instead of keeping the Bubble Level as a separate tool, I turned the project into a small game called “DON’T SPILL IT!” The idea is to keep the phone balanced for as long as possible without “spilling” the coffee. The app now has a Home screen, a How to Play screen, and the Coffee Test screen. The Coffee Test uses the phone’s motion data to move a circle based on the tilt of the device. It gives feedback such as “PERFECT” and “CAREFUL,” and if the phone tilts too far, the player spills the coffee and the timer stops. I also used @AppStorage to save the player’s best time.
 
 One challenge I encountered was getting MotionManager to work with ObservableObject and @Published. I received errors because the project was missing Combine, so I added import Combine. I also had a signing issue when testing the app on my phone because the Bundle Identifier was still using a placeholder. After changing the Bundle Identifier and selecting my development team, I was able to install and test the app on my iPhone.Another challenge was adjusting the motion sensitivity. At first, the phone needed to tilt too far before anything happened, which made the game feel too easy. I increased the visual movement of the bubble, lowered the spill threshold, made the PERFECT range smaller, and increased the motion update rate. After testing these values on the phone, the interaction felt much more responsive and game-like. This week helped me understand how navigation, persistent data, and hardware sensors can work together as part of one app experience rather than as separate features.
+- Silvia -- [week05](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week05-hw/week05App)
 
 
 ## Silvia Week04 HW Documentation

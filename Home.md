@@ -27,6 +27,7 @@ Welcome to the content-2026-ima wiki!
 - Darmen - [week 5](https://github.com/darveloff/molab-2026-ima-darmen/blob/main/week%205/week5/week5/ContentView.swift)
 - Amina - [week 5](https://github.com/am13870/molab-2026-ima-amina/tree/main/week05/homework_week05)
 - Joyce - [Week 05](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2005%20paint%20game)
+- Claire - [Week05](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week05)
 
 ## Week 04 Homework
 

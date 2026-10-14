@@ -8,6 +8,9 @@ Welcome to the content-2026-ima wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week06)
 - Maggie -- [Week 06](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%206)
+- Silvia -- [week06](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week06-hw/week06)
+
+
 ## Week 05 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/05_data.md#homework-week05)

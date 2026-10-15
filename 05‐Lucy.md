@@ -15,9 +15,38 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 03 | Unwrap + TRY + days 15–16 | 4.5 | [Canvas-Explore](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/week03/homework-week3) |
 | 04 | – | – | [SongPlayer](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week04) |
 | 05 | – | 3 | [BasicNav](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week05) |
+| 06 | iDine JSON save/load + Router example (AI-assisted) | – | [iDine + JSON](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week06) |
 
 21.5 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
+
+## week 06: iDine + JSON order saving
+
+[Week06 project, notes, and checks](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week06) · [assignment](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/06_data.md#homework-week06)
+
+progress:
+- iDine now saves its order to `order.json` in the app's Documents directory and loads it when the app starts. Adding and deleting items both save, including an empty order. The total comes from the restored items.
+- the class Router example is also in Week06. The README connects the examples to `@State`, `@Environment`, `@Observable`, `didSet`, `Codable`, and error handling.
+- automated checks cover restoring orders and totals, duplicate food, deletion, first launch, and a damaged JSON file. Run instructions are in the README.
+- the iPhone simulator build and all eight model checks passed. Screenshots in the README show the same five-item order before and after stopping and relaunching the app.
+
+problems:
+- the starter order lived only in memory, so it disappeared when the app exited. The new observer saves whenever the array changes, including direct deletion from the list.
+- repeated menu items share a menu-item ID; the Order list now uses a separate row position for each occurrence.
+- an unreadable file needs an explicit error message. Loading leaves the original file in place, and failed saves also show a message.
+
+plans:
+- review the save/load flow and apply the same idea to a small HabitaBull workout log.
+- continue Swift fundamentals practice; no new practice hours are recorded for this assisted implementation.
+
+questions:
+- when should file saving move off the main thread?
+- when would a growing workout log benefit from SwiftData instead of JSON?
+- what is a good recovery flow for a damaged saved file?
+
+sources / AI assistance:
+- based on [molab-itp/06-iDine](https://github.com/molab-itp/06-iDine) / [Paul Hudson's iDine](https://github.com/twostraws/iDine), plus [06-Router](https://github.com/molab-itp/06-Router).
+- OpenAI Codex (ChatGPT), October 15, 2026, implemented the persistence extension, storage status, duplicate-row fix, checks, and documentation, and assisted with verification and the wiki update. This is AI-assisted work based on the class examples.
 
 ## week 05: BasicNav + AppStorage
 

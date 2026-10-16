@@ -18,6 +18,7 @@ Welcome to the content-2026-ima wiki!
 - Mukhlisa -- [week 06](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%205)
 - lucastricanico -- [week 6 mate timer + JSON round log](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week06/MateTimer)
 - Darmen [week06](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week06)
+- oddhorse [week 06](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week06/phone%20throwing)
 
 ## Week 05 Homework
 

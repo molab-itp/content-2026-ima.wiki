@@ -13,6 +13,7 @@ Welcome to the content-2026-ima wiki!
 - siksaka -- [week 6](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week6)
 - Johnny -- [week 06](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week06)
 - ryan -- [week6](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week6)
+- Manda -- [week 06](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week6)
 
 ## Week 05 Homework
 

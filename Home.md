@@ -34,7 +34,7 @@ Welcome to the content-2026-ima wiki!
 - Maggie - [week 5](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%205/week%205)
 - ryan - [week 5](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week5/week5.xcodeproj)
 - lucastricanico -- [week 5 mate timer + AppStorage settings](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week05/MateTimer)
-- Darmen - [week 5](https://github.com/darveloff/molab-2026-ima-darmen/blob/main/week%205/week5/week5/ContentView.swift)
+- Darmen - [week05](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week05)
 - Amina - [week 5](https://github.com/am13870/molab-2026-ima-amina/tree/main/week05/homework_week05)
 - Joyce - [Week 05](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2005%20paint%20game)
 - Claire - [Week05](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week05)
@@ -57,7 +57,7 @@ Welcome to the content-2026-ima wiki!
 - Manda - [Week 04](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week4)
 - Claire - [Week04](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week04/Week04)
 - Mukhlisa - [week 4](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%204/pomodoro%20technique/pomodoro%20technique)
-- Darmen - [week 4](https://github.com/darveloff/molab-2026-ima-darmen/blob/main/week%2004/week04/week04/ContentView.swift)
+- Darmen - [week04](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week04)
 - Amina - [week 04: Music to Sleep](https://github.com/am13870/molab-2026-ima-amina/tree/main/week04/homework_week04/homework_week4/homework_week04)
 - John - [week 4: birds](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week04/birds)
 
@@ -78,7 +78,7 @@ Welcome to the content-2026-ima wiki!
 - Johnny - [Week 03](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week03)
 - Joyce - [Week 03](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2003%20multi%20View/ima-week03-HW)
 - Mukhlisa [week 3](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%203/week%203/week%203/ContentView.swift)
-- Darmen [week03](https://github.com/darveloff/mobile-app-class/tree/main/week03/week3app)
+- Darmen [week03](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week03)
 - Amina [week03](https://github.com/am13870/molab-2026-ima-amina/tree/main/week03/homework_week03/homework_week03)
 - Claire [week03](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week03/Week03/Week03)
 - john [week 3](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week03)
@@ -90,7 +90,7 @@ Welcome to the content-2026-ima wiki!
 **Week 02 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week02)
-- Darmen -- [week02](https://github.com/darveloff/mobile-app-class/blob/main/week02/MyPlayground.playground/Contents.swift)
+- Darmen -- [week02](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week02)
 - Silvia Zhou -- [week 2 ascii](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)
 - oddhorse -- [week 2](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week02)
 - Amina -- [week 2 playground](https://github.com/am13870/molab-2026-ima-amina/blob/main/week02/MyPlayground2.playground/Pages/homework_week02.xcplaygroundpage/Contents.swift)

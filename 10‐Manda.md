@@ -26,3 +26,12 @@ I made a Simon Says game. I heavily relied on the class examples [05-TimerDemo](
 
 You play by clicking on the start button first, and the app will play a sequence of 5 color taps. You click them on reverse order to get it correct. I thought that would be more challenging.
 For the final project, I also want to make a game.
+
+# Week 6
+I added a game history to my Simon Says game. Every round is saved to a file, so your past games are still there after you close and reopen the app. There’s a new History page that lists each game as Correct or Incorrect, with the newest one at the top. I followed the class example [06-ImageEditDemoJSON](https://github.com/molab-itp/06-ImageEditDemoJSON) step by step and changed it to save games instead of images. [week6](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week6)
+
+I also copied the saved file (history.json) into my week6 folder so you can see what the data looks like.
+
+Problems: Xcode gave me two warnings. I fixed one by adding encoding: .utf8 and the other by using Text(verbatim:). I also learned that an iPhone app can only save files inside its own private folder.
+
+Plans: Add levels, so each level has one more light than the last.

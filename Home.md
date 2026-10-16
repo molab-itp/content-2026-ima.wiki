@@ -10,6 +10,7 @@ Welcome to the content-2026-ima wiki!
 - Maggie -- [Week 06](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%206)
 - Silvia -- [week06](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week06-hw/week06)
 - lucy -- [week 06 iDine + JSON order saving](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week06)
+- siksaka -- [week 6](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week6)
 
 
 ## Week 05 Homework

@@ -122,3 +122,28 @@ Problems: `@AppStorage` doesn't work inside an `@Observable` class, so the saved
 Plans: try the BubbleLevel and Seismometer sensor demos on my phone, and start researching the final project (something that only makes sense on a phone).
 
 Questions: none
+
+## Week 06
+
+**Part 1 — Swift fundamentals & SwiftUI**
+
+100 Days of SwiftUI (https://www.hackingwithswift.com/100/swiftui), Days 25-27
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 25 | Milestone: Projects 1-3 | 2 | none |
+| 26 | Project 4 (BetterRest), part one | 2 | none |
+| 27 | Project 4 (BetterRest), part two | 2 | none |
+
+Total hours: 6
+
+**Part 2 — Mate timer + JSON round log**
+
+[Week06/MateTimer](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week06/MateTimer)
+— replaced the saved round counter from Week 05 with a full log of rounds stored as JSON, using `Codable` and save/load helpers adapted from 06-ImageEditDemoJSON. Every finished round is saved with its date and how long it actually ran (including +30s taps) to `rounds.json` in the documents directory. The Rounds tab now shows today's count plus a history list with swipe to delete and a Clear button. Settings (round length, chime) stay in `@AppStorage`.
+
+Problems: needed to decide what goes where — `@AppStorage` is fine for a couple of small settings, but a growing list of records belongs in a file. Dates need the same `.iso8601` strategy on both the encoder and the decoder or loading fails. Having real dates in the log also got rid of last week's "day as a string" workaround, since rounds today can be counted with `Calendar.isDateInToday`.
+
+Plans: look at the Router model (06-Router) for navigation, and keep researching the final project.
+
+Questions: none

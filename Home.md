@@ -13,6 +13,7 @@ Welcome to the content-2026-ima wiki!
 - siksaka -- [week 6](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week6)
 - Johnny -- [week 06](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week06)
 - ryan -- [week6](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week6)
+- Claire -- [week06](https://github.com/hungrykoala3/molab-2026-ima-Claire/blob/main/Week06/Week06/ContentView.swift)
 - Manda -- [week 06](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week6)
 - Mukhlisa -- [week 06](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%205)
 - lucastricanico -- [week 6 mate timer + JSON round log](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week06/MateTimer)

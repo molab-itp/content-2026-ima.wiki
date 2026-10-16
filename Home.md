@@ -12,7 +12,7 @@ Welcome to the content-2026-ima wiki!
 - lucy -- [week 06 iDine + JSON order saving](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week06)
 - siksaka -- [week 6](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week6)
 - Johnny -- [week 06](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week06)
-
+- ryan -- [week6](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week6)
 
 ## Week 05 Homework
 

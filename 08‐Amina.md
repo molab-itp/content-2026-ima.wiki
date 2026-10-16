@@ -155,3 +155,40 @@ Updated if statement
 * I want to keep working on this music app to see where I can go with it by adding more features. One thing I want to explore is adding live audio editing, like a pocket DJ station.
 * Adding animations would be another important step - a DJ app would have to be very dependent on the user's input and interactions, so I will be delving deeper into the User Interface Controls and Animation chapters in SwiftUI by example.
 
+
+# week 06
+
+**practice06**
+
+"SwiftUI by Example"
+
+Chapters: 
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 1 |  |  | none |
+| 2 |  |  | none |
+| 3 |  |  | none |
+| 4 |  |  | none |
+| 5 |  |  | none |
+
+Total hours: 4
+
+Reflection: 
+
+**homework06 (16/10/2026)**
+
+week 6 app -- [Jukebox App]()
+
+**final project brainstorming**
+
+
+
+**Midterm checklist**
+  - [] weekly description of homework progress/challenges in your wiki page
+  - [] added jht9629-nyu as collab on your repo
+  - [] uploaded at least one photo in MoGallery TestFlight App
+  - [] able to build and run example apps own iPhone
+  - [] installed Xcode 27
+  - [] watched at least one WWDC video
+

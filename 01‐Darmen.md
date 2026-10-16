@@ -131,3 +131,27 @@ week 5 app -- a SwiftUI app with 4 pages (tabs)
 
 - The most challenging part was getting the custom font to work, because you have to use the font's exact PostScript name.
 - Next I want to add more pages and try connecting them, for example using the score from one page in another page.
+
+# Week 6
+
+Chapters: Protocols -> Memory Safety
+
+| Day | Topic | Hours | Issues / errors |
+|-----|-------|-------|-----------------|
+| 1 | Protocols | 1 | none |
+| 2 | Generics | 1 | none |
+| 3 | Opaque and Boxed Protocol Types | 1 | hard to understand `some` vs `any` |
+| 4 | Automatic Reference Counting | 1 | none |
+| 5 | Memory Safety | 1 | none |
+
+Total hours: 5
+
+Reflection: Protocols and Generics were clear after a few small examples. Opaque and Boxed Protocol Types was the hardest, because `some` and `any` look similar. I also noticed that SwiftUI uses `some View` everywhere, so this topic helped me understand my own code.
+
+**homework06 (16/10/2026)**
+
+week 6 app -- my week 5 app with a new **Layers** page (5 tabs in total)
+
+- **Layers** – you pick a symbol, a color and a size, and each new layer is stacked on top of the others in a `ZStack`. The layers are saved as JSON, so they stay after the app is closed. I used the same idea as the 06-ImageEditDemoJSON demo: a `Codable` model that is saved to a file.
+- The most challenging part was saving and loading the layers with `JSONEncoder` and `JSONDecoder`.
+- Next I want to add an edit screen, so I can change a layer after I add it.

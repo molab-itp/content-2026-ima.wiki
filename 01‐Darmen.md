@@ -1,9 +1,5 @@
 # Week 1
 
-**practice01**
-
-"The Swift Programming Language"
-
 Chapters: About Swift -> Strings and Characters
 
 | Day | Topic | Hours | Issues / errors |
@@ -32,10 +28,6 @@ week 1 playground -- emoji shapes
 
 # Week 2
 
-**practice02**
-
-"The Swift Programming Language"
-
 Chapters: Collection Types -> Functions
 
 | Day | Topic | Hours | Issues / errors |
@@ -60,9 +52,6 @@ week 2 playground -- ASCII art conversation between a sun and an eagle
 - Next I want to add more characters and maybe make the conversation random.
 
 # Week 3
-**practice03**
-
-"The Swift Programming Language"
 
 Chapters: Closures -> Methods
 
@@ -89,9 +78,6 @@ week 3 app -- a "10 Print" random pattern app with 2 pages (tabs)
 - Next I want to try more shapes and colors, and maybe animate the pattern.
 
 # Week 4
-**practice04**
-
-"The Swift Programming Language"
 
 Chapters: Subscripts -> Optional Chaining
 
@@ -118,10 +104,6 @@ week 4 app -- my first SwiftUI app with 2 pages (tabs)
 - Next I want to add more pages, try different fonts, and save data in the app.
 
 # Week 5
-
-**practice05**
-
-"The Swift Programming Language"
 
 Chapters: Error Handling -> Extensions
 

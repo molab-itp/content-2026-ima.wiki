@@ -52,8 +52,8 @@ I didn't realize simulator can added stop point, and throught my code was breaki
 ### Week 06 Progress
 
 - **Resource:** [[06-ImageEditDemoJSON](https://github.com/molab-itp/06-ImageEditDemoJSON)](https://github.com/molab-itp/06-ImageEditDemoJSON), W3Schools Swift, and [Core Animation Basics](https://www.youtube.com/watch?v=93bfh3GK79s)
-- **Progress:** Worked on saving game results with Codable and JSON. Adapted my Week 02 light artwork into an app by separating point generation from drawing. Used AI to look at week 05 and try to use it to suggest other way I can write samiliar feature. 
+- **Progress:** Worked on saving game results with Codable and JSON. Adapted my Week 02 light artwork into an app by separating point generation from drawing. Used AI to look at week 05 and try to use it to suggest other way I can write similar feature. 
 - **Time spent:** 6hr 
 - **Project:** Week 06 data storage and light artwork
-- **Testing:** running in simulater 
-- **Issues:**
+- **Testing:** running in simulator 
+- **Issues:** during class, professor's simulator have an seem to have an extra clicking feature that I don't remember writing about and I don't have this feature on my end, I may want to look into this.

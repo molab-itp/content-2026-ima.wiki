@@ -129,6 +129,7 @@ Welcome to the content-2026-ima wiki!
 - siksaka -- [week 1 playground](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week01.playground/Pages)
 - wl3512-lab -- [week 1 text art playground](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week01/MyPlayground.playground)
 - Claire -- [week 1 assignment](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week01/Week01Playground.playground)
+[SwiftUIweeklylearningnote](https://app.notion.com/p/moLAB-Notes-3d16ca66d29580ceb52ae30b9ea76a5e)
 - lucastricanico -- [week 1 text art playground (Uruguay flag)](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week01/MyPlayground.playground)
 - M-Manda -- [week 1 playground](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week1/MyPlayground1.playground/Pages)
 - Johnny -- [week 1 playground](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week01)

@@ -1,3 +1,13 @@
+Silvia Week07 HW Documentation
+For this week, I created a Photo Puzzle app using SwiftUI and PhotosPicker. Instead of applying filters to a photo, I wanted to make the selected image interactive by turning it into a small puzzle.
+
+The app allows the user to choose a photo from their photo library. After the image is selected, it is divided into a 3×3 grid with nine individual pieces.The user can shuffle the puzzle and select two pieces to swap their positions. I also added a move counter, reset button, and a completion check that shows a message when all the pieces return to their original positions.Through this project, I learned how to use PhotosPicker to access images from the photo library and how to crop a single image into multiple smaller UIImage pieces.
+
+The biggest challenge was figuring out how to divide one image into nine pieces while keeping each crop in the correct position.I also needed a way to remember where every piece originally belonged. I solved this by giving each puzzle piece an ID and checking whether the IDs returned to the correct order.Another challenge was deciding how the user should move the pieces. Instead of implementing drag-and-drop, I kept the interaction simple: the user selects one piece and then another piece to swap them.
+
+I would like to experiment with different difficulty levels, such as 3×3 and 4×4 puzzles.I also want to add a Hold to Peek interaction that temporarily shows the original photo while the user is solving the puzzle.
+
+- Silvia -- [week07](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week07-hw/silvia-week07-hw)
 
 ## Silvia Week06 HW Documentation
 

@@ -1,1 +1,2 @@
 Claire
+Claire -- [week 1 assignment](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week01/Week01Playground.playground) [SwiftUIweeklylearningnote](https://app.notion.com/p/moLAB-Notes-3d16ca66d29580ceb52ae30b9ea76a5e)

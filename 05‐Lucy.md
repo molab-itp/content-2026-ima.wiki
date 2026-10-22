@@ -4,7 +4,7 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 
 - **coded before:** mostly JS / p5.js, some Python, a bit of Arduino. swift is new
 - **fav app:** I Am Sober. on day one it asks why you're quitting and shows it back to you on bad days. stole that idea for a gym app
-- **final project idea:** a one-handed gym logger that works offline in a basement gym. maybe a native version of a web app I already made (haptics + rest timer)
+- **final project:** [HabitaBull](https://github.com/wl3512-lab/habitabull-ios), the native iOS version of my lifting web app ([habitabull.vercel.app](https://habitabull.vercel.app)). one-handed, works offline in a basement gym. planning to put it on the App Store. research: [final-research.md](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/blob/main/Week07/final-research.md)
 
 ## tracker
 
@@ -16,9 +16,42 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 04 | – | – | [SongPlayer](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week04) |
 | 05 | – | 3 | [BasicNav](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week05) |
 | 06 | iDine JSON save/load + Router example (AI-assisted) | 4.5 | [iDine + JSON](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week06) |
+| 07 | Progress Pics photo app + HabitaBull WWDC research (AI-assisted) | – | [Progress Pics](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week07) |
 
 26 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
+
+## week 07: Progress Pics
+
+[Week07 app, screenshots, and checks](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week07) · [assignment](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/07_photo.md#homework-week07) · [final project research](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/blob/main/Week07/final-research.md)
+
+built on the class Instafilter demo, but with two photos: a before/after progress-pic compare, a test run of a progress feature for HabitaBull
+
+progress:
+- pick a before and an after (PhotosPicker, so the app only ever gets those 2 photos). it reads when each was taken from the EXIF data and says how many days apart they are. if the after is older, a Swap button shows up
+- same Core Image look on both (Original / Mono / Noir / Sepia), plus "even out lighting" (Core Image auto-enhance on each photo)
+- drag a line across to compare, or side by side. share button makes a 1080px side-by-side card with ImageRenderer
+- 20 automated checks on the photo code (EXIF date, sideways photos turned upright, shrinking, day counting, every look, the lighting fix). builds with no warnings
+- part 1: midterm checklist is in my repo README. part 3: WWDC research for HabitaBull, 7 phone-only ideas
+
+problems:
+- photos have more than one date in them. the EXIF "original" date is when it was taken, the TIFF date is when it was last edited. sips showed me the wrong one. the app uses DateTimeOriginal
+- phone photos are often stored sideways with an orientation tag. CGImageSource with the "with transform" option turns them upright
+- the before photo sits on top of the after, cut off with a mask at the line. both need the exact same frame or they don't line up
+- opening a 12 MP photo froze the screen for a moment, so that moved off the main thread with Task.detached
+
+plans:
+- HabitaBull is the final. next: Live Activity rest timer on the lock screen (the timer already stores an end date, so it should fit), then an Action button / Control Center "start rest"
+- add progress pics to HabitaBull as a tab, maybe with a camera ghost of the last pic so you stand in the same spot
+
+questions:
+- keep progress pics in the app's own storage (more private) or leave them in Photos?
+- do some apps strip the EXIF date when a photo is shared (AirDrop, iCloud, chat apps)?
+- anything to know about TestFlight before the final?
+
+sources / AI assistance:
+- based on [molab-itp/07-Instafilter](https://github.com/molab-itp/07-Instafilter) / Paul Hudson's Instafilter
+- Claude (Anthropic), October 22, 2026, wrote the app code, checks, README, and research notes and made the simulator screenshots. AI-assisted work
 
 ## week 06: iDine + JSON order saving
 

@@ -215,8 +215,10 @@ Reflection:
 
 **homework07 (23/10/2026)**
 
-week 7 app -- [Music to Sleep Update]()
-
+week 7 app -- [Film Development App]()
+* Idea for this app comes from my experience of developing film rolls over the summer - this is a very challenging process, and at least one shot gets ruined by light exposure every time. In this app you get to take four shots yourself, watch them develop, and then discover that a random one was overexposed.
+* PHPickerViewController was replaced with UIPickerViewController to make sure that camera photos can be added, not the ones from the library. I learned about this from a Hacking with Swift lesson: https://www.hackingwithswift.com/example-code/uikit/how-to-use-uipickerview
+* Working with UIKit in general was a new step for me - I had to assemble the picker object and set up a separate class to receive its callbacks, since the photo library calls a function on the delegate but does not return anything.
 
 **final project brainstorming**
 * Following Professor's advice, I started exploring Audiokit Cookbook and 100-lines-of-code-Audiokit-Examples. These resources are relevant to my final project idea, and I had an opportunity to dive deeper into learning how I can use microphone to record samples on the go in a convenient way.

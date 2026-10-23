@@ -152,7 +152,7 @@ Questions: none
 
 **Part 1 — Midterm checklist & Swift fundamentals**
 
-Added the midterm checklist to my [repo README](https://github.com/lucastricanico/molab-2026-ima-lucastricanico#readme) and added `node_modules` / `**/xcuserdata/` to `.gitignore` (nothing tracked needed removing). Still to do: MoGallery photo upload (waiting on access).
+Added the midterm checklist to my [repo README](https://github.com/lucastricanico/molab-2026-ima-lucastricanico#readme) and added `node_modules` / `**/xcuserdata/` to `.gitignore` (nothing tracked needed removing). Everything on the checklist is done.
 
 100 Days of SwiftUI (https://www.hackingwithswift.com/100/swiftui), Days 28-30
 

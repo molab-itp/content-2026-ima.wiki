@@ -242,12 +242,12 @@ Chapters: Images, shapes, and media
 | 4 |  |  | none |
 | 5 |  |  | none |
 
-Total hours: 4
+Total hours: 
 
 Reflection: 
 
 
-**homework07 (30/10/2026)**
+**homework08 (30/10/2026)**
 
 week 8 app -- [Video App]()
 

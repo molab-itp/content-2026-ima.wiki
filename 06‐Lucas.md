@@ -152,7 +152,7 @@ Questions: none
 
 **Part 1 — Midterm checklist & Swift fundamentals**
 
-Added the midterm checklist to my [repo README](https://github.com/lucastricanico/molab-2026-ima-lucastricanico#readme) and added `node_modules` / `**/xcuserdata/` to `.gitignore` (nothing tracked needed removing). Still to do: MoGallery photo upload (waiting on access) and running an app on my own iPhone.
+Added the midterm checklist to my [repo README](https://github.com/lucastricanico/molab-2026-ima-lucastricanico#readme) and added `node_modules` / `**/xcuserdata/` to `.gitignore` (nothing tracked needed removing). Still to do: MoGallery photo upload (waiting on access).
 
 100 Days of SwiftUI (https://www.hackingwithswift.com/100/swiftui), Days 28-30
 
@@ -171,6 +171,6 @@ Total hours: 6
 
 Problems: `PhotosPicker` only gives back references to the photos, so each one has to be loaded with `loadTransferable` (async, since it may come from iCloud). Full-size camera photos are huge, so they get shrunk to thumbnails before going on the cards. Rotating the card 180° to flip it also mirrored the photo, so the face side gets flipped back with `scaleEffect(x: -1)`. Needed an `isChecking` flag so you can't flip a third card while two are being compared.
 
-Plans: run it on my own iPhone, and keep researching the final project with WWDC videos/sample code — something that only works on a phone.
+Plans: keep researching the final project with WWDC videos/sample code — something that only works on a phone.
 
 Questions: none

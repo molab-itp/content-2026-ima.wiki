@@ -17,6 +17,7 @@ Welcome to the content-2026-ima wiki!
 - Maggie -- [Week07](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%207)
 - lucastricanico -- [week 7 photo memory game](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week07/PhotoMemory)
 - Darmen --[week 7](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week07)
+- Siksaka -- [week6](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week7)
 
 ## Week 06 Homework
 
@@ -39,6 +40,7 @@ Welcome to the content-2026-ima wiki!
 - oddhorse [week 06](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week06/phone%20throwing)
 - Joyce Li [week06](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2006%20/week%2006%20game%20storage)
 - Amina [week06](https://github.com/am13870/molab-2026-ima-amina/tree/main/week06/homework_week06)
+
 
 ## Week 05 Homework
 

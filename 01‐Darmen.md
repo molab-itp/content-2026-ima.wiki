@@ -155,3 +155,38 @@ week 6 app -- my week 5 app with a new **Layers** page (5 tabs in total)
 - **Layers** – you pick a symbol, a color and a size, and each new layer is stacked on top of the others in a `ZStack`. The layers are saved as JSON, so they stay after the app is closed. I used the same idea as the 06-ImageEditDemoJSON demo: a `Codable` model that is saved to a file.
 - The most challenging part was saving and loading the layers with `JSONEncoder` and `JSONDecoder`.
 - Next I want to add an edit screen, so I can change a layer after I add it.
+
+# Week 7
+
+Chapters: Access Control -> Types
+
+| Day | Topic | Hours | Issues / errors |
+|-----|-------|-------|-----------------|
+| 1 | Access Control | 1 | none |
+| 2 | Advanced Operators | 1 | none |
+| 3 | About the Language Reference | 0.5 | none |
+| 4 | Lexical Structure | 1 | none |
+| 5 | Types | 1.5 | hard to understand all the different kinds of types |
+
+Total hours: 5
+
+Reflection: Access Control and Advanced Operators were clear after a few small examples, for example using `private` to hide a property. The Language Reference was harder to read than the other chapters, because it describes the rules of the language in a very formal way. Types was the longest chapter and the hardest, because there are many kinds (function types, tuple types, optional types and more). I understood it better when I connected it to the code in my own app.
+
+**homework07 (23/10/2026)**
+
+week 7 app -- my week 6 app with a new **Stickers** page (6 tabs in total). It is based on the Instafilter example from class, with my own twist.
+
+**Progress**
+- You pick a photo with `PhotosPicker` and change it with a Core Image filter (Sepia, Pixellate, Blur and more) using an intensity slider.
+- My twist: you can add emoji stickers on top of the photo and drag them around with a finger. This is the same idea as the layers in week 6.
+- The Save button makes one picture of the photo and stickers together with `ImageRenderer` and saves it to the Photos app.
+
+**Problems**
+- The photo showed up turned 90 degrees. Core Image ignores the photo's orientation, so I redraw the photo upright before using the filter.
+- Saving did nothing after I tapped "Don't Allow". Now the app asks for permission, and if it is denied it shows a message and a button to open Settings.
+- The app crashed sometimes. Big photos were too large for the filters, so I shrink the photo when it is picked.
+
+**Plans**
+- Add text captions on the photo, using the custom font from week 5.
+- Let stickers be resized and rotated, not only moved.
+- Show a small preview of each filter before choosing it.

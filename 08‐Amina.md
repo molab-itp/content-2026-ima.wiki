@@ -215,8 +215,9 @@ Reflection:
 
 **homework07 (23/10/2026)**
 
-week 7 app -- [Film Development App]()
+week 7 app -- [Film Development App](https://github.com/am13870/molab-2026-ima-amina/tree/main/week07/homework07)
 * Idea for this app comes from my experience of developing film rolls over the summer - this is a very challenging process, and at least one shot gets ruined by light exposure every time. In this app you get to take four shots yourself, watch them develop, and then discover that a random one was overexposed.
+* I used Instafilter.swift sample code from class as a reference, code structure and multiple functions come from there: e.g. ImageSaver.swift was left unchanged, and the Core Image logic comes from applyProcessing(). Four photos were used instead of one, this was the main change, together with the second layer of effects for the damaged shot.
 * PHPickerViewController was replaced with UIPickerViewController to make sure that camera photos can be added, not the ones from the library. I learned about this from a Hacking with Swift lesson: https://www.hackingwithswift.com/example-code/uikit/how-to-use-uipickerview
 * Working with UIKit in general was a new step for me - I had to assemble the picker object and set up a separate class to receive its callbacks, since the photo library calls a function on the delegate but does not return anything.
 

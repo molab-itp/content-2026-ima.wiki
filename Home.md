@@ -15,6 +15,7 @@ Welcome to the content-2026-ima wiki!
 - Mukhlisa -- [week07](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%207)
 - ryan -- [Week07](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/Week07)
 - Maggie -- [Week07](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%207)
+- lucastricanico -- [week 7 photo memory game](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week07/PhotoMemory)
 
 ## Week 06 Homework
 

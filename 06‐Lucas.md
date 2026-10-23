@@ -147,3 +147,30 @@ Problems: needed to decide what goes where — `@AppStorage` is fine for a coupl
 Plans: look at the Router model (06-Router) for navigation, and keep researching the final project.
 
 Questions: none
+
+## Week 07
+
+**Part 1 — Midterm checklist & Swift fundamentals**
+
+Added the midterm checklist to my [repo README](https://github.com/lucastricanico/molab-2026-ima-lucastricanico#readme) and added `node_modules` / `**/xcuserdata/` to `.gitignore` (nothing tracked needed removing). Still to do: MoGallery photo upload (waiting on access) and running an app on my own iPhone.
+
+100 Days of SwiftUI (https://www.hackingwithswift.com/100/swiftui), Days 28-30
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 28 | Project 4 (BetterRest), part three | 2 | none |
+| 29 | Project 5 (Word Scramble), part one | 2 | none |
+| 30 | Project 5 (Word Scramble), part two | 2 | none |
+
+Total hours: 6
+
+**Part 2 — Photo Memory: memory game with your own photos**
+
+[Week07/PhotoMemory](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week07/PhotoMemory)
+— a memory game where the cards are photos from your camera roll. Pick 2-8 photos with `PhotosPicker` (multi-select version of what 07-Instafilter uses), each photo becomes a pair of cards, then match them in as few moves as possible. Based on my earlier [memorygame-ios-app](https://github.com/lucastricanico/memorygame-ios-app) (NYC landmarks loaded from Back4App), rebuilt the class way: one `@Observable` GameModel shared with `.environment` instead of `ObservableObject`/`@Published`, and local photos instead of an API. Cards flip with `rotation3DEffect`, and the best score is saved with `@AppStorage`.
+
+Problems: `PhotosPicker` only gives back references to the photos, so each one has to be loaded with `loadTransferable` (async, since it may come from iCloud). Full-size camera photos are huge, so they get shrunk to thumbnails before going on the cards. Rotating the card 180° to flip it also mirrored the photo, so the face side gets flipped back with `scaleEffect(x: -1)`. Needed an `isChecking` flag so you can't flip a third card while two are being compared.
+
+Plans: save the picked photos so they're still there after relaunch (like the week 6 JSON saving), run it on my own iPhone, and keep researching the final project with WWDC videos/sample code — something that only works on a phone.
+
+Questions: none

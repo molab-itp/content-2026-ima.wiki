@@ -167,10 +167,10 @@ Total hours: 6
 **Part 2 — Photo Memory: memory game with your own photos**
 
 [Week07/PhotoMemory](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week07/PhotoMemory)
-— a memory game where the cards are photos from your camera roll. Pick 2-8 photos with `PhotosPicker` (multi-select version of what 07-Instafilter uses), each photo becomes a pair of cards, then match them in as few moves as possible. Based on my earlier [memorygame-ios-app](https://github.com/lucastricanico/memorygame-ios-app) (NYC landmarks loaded from Back4App), rebuilt the class way: one `@Observable` GameModel shared with `.environment` instead of `ObservableObject`/`@Published`, and local photos instead of an API. Cards flip with `rotation3DEffect`, and the best score is saved with `@AppStorage`.
+— a memory game where the cards are photos from your camera roll. Pick 2-8 photos with `PhotosPicker` (multi-select version of what 07-Instafilter uses), each photo becomes a pair of cards, then match them in as few moves as possible. Based on my earlier [memorygame-ios-app](https://github.com/lucastricanico/memorygame-ios-app) (NYC landmarks loaded from Back4App), rebuilt the class way: one `@Observable` GameModel shared with `.environment` instead of `ObservableObject`/`@Published`, and local photos instead of an API. Cards flip with `rotation3DEffect`, and the best score is saved with `@AppStorage`. The picked photos are saved too, using the week 6 JSON technique (06-ImageEditDemoJSON): each photo is written as a `.jpg` in the documents directory, and `photos.json` lists the file names, so the photos are still there after relaunching.
 
 Problems: `PhotosPicker` only gives back references to the photos, so each one has to be loaded with `loadTransferable` (async, since it may come from iCloud). Full-size camera photos are huge, so they get shrunk to thumbnails before going on the cards. Rotating the card 180° to flip it also mirrored the photo, so the face side gets flipped back with `scaleEffect(x: -1)`. Needed an `isChecking` flag so you can't flip a third card while two are being compared.
 
-Plans: save the picked photos so they're still there after relaunch (like the week 6 JSON saving), run it on my own iPhone, and keep researching the final project with WWDC videos/sample code — something that only works on a phone.
+Plans: run it on my own iPhone, and keep researching the final project with WWDC videos/sample code — something that only works on a phone.
 
 Questions: none

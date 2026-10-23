@@ -253,4 +253,4 @@ week 8 app -- [Video App]()
 
 
 **final project brainstorming**
-* Audio and Music section https://developer.apple.com/documentation/samplecode/
+* WWDC Audio and Music section https://developer.apple.com/documentation/samplecode/

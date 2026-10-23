@@ -64,6 +64,6 @@ I didn't realize simulator can added stop point, and throught my code was breaki
 * Resource: [07-Instafilter](https://github.com/molab-itp/07-Instafilter), [What’s new in the Photos picker — WWDC22](https://developer.apple.com/videos/play/wwdc2022/10023/), and Apple documentation for CGContext and reading pixel data.
 * Progress: Adapted the teacher’s Instafilter example to import photos. Watched WWDC22 to understand how PhotosPicker selects and loads photos. Added Original, Sepia, and Black & White options, followed by pixelation with a slider to control the number of columns. Used my Week 02 drawing skills to draw colored blocks. Used AI to help write and explain the code, especially reading pixel colors.
 * Time spent: 5hr + 2hr exploring for final project 
-* Project: Week 07 Photo Editor game
+* Project: [Week 07 Photo Editor game](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/week%2007%20photo%20edit)
 * Testing: test on simulator
 * Issues: I understood how to calculate the grid and draw rectangles, but did not know how to read the color at each cell’s center. used AI (chat 6.1 sol) to suggest for finding Apple documentation I should looked at for my need. 

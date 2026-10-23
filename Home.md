@@ -32,6 +32,7 @@ Welcome to the content-2026-ima wiki!
 - Darmen [week06](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week06)
 - oddhorse [week 06](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week06/phone%20throwing)
 - Joyce Li [week06](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2006%20/week%2006%20game%20storage)
+- Amina [week06](https://github.com/am13870/molab-2026-ima-amina/tree/main/week06/homework_week06)
 
 ## Week 05 Homework
 

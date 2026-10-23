@@ -38,7 +38,7 @@ Plans: Add levels, so each level has one more light than the last.
 
 # Week 7
 
-I made a “vocab a day” app where you add a picture for today’s word (from your library or the camera), put a filter, text, time and location on it, and it all saves to JSON. I used [06-ImageEditDemoJSON](https://github.com/molab-itp/06-ImageEditDemoJSON), [07-Instafilter](https://github.com/molab-itp/07-Instafilter) and [07-PhotoPickBlender](https://github.com/molab-itp/07-PhotoPickBlender), plus a few new things from outside class: [onAppear](https://www.hackingwithswift.com/quick-start/swiftui/how-to-respond-to-view-lifecycle-events-onappear-and-ondisappear), [formatted(date:time:)](https://developer.apple.com/documentation/foundation/date/formatted(date:time:)) and [UIImagePickerController](https://developer.apple.com/documentation/uikit/uiimagepickercontroller). [week7](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week7)
+I made a “vocab a day” app where you add a picture for today’s word from your library, put a filter, text, time and location on it, and it all saves to JSON. I used [06-ImageEditDemoJSON](https://github.com/molab-itp/06-ImageEditDemoJSON), and [07-Instafilter](https://github.com/molab-itp/07-Instafilter), plus a few new things from outside class: [onAppear](https://www.hackingwithswift.com/quick-start/swiftui/how-to-respond-to-view-lifecycle-events-onappear-and-ondisappear) and [formatted(date:time:)](https://developer.apple.com/documentation/foundation/date/formatted(date:time:)). [week7](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week7)
 
 Problems: Filters sometimes flip the photo, which I'm guessing also happens in Instafilter.
 

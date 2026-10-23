@@ -61,7 +61,7 @@ I didn't realize simulator can added stop point, and throught my code was breaki
 
 ## Week 07 Progress
 
-Resource: [[07-Instafilter](https://github.com/molab-itp/07-Instafilter)](https://github.com/molab-itp/07-Instafilter), [[What’s new in the Photos picker — WWDC22](https://developer.apple.com/videos/play/wwdc2022/10023/)](https://developer.apple.com/videos/play/wwdc2022/10023/), and Apple documentation for CGContext and reading pixel data.
+Resource: [07-Instafilter](https://github.com/molab-itp/07-Instafilter), [What’s new in the Photos picker — WWDC22](https://developer.apple.com/videos/play/wwdc2022/10023/), and Apple documentation for CGContext and reading pixel data.
 
 Progress: Adapted the teacher’s Instafilter example to import photos. Watched WWDC22 to understand how PhotosPicker selects and loads photos. Added Original, Sepia, and Black & White options, followed by pixelation with a slider to control the number of columns. Used my Week 02 drawing skills to draw colored blocks. Used AI to help write and explain the code, especially reading pixel colors.
 

@@ -162,23 +162,32 @@ Updated if statement
 
 "SwiftUI by Example"
 
-Chapters: 
+Chapters: Working with static text; Images, shapes, and media
 
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
-| 1 |  |  | none |
-| 2 |  |  | none |
-| 3 |  |  | none |
-| 4 |  |  | none |
-| 5 |  |  | none |
+| 1 | How to make TextField uppercase or lowercase using textCase(), How to show text and an icon side by side using Label, How to mark content as a placeholder using redacted()| 1 | none |
+| 2 | How to mark content as private using privacySensitive(), How to render Markdown content in text | 1 | none |
+| 3 | How to customize the way links are opened, How to let users select text, How to give label icons a fixed width| 1 | none |
+| 4 | How to draw images using Image views, How to adjust the way an image is fitted to its space, How to tile an image | 1 | none |
+| 5 | How to render images using SF Symbols, How to render a gradient, How to use images and other views as backgrounds| 1 | none |
 
-Total hours: 4
+Total hours: 5
 
 Reflection: 
+* Several of the things explained in these classes I have already used without knowing they had names - e.g. Label is how the Home Screen buttons in my app combine icon and text. 
+* I tend to spend extra time on aligning elements properly, so a separate lesson on adjusting the image fit was very helpful - padding and responsiveness are challenging in SwiftUI, especially when it comes to icons of different width. I started noticing how in some of my classmates' projects arrows for audio play often get squashed, and I tried to fix this in my app.
 
 **homework06 (16/10/2026)**
 
-week 6 app -- [Jukebox App]()
+week 6 app -- [Music to Sleep Update](https://github.com/am13870/molab-2026-ima-amina/tree/main/week06/homework_week06)
+* This iteration of the app includes a new page - "good night notes". It allows to record a voice note of your friends or family saying good night, and when the music stops playing after timer runs out you can choose a note to be played once. I imagine this to be a warm touch to the whole experience, especially useful for people who are far away from their loved ones.
+* I used the sample code from class, 06-Voice-Recorder, and took most of the page's functionality from it - including AudioPlayer.swift, RecordingDataModel.swift, Helper.swift (with an added noteName function), and AudioRecorder.swift (with recordings saved under a person's name instead of a timestamp).
+* One challenging step was to figure out the microphone permissions - see screenshot below.
+<img width="831" height="320" alt="Screenshot 2026-10-22 at 17 21 05" src="https://github.com/user-attachments/assets/403192f0-eec9-4a8f-9ec0-ccc6eaf52b12" />
 
 **final project brainstorming**
+* I decided to keep working with sounds and audio libraries for the final project, but potentially abandoned the Music to Sleep app and go into something more challenging, closer to the PocketDJ idea - a synthesiser-inspired app.
+* I will be exploring gadgets by Teenage Engineering for inspiration on the form and function, but I will limit the scope of actions so that the app is actually doable by the end of semester.
+
 

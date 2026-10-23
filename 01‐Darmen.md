@@ -190,3 +190,4 @@ week 7 app -- my week 6 app with a new **Stickers** page (6 tabs in total). It i
 - Add text captions on the photo, using the custom font from week 5.
 - Let stickers be resized and rotated, not only moved.
 - Show a small preview of each filter before choosing it.
+- Researching interesting stuff for final project.

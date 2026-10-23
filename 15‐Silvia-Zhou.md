@@ -1,3 +1,27 @@
+
+## Silvia Week08 HW Documentation
+For this week’s video media assignment, I created Emotion Lens, a live camera app that explores how different emotions can change the way we visually experience the same environment.
+The app uses the iPhone camera and allows the user to switch between different moods. Each mood applies a different visual effect to the live video:
+* Normal — original camera view
+* Happy — brighter, warmer, and more saturated
+* Calm — cooler and softer
+* Dreamy — slightly blurred and brighter
+* Lonely — black and white
+* Chaos — highly saturated with stronger contrast
+I started by creating a new SwiftUI project and setting up a basic live camera using AVFoundation. After getting the camera working on my iPhone, I changed the camera setup so that I could access individual video frames.
+I then used CoreImage to manipulate each frame before displaying it in the SwiftUI interface. I created several mood options and connected each button to a different combination of image filters.
+The final app lets the user point the camera at their environment and change the visual mood of the live video in real time.
+
+One of the first problems I encountered was getting CameraModel to conform to ObservableObject. I learned that I needed to import Combine so that the model could work with @StateObject and update the SwiftUI interface.
+I also had a crash when I first tested the app on my iPhone because the project did not have a camera usage description. I fixed this by adding Privacy - Camera Usage Description in the project’s Info settings.
+Another challenge was realizing that a normal AVCaptureVideoPreviewLayer only displays the original camera feed. To manipulate the live video, I needed to use AVCaptureVideoDataOutput to access the individual frames and apply Core Image filters before displaying them.
+
+I would like to experiment with more customized combinations of filters instead of relying only on individual Core Image effects. I could also add controls for filter intensity so the user can decide how strongly each emotion affects the camera view.
+In the future, I could add video recording so users can save their filtered videos.
+
+- Silvia -- [week08](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week08-hw)
+
+
 ## Silvia Week07 HW Documentation
 For this week, I created a Photo Puzzle app using SwiftUI and PhotosPicker. Instead of applying filters to a photo, I wanted to make the selected image interactive by turning it into a small puzzle.
 

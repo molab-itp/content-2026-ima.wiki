@@ -1,5 +1,13 @@
 Welcome to the content-2026-ima wiki!
 
+## Week 08 Homework
+
+- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/08_video.md#homework-week08)
+
+**Week 08 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week08)
+
 ## Week 07 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/07_photo.md#homework-week07)
@@ -42,7 +50,6 @@ Welcome to the content-2026-ima wiki!
 - oddhorse [week 06](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week06/phone%20throwing)
 - Joyce Li [week06](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week%2006%20/week%2006%20game%20storage)
 - Amina [week06](https://github.com/am13870/molab-2026-ima-amina/tree/main/week06/homework_week06)
-
 
 ## Week 05 Homework
 

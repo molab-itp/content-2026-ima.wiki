@@ -202,10 +202,10 @@ Chapters: Images, shapes, and media
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
 | 1 | How to display solid shapes, How to fill and stroke shapes at the same time | 1 | none |
-| 2 | How to draw part of a solid shape using trim(), When should you use ContainerRelativeShape?| 0.5 | none |
+| 2 | How to draw part of a solid shape using trim(), When should you use ContainerRelativeShape? | 0.5 | none |
 | 3 | How to play movies with VideoPlayer | 0.5 | none |
 | 4 | How to integrate SpriteKit using SpriteView, How to load a remote image from a URL | 1 | none |
-| 5 | [How to get custom colors and transparency with SF Symbols, How to dynamically adjust the color of an SF Symbol, How to let users select pictures using PhotosPicker| 1 | none |
+| 5 | How to get custom colors and transparency with SF Symbols, How to dynamically adjust the color of an SF Symbol, How to let users select pictures using PhotosPicker| 1 | none |
 
 Total hours: 4
 
@@ -224,3 +224,33 @@ week 7 app -- [Film Development App](https://github.com/am13870/molab-2026-ima-a
 **final project brainstorming**
 * Following Professor's advice, I started exploring Audiokit Cookbook and 100-lines-of-code-Audiokit-Examples. These resources are relevant to my final project idea, and I had an opportunity to dive deeper into learning how I can use microphone to record samples on the go in a convenient way.
 * Most importantly, modifying the audio from those samples will be the most challenging step (as I expect) - the Tuner part of the Cookbook was the most insightful part explaining my opportunities with this feature.
+
+
+# week 08
+
+**practice08**
+
+"SwiftUI by Example"
+
+Chapters: Images, shapes, and media
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 1 |  |  | none |
+| 2 |  |  | none |
+| 3 |  |  | none |
+| 4 |  |  | none |
+| 5 |  |  | none |
+
+Total hours: 4
+
+Reflection: 
+
+
+**homework07 (30/10/2026)**
+
+week 8 app -- [Video App]()
+
+
+**final project brainstorming**
+* Audio and Music section https://developer.apple.com/documentation/samplecode/

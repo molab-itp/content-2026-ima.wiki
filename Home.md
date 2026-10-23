@@ -11,6 +11,7 @@ Welcome to the content-2026-ima wiki!
 - Claire -- [week07](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week07)
 - lucy -- [week 07 progress pics: before/after photo compare](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week07)
 - Manda -- [week07](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week7)
+- Johnny -- [week07](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week07)
 
 ## Week 06 Homework
 

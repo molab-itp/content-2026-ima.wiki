@@ -210,7 +210,7 @@ Chapters: Images, shapes, and media
 Total hours: 4
 
 Reflection: 
-* The last day of practice was the most insightful for the current and the final project: I am planning to design custom pictograms for the synthesizer (for the final), so learning how to adjust the SF Symbols was a good example of my upcoming work with the button symbols.
+* The last day of practice was very helpful for both the current and the final project: I am planning to design custom pictograms for the synthesizer (for the final), so learning how to adjust the SF Symbols was a good example of my upcoming work with the button symbols.
 * PhotosPicker was directly relevant to this week's work, and we have already seen its functionality in the MoGallery application - it was interesting to explore how it actually works in detail.
 
 **homework07 (23/10/2026)**

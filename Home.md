@@ -14,6 +14,7 @@ Welcome to the content-2026-ima wiki!
 - Johnny -- [week07](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week07)
 - Mukhlisa -- [week07](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%207)
 - ryan -- [Week07](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/Week07)
+- Maggie -- [Week07](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%207)
 
 ## Week 06 Homework
 

@@ -19,6 +19,7 @@ Welcome to the content-2026-ima wiki!
 - Darmen --[week 7](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week07)
 - Siksaka -- [week7](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week7)
 - Amina -- [week07](https://github.com/am13870/molab-2026-ima-amina/tree/main/week07/homework07)
+- Joyce --[Week 07](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/week%2007%20photo%20edit)
 
 ## Week 06 Homework
 

@@ -35,3 +35,13 @@ I also copied the saved file (history.json) into my week6 folder so you can see 
 Problems: Xcode gave me two warnings. I fixed one by adding encoding: .utf8 and the other by using Text(verbatim:). I also learned that an iPhone app can only save files inside its own private folder.
 
 Plans: Add levels, so each level has one more light than the last.
+
+# Week 7
+
+I made a “vocab a day” app where you add a picture for today’s word (from your library or the camera), put a filter, text, time and location on it, and it all saves to JSON. I used [06-ImageEditDemoJSON](https://github.com/molab-itp/06-ImageEditDemoJSON), [07-Instafilter](https://github.com/molab-itp/07-Instafilter) and [07-PhotoPickBlender](https://github.com/molab-itp/07-PhotoPickBlender), plus a few new things from outside class: [onAppear](https://www.hackingwithswift.com/quick-start/swiftui/how-to-respond-to-view-lifecycle-events-onappear-and-ondisappear), [formatted(date:time:)](https://developer.apple.com/documentation/foundation/date/formatted(date:time:)) and [UIImagePickerController](https://developer.apple.com/documentation/uikit/uiimagepickercontroller). [week7](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week7)
+
+Problems: Filters sometimes flip the photo, which I'm guessing also happens in Instafilter.
+
+Plans: Build a real calendar that shows each day’s picture, and add a new word every day. Add a camera feature where you can take a picture and upload it inside the app. Add a voice recording so you can check if you're saying it correctly. Maybe a test with a step count so you can only test yourself after walking certain number of steps, because I heard walking is good for memory. I also wanna track the location of where the photo is uploaded so you cannot add too many photos from a same location, and forced to go out and explore to hunt for photos.
+
+Questions: What’s the best way to keep a photo’s rotation after filtering?

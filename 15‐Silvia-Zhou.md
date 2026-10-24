@@ -1,17 +1,11 @@
 
 ## Silvia Week09 HW Documentation
 
-Progress
-
 This week, I chose Option 1 and worked with the MakeItSo tutorial from the class repository.
 
 I first downloaded and opened the MakeItSo Xcode project. The Firebase SDK was already included in the class project, so I used the existing SDK version instead of installing a new one.
 
-Then I created my own Firebase project called week09 using my personal Google account. I registered the MakeItSo app in Firebase using my Xcode Bundle Identifier:
-
-com.sz4635silvia.MakeItSo
-
-After registering the app, I downloaded a new GoogleService-Info.plist file from Firebase.
+Then I created my own Firebase project called week09 using my personal Google account. I registered the MakeItSo app in Firebase using my Xcode Bundle Identifier, After registering the app, I downloaded a new GoogleService-Info.plist file from Firebase.
 
 The original MakeItSo project already contained a Firebase configuration file, so I removed the old GoogleService-Info.plist and replaced it with the new one connected to my own Firebase project. I made sure the new file was added to the MakeItSo target in Xcode.
 

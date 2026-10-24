@@ -53,6 +53,8 @@ What is the best way to connect multiple users to one shared profile or space?
 
 How should user permissions be handled when one person creates the shared space and invites other people?
 - Silvia -- [week09](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week09-hw)
+[Final Project Proposal](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/tree/main)
+
 
 ## Silvia Week08 HW Documentation
 For this week’s video media assignment, I created Emotion Lens, a live camera app that explores how different emotions can change the way we visually experience the same environment.

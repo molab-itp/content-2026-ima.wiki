@@ -7,6 +7,7 @@ Welcome to the content-2026-ima wiki!
 **Week 08 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week08)
+- Silvia -- [week08](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week08-hw)
 
 ## Week 07 Homework
 

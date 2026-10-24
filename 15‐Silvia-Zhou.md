@@ -1,4 +1,59 @@
 
+## Silvia Week09 HW Documentation
+
+Progress
+
+This week, I chose Option 1 and worked with the MakeItSo tutorial from the class repository.
+
+I first downloaded and opened the MakeItSo Xcode project. The Firebase SDK was already included in the class project, so I used the existing SDK version instead of installing a new one.
+
+Then I created my own Firebase project called week09 using my personal Google account. I registered the MakeItSo app in Firebase using my Xcode Bundle Identifier:
+
+com.sz4635silvia.MakeItSo
+
+After registering the app, I downloaded a new GoogleService-Info.plist file from Firebase.
+
+The original MakeItSo project already contained a Firebase configuration file, so I removed the old GoogleService-Info.plist and replaced it with the new one connected to my own Firebase project. I made sure the new file was added to the MakeItSo target in Xcode.
+
+I also created a Cloud Firestore database in test mode. After running the app, I added a reminder and confirmed that the reminder appeared in my Firestore database. This showed that the app was successfully reading and writing data through Firebase.
+
+Problems
+
+One issue I encountered was that the project initially tried to open ContentView, but there was no ContentView in the MakeItSo project. I changed the starting view to RemindersListView, which allowed the project to run.
+
+I also had a problem with my Firebase configuration file. The new file I downloaded was automatically named:
+
+GoogleService-Info 2.plist
+
+Firebase could not recognize this file because it expects the configuration file to be named exactly:
+
+GoogleService-Info.plist
+
+I found that the old configuration file was still inside the project. I deleted the old file, renamed my new Firebase configuration file to GoogleService-Info.plist, and then cleaned and ran the project again.
+
+After this change, Firebase initialized correctly and the app successfully connected to my Firestore database.
+
+I also added:
+
+**/GoogleService-Info.plist
+
+to my .gitignore file so that my personal Firebase configuration would not be uploaded to GitHub.
+
+Plans
+
+For my final project, I am interested in using Firebase again for PawHome, a shared pet-care application.
+
+I want to explore how multiple users could access the same pet profile and contribute updates such as feeding, walks, appointments, vaccinations, photos, and notes.
+
+Questions
+
+How should I organize Firestore collections when multiple users share access to the same data?
+
+What is the best way to connect multiple users to one shared profile or space?
+
+How should user permissions be handled when one person creates the shared space and invites other people?
+- Silvia -- [week09](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week09-hw)
+
 ## Silvia Week08 HW Documentation
 For this week’s video media assignment, I created Emotion Lens, a live camera app that explores how different emotions can change the way we visually experience the same environment.
 The app uses the iPhone camera and allows the user to switch between different moods. Each mood applies a different visual effect to the live video:

@@ -17,9 +17,39 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 05 | – | 3 | [BasicNav](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week05) |
 | 06 | iDine JSON save/load + Router example (AI-assisted) | 4.5 | [iDine + JSON](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week06) |
 | 07 | Progress Pics photo app + HabitaBull WWDC research (AI-assisted) | 3 | [Progress Pics](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week07) |
+| 08 | Ghost Cam on the class CameraRecorder (AI-assisted) | – | [Ghost Cam](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08) |
 
 29 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
+
+## week 08: Ghost Cam
+
+[Week08 app + README](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08) · [assignment](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/08_video.md#homework-week08) · [final project research](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/blob/main/Week07/final-research.md)
+
+built on the class 08-CameraRecorder (Core Image filters on the live camera + record to Photos). my twist: a Ghost effect that leaves motion trails, like TouchDesigner's Feedback TOP but on the phone
+
+progress:
+- new Ghost effect: every frame gets mixed with the frame before it (`CIDissolveTransition`), so anything that moves leaves a fading trail. still things look normal
+- pink slider for trail length (0 = no trail, 0.95 = long smeary trails), only shows while Ghost is on. bound straight to the `@Observable` model with `$model.trail`
+- recording goes through the same filter function as the preview, so the trails end up in the saved video too
+- part 1: Week01–Week07 folders are all in my repo already
+- builds for the simulator with no errors. still need to run it on my phone and record a clip (the simulator has no camera)
+
+problems:
+- first idea for keeping the last frame was keeping the filter output. a `CIImage` is only a recipe, so every frame would contain every earlier frame's recipe and the app would choke. saving the rendered `CGImage` instead cuts the chain
+- getting the class app to build at all: an Xcode build-service error that went away on retry, and the old `videoOrientation` API, now `videoRotationAngle` (notes in the CameraRecorder README)
+
+plans:
+- HabitaBull final: Live Activity rest timer first, then an Action button "start rest"
+- new idea from this week: a form-check camera for a set, with the set timer burned into the video, using this same record-with-a-filter code
+
+questions:
+- is mixing full-size frames every frame OK for battery, or should the ghost run on a smaller image?
+- for a form-check recorder, is AVAssetWriter (like the class app) or AVCaptureMovieFileOutput the better choice?
+
+sources / AI assistance:
+- based on [molab-itp/08-CameraRecorder](https://github.com/molab-itp/08-CameraRecorder), with FrameView from 08-FilterTheWorld
+- Claude (Anthropic), October 28, 2026, suggested the ghost effect, wrote the code changes and README, ran the simulator build, and drafted this wiki entry. AI-assisted work
 
 ## week 07: Progress Pics
 

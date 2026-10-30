@@ -11,7 +11,7 @@ Welcome to the content-2026-ima wiki!
 - lucy -- [week 08 Ghost Cam: motion-trail camera](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08)
 - Manda -- [week08](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week8/VocapAppWithCamera)
 - ryan -- [week8](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/Week08)
-- darmen --[week08](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week08)
+- darmen -- [week08](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week08)
 
 ## Week 07 Homework
 

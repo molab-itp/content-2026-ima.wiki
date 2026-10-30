@@ -232,24 +232,24 @@ week 7 app -- [Film Development App](https://github.com/am13870/molab-2026-ima-a
 
 "SwiftUI by Example"
 
-Chapters: Images, shapes, and media
+Chapters: Images, shapes, and media -> View layout
 
 | Day | Topic | Hours | Issues / errors |
 | --- | --- | --- | --- |
-| 1 |  |  | none |
-| 2 |  |  | none |
-| 3 |  |  | none |
-| 4 |  |  | none |
-| 5 |  |  | none |
+| 1 | How to let users import videos using PhotosPicker, How to animate SF Symbols | 1 | none |
+| 2 | How to read the red, green, and blue values from a Color, How to combine shapes to create new shapes | 0.5 | none |
+| 3 | How to load custom colors from an asset catalog, How to create a mesh gradient, How to make SF Symbols draw themselves | 1 | none |
+| 4 | How to give a view a custom frame, How to control spacing around individual views using padding| 0.5 | none | 
+| 5 | How to provide relative sizes using GeometryReader, How to place content outside the safe area | 1 | none |
 
-Total hours: 
+Total hours: 4
 
 Reflection: 
 
 
 **homework08 (30/10/2026)**
 
-week 8 app -- [Video App]()
+week 8 app -- [Emotional Gallery]()
 
 
 **final project brainstorming**

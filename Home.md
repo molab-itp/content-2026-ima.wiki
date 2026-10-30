@@ -16,6 +16,7 @@ Welcome to the content-2026-ima wiki!
 - Maggie -- [week08](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%208)
 - Johnny --[week08](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week08)
 - lucastricanico -- [week 8 boomerang maker](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week08/Boomerang)
+- Amina -- [week08: Emotional Gallery](https://github.com/am13870/molab-2026-ima-amina/tree/main/week08/homework08/homework09)
 
 ## Week 07 Homework
 

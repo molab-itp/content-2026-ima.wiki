@@ -9,6 +9,7 @@ Welcome to the content-2026-ima wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week08)
 - Silvia -- [week08](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week08-hw)
 - lucy -- [week 08 Ghost Cam: motion-trail camera](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08)
+- Manda -- [week08](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week8/VocapAppWithCamera)
 
 ## Week 07 Homework
 

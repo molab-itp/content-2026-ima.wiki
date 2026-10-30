@@ -191,3 +191,29 @@ week 7 app -- my week 6 app with a new **Stickers** page (6 tabs in total). It i
 - Let stickers be resized and rotated, not only moved.
 - Show a small preview of each filter before choosing it.
 - Researching interesting stuff for final project.
+
+# Week 8
+
+Chapters: Expressions -> Patterns
+
+| Day | Topic        | Hours | Issues / errors |
+|-----|--------------|-------|-----------------|
+| 1   | Expressions  | 1     | none |
+| 2   | Statements   | 1     | none |
+| 3   | Declarations | 1     | none |
+| 4   | Attributes   | 1     | hard to understand what `@` attributes actually do behind the scenes |
+| 5   | Patterns     | 1     | none |
+
+Total hours: 5
+
+Reflection: Expressions and Statements were mostly review, since I already use `if`, `switch` and `guard` in my apps. Attributes was the most interesting part, because my code is full of them: `@State`, `@Observable`, `@ObservationIgnored`, `@escaping` and `@main`. Now I understand they are not magic, they just add extra behavior to a declaration. Patterns helped me understand `switch` with enum cases and `if let` / `guard let`, which I use a lot in my camera code.
+
+**homework08 (30/10/2026)**
+
+week 8 app -- **Filter Cam**, based on the 08-CameraRecorder class example
+
+- **Filter Cam** – live front camera video with Core Image filters (Noir, Comic, Pixel, Crystal, Thermal, Sepia, Twirl, Bloom). I can take a filtered photo or record a filtered video, and both are saved to the Photos library.
+- On top of the example I added a **strength slider** for the filters, a **photo button**, a **recording timer**, new filters (Noir and Twirl), and I mirrored the saved video so it looks the same as the preview.
+- The most challenging part was understanding how each camera frame goes through the filter and then gets written into the video file with `AVAssetWriter`. I also had to fix warnings: adding `import Combine` for the timer and changing `videoOrientation` to `videoRotationAngle`.
+- Xcode still shows some deprecation warnings for `AVAssetWriter` in iOS 27, but the app works fine.
+- Next I want to add a button to switch between the front and back camera.

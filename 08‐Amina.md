@@ -245,7 +245,8 @@ Chapters: Images, shapes, and media -> View layout
 Total hours: 4
 
 Reflection: 
-
+* Many of the things explained in these lessons were already covered in class - such as spacing, which I actually struggled with at first, as I used padding that was not responsive to different device sizes.
+* Making SF Symbols draw themselves and animating SF Symbols was interesting, as I want to implement this functionality into my final project.
 
 **homework08 (30/10/2026)**
 

@@ -14,6 +14,7 @@ Welcome to the content-2026-ima wiki!
 - darmen -- [week08](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week08)
 - siksaka -- [week08](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week8)
 - Maggie -- [week08](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%208)
+- Johnny --[week08](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week08)
 
 ## Week 07 Homework
 

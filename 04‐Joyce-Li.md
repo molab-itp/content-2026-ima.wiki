@@ -67,3 +67,33 @@ I didn't realize simulator can added stop point, and throught my code was breaki
 * Project: [Week 07 Photo Editor game](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/week%2007%20photo%20edit)
 * Testing: test on simulator
 * Issues: I understood how to calculate the grid and draw rectangles, but did not know how to read the color at each cell’s center. used AI (chat 6.1 sol) to suggest for finding Apple documentation I should looked at for my need. 
+
+
+## Week 08 Progress
+
+**Resources:**
+
+- [[Teacher: 07-FaceMeshUI]](https://github.com/molab-itp/07-FaceMeshUI)
+- [[Teacher: 08-CameraRecorder]](https://github.com/molab-itp/08-CameraRecorder)
+- [[Apple: Tracking and visualizing faces]](https://developer.apple.com/documentation/arkit/tracking-and-visualizing-faces)
+
+**Project:** Emoji Face Mask + Camera Recorder Practice
+
+### Progress
+
+My goal is to create an emoji mask that follows my face, changes with my expression, and can be recorded as a video. I divided this into two separate exercises in my Game Room app.
+
+For the emoji mask, I based the code on the teacher’s FaceMeshUI example. I kept the face tracking and smile/blink detection. I referenced Apple’s sample to understand how virtual content follows a face anchor. The changes replace the blue wireframe with an emoji image on a plane:
+- Neutral → 😐
+- Smiling → 😄
+- Both eyes closed → 😴
+I reused `UIGraphicsImageRenderer` from my earlier projects to create the emoji images.
+For recording, I adapted the teacher’s CameraRecorder example. I focused on the parts related to my goal: opening the camera, starting and stopping recording, writing video frames, and saving the finished video to Photos. The recording exercise currently records ordinary camera video separately from the AR mask.
+### Time: 5hr +2hr fighting with AI
+### Problems
+
+The two examples do not connect directly. FaceMeshUI uses an ARKit session, while CameraRecorder uses an AVFoundation capture session. Replacing the recorder’s preview with the AR view would not automatically change the video frames being saved.
+I added a commented-out connection sketch explaining this problem. It records my proposed approach and expected issues, rather than a tested integration. I do not yet understand how to send the rendered camera-and-emoji image into the video writer.
+
+### Testing
+checked it's proformence on my phone

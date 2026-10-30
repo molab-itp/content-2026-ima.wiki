@@ -249,8 +249,10 @@ Reflection:
 
 **homework08 (30/10/2026)**
 
-week 8 app -- [Emotional Gallery]()
-
+week 8 app -- [Emotional Gallery](https://github.com/am13870/molab-2026-ima-amina/tree/main/week08/homework08/homework09)
+* After testing the FaceMeshUI project in class, I decided to build on it for my homework, working with a face filter-like effect. I thought of adding photos to the view in a meaningful way, and came up with an idea of an "emotional gallery".
+* The app tracks one of three emotions - happy, sad, and surprised. Depending on which emotion is detected, a different slideshow of 3 photos is shown, each associated with the displayed emotion. I chose photos from my own gallery, and the associations are rather personal, so they may not evoke the same emotions in every user: happy features artworks, sad - lonely pairs of objects, surprised - food dropped on the floor.
+* I used FaceMeshUI code sample as the basis for this app. The most challenging part was to add the photo slideshow to the forehead, as I was struggling with making the pictures appear. Attaching it was easy - I made it as a child of the face node, so it moved with the head. But the rectangle was invisible at first, and then the photo never changed once it did show. The issue was that the image was set as an optional, and while the face node did not exist that line never read the tracker. Reading the emotion and image name into two constants fixed this, because now they are evaluated whether the node exists or no.
 
 **final project brainstorming**
 * WWDC Audio and Music section https://developer.apple.com/documentation/samplecode/

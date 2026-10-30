@@ -174,3 +174,32 @@ Problems: flipping the card with `rotation3DEffect` mirrored the photo, fixed it
 Plans: keep researching the final project.
 
 Questions: none
+
+## Week 08
+
+**Part 1 — Swift fundamentals & SwiftUI**
+
+100 Days of SwiftUI (https://www.hackingwithswift.com/100/swiftui), Days 31-33
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 31 | Project 5 (Word Scramble), part three | 2 | none |
+| 32 | Project 6 (Animation), part one | 2 | none |
+| 33 | Project 6 (Animation), part two | 2 | none |
+
+Total hours: 6
+
+Also checked off the new HOS-Lobby item on the midterm checklist.
+
+**Part 2 — Boomerang maker**
+
+[Week08/Boomerang](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week08/Boomerang)
+— pick a video, choose 2 seconds of it and turn it into a boomerang that plays forward and back. You can add a filter (list from 08-CameraRecorder), pick the speed and how many times it bounces, then save it to Photos or share it. Every boomerang you make is kept in a My Boomerangs tab (saved as JSON like week 6).
+
+Problems: phone videos are stored sideways, so the frames had to be rotated before filtering. Also had to shrink the frames so a whole clip fits in memory.
+
+**Final project research**
+
+Idea: Marmor, a journaling app powered by Apple Intelligence. It suggests what to write about based on your day, like songs you played, calendar events, photos and messages. Looking into Apple's JournalingSuggestions framework for the day's activity and the Foundation Models framework for the on-device AI.
+
+Questions: none

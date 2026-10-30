@@ -177,6 +177,8 @@ Questions: none
 
 ## Week 08
 
+This week I made a boomerang maker. You pick a video from your camera roll, choose 2 seconds of it, and the app turns it into a loop that plays forward and back. You can add a filter, change the speed and the number of bounces, then save it to Photos or share it. Every boomerang you make is saved in the app with the JSON approach from week 6: the JSON keeps a short record for each one and the videos are saved as separate .mov files. I also kept up with 100 Days of SwiftUI and started researching my final project.
+
 **Part 1 — Swift fundamentals & SwiftUI**
 
 100 Days of SwiftUI (https://www.hackingwithswift.com/100/swiftui), Days 31-33

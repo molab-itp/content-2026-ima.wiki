@@ -12,6 +12,7 @@ Welcome to the content-2026-ima wiki!
 - Manda -- [week08](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week8/VocapAppWithCamera)
 - ryan -- [week8](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/Week08)
 - darmen -- [week08](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week08)
+- siksaka -- [week08](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week8)
 
 ## Week 07 Homework
 

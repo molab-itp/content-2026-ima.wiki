@@ -44,4 +44,13 @@ Problems: Filters sometimes flip the photo, which I'm guessing also happens in I
 
 Plans: Build a real calendar that shows each day’s picture, and add a new word every day. Add a camera feature where you can take a picture and upload it inside the app. Add a voice recording so you can check if you're saying it correctly. Maybe a test with a step count so you can only test yourself after walking certain number of steps, because I heard walking is good for memory. I also wanna track the location of where the photo is uploaded so you cannot add too many photos from a same location, and forced to go out and explore to hunt for photos.
 
+# Week 8
+
+I added a camera and Instagram-style editing to my vocab-a-day app. You can take a picture inside the app with live camera effects, then draw on it with a marker in different colors and add text, shapes, stickers and a loupe. The time shows in the bottom-right corner, and the edited photo saves to JSON and shows up on the calendar page too. I used [08-CameraRecorder](https://github.com/molab-itp/08-CameraRecorder) for the camera, [07-Instafilter](https://github.com/molab-itp/07-Instafilter) (ImagePicker branch) for showing a UIKit screen in SwiftUI, and [Meet PaperKit (WWDC25)](https://developer.apple.com/videos/play/wwdc2025/285/) for the drawing tools. I also removed the Sepia and Black & White filters and the text and location fields to keep it simpler. [week8](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week8/VocapAppWithCamera)
+
+Problems: My drawings showed up small in the bottom-left corner and upside down in the saved photo. The canvas was screen-sized but the photo was much bigger, and Core Graphics measures from the bottom while UIKit measures from the top. I fixed it by scaling and flipping before drawing. I also had to lower my deployment target from iOS 27 to iOS 26 to run it on my phone.
+
+Plans: Build a real calendar that shows each day's picture, and add a new word every day. Add location back to the photo. For my final project, I want to make a game.
+
+Questions: How can I limit the PaperKit tool picker to only the marker instead of all of Apple's tools? Does the loupe still magnify the photo in the saved image?
 Questions: What’s the best way to keep a photo’s rotation after filtering?

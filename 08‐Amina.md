@@ -256,3 +256,8 @@ week 8 app -- [Emotional Gallery](https://github.com/am13870/molab-2026-ima-amin
 
 **final project brainstorming**
 * WWDC Audio and Music section https://developer.apple.com/documentation/samplecode/
+* I explored several apps from this section, looking for something that can be implemented in my final project - such as custom audio effects, adding haptics to imitate synthesiser button tactile interaction, encoding and decoding audio files, and using voice processing. Below are links to the helpful projects:
+* https://developer.apple.com/documentation/avfaudio/creating-custom-audio-effects
+* https://developer.apple.com/documentation/audiotoolbox/encoding-and-decoding-audio
+* https://developer.apple.com/documentation/corehaptics/playing-haptics-on-game-controllers
+* https://developer.apple.com/documentation/avfaudio/using-voice-processing

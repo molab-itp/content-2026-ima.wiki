@@ -1,5 +1,13 @@
 Welcome to the content-2026-ima wiki!
 
+## Week 09 Homework
+
+- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/09_multi.md#homework-week09)
+
+**Week 09 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week09)
+
 ## Week 08 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/08_video.md#homework-week08)

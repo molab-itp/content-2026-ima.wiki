@@ -26,7 +26,7 @@ Welcome to the content-2026-ima wiki!
 - lucastricanico -- [week 8 boomerang maker](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week08/Boomerang)
 - Amina -- [week08: Emotional Gallery](https://github.com/am13870/molab-2026-ima-amina/tree/main/week08/homework08/homework09)
 - Joyce --[week 08](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/week%2008%20emoji%20video)
-
+- Claire --[week 08](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week09)
 ## Week 07 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/07_photo.md#homework-week07)

@@ -62,7 +62,7 @@ progress:
 
 problems:
 - copied the wrong plist first. Downloads already had a `GoogleService-Info.plist` from another project, so the new one came down as `GoogleService-Info (1).plist`. caught it before running and fixed it
-- removing a due date didn't stick at first: a nil date isn't in the encoded data, so `setData(merge: true)` kept the old one. saving without merge fixed it
+- removing a due date needed a change to how it saves: a nil date isn't in the encoded data, so `setData(merge: true)` would keep the old one. took out merge before testing, and clearing a date works
 - Xcode said "Could not attach to pid" and told me to verify the code signature on the iPad simulator. signing was fine. the log shows the app got a normal stop signal (SIGTERM) about 11 seconds in, no crash report. most likely I switched to iPhone or hit Run again while it was still launching
 
 plans:

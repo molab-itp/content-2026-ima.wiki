@@ -18,7 +18,7 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 06 | iDine JSON save/load + Router example (AI-assisted) | 4.5 | [iDine + JSON](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week06) |
 | 07 | Progress Pics photo app + HabitaBull WWDC research (AI-assisted) | 3 | [Progress Pics](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week07) |
 | 08 | Ghost Cam on the class CameraRecorder (AI-assisted) | 5 | [Ghost Cam](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08) |
-| 09 | Swift fundamentals + MakeItSo Firebase setup (AI-assisted) | 2 | [MakeItSo](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09) |
+| 09 | Swift fundamentals + MakeItSo Firebase setup + due dates (AI-assisted) | 2 | [MakeItSo](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09) |
 
 36 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
@@ -57,10 +57,12 @@ progress:
 - 2 hrs of Swift fundamentals practice
 - made my own Firebase project + Firestore database (test mode), changed the team + bundle ID to `com.wl3512.MakeItSo`, swapped in my own `GoogleService-Info.plist`
 - ran it on the iPhone 17 simulator and added a reminder. "Meal prep" is in my Firestore `reminders` collection, so it really saved to the cloud
-- no Swift changes, the repo is already the finished app. how it saves: `RemindersRepository` listens with `addSnapshotListener`, and `Reminder` is `Codable` like my week 06 JSON saving, it just goes to Firestore and not a file
+- the repo is already the finished app, so I added due dates: a toggle + date picker on a reminder, the date shows under the title, and it turns red once it's late. saved to Firestore as an optional `dueDate`, so older reminders still load
+- how it saves: `RemindersRepository` listens with `addSnapshotListener`, and `Reminder` is `Codable` like my week 06 JSON saving, it just goes to Firestore and not a file
 
 problems:
 - copied the wrong plist first. Downloads already had a `GoogleService-Info.plist` from another project, so the new one came down as `GoogleService-Info (1).plist`. caught it before running and fixed it
+- removing a due date didn't stick at first: a nil date isn't in the encoded data, so `setData(merge: true)` kept the old one. saving without merge fixed it
 - Xcode said "Could not attach to pid" and told me to verify the code signature on the iPad simulator. signing was fine. the log shows the app got a normal stop signal (SIGTERM) about 11 seconds in, no crash report. most likely I switched to iPhone or hit Run again while it was still launching
 
 plans:
@@ -75,7 +77,7 @@ questions:
 
 sources / AI assistance:
 - based on [molab-itp/09-MakeItSo](https://github.com/molab-itp/09-MakeItSo) and [Peter Friese's MakeItSo tutorial](https://peterfriese.github.io/MakeItSo/tutorials/makeitso/)
-- I used Claude (Anthropic), November 5, 2026, to set up Firebase and update my wiki. AI-assisted work
+- I used Claude (Anthropic), November 5, 2026, to set up Firebase, add the due date feature, and update my wiki. AI-assisted work
 
 ## week 08: Ghost Cam
 

@@ -7,6 +7,7 @@ Welcome to the content-2026-ima wiki!
 **Week 09 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week09)
+- lucy -- [week 09 MakeItSo + final proposal draft](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09)
 
 ## Week 08 Homework
 

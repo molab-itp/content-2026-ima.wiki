@@ -75,7 +75,7 @@ questions:
 
 sources / AI assistance:
 - based on [molab-itp/09-MakeItSo](https://github.com/molab-itp/09-MakeItSo) and [Peter Friese's MakeItSo tutorial](https://peterfriese.github.io/MakeItSo/tutorials/makeitso/)
-- Claude (Anthropic), November 5, 2026, assisted with setting up Firebase, debugged the Xcode launch error, checked the Firestore data, and drafted this wiki entry + the proposal from my planning notes. AI-assisted work
+- I used Claude (Anthropic), November 5, 2026, to set up Firebase and update my wiki. AI-assisted work
 
 ## week 08: Ghost Cam
 

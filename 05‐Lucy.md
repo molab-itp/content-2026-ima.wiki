@@ -71,7 +71,6 @@ plans:
 - week 10 proposal: full week-by-week plan on this page
 
 questions:
-- is running the finished MakeItSo repo enough for "build one of the tutorial apps", or should I rebuild it from the tutorial steps?
 - MakeItSo has no sign-in, so everyone shares one list. what does a safe rule setup look like before test mode expires?
 - for HabitaBull: can Firestore be an optional backup while the app stays offline-first, or is that too much for this final?
 

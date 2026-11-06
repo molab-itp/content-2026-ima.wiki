@@ -52,7 +52,7 @@ Problems: My drawings showed up small in the bottom-left corner and upside down 
 
 Plans: Build a real calendar that shows each day's picture, and add a new word every day. Add location back to the photo. For my final project, I want to expand on paperkit and continue with my DailyVocab app.
 
-Week 09
+# Week 09
 
 Progress: I started the MakeItSo Firebase tutorial and set up my own Firebase project with Firestore. The app now connects to Firebase.
 https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week9

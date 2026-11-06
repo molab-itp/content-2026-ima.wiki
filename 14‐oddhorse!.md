@@ -21,3 +21,8 @@ Unfortunately, I think I need to pick a different idea for an app. the sensors I
 Was unsure how to put a fresh spin on video manipulation. [08-CameraRecorder](https://github.com/molab-itp/08-CameraRecorder) individually filters each frame as they come in and just stitches them together at the end, which I thought I might be able to use to my benefit. Maybe something that inserts other photos from your camera roll as frames?
 
 I decided to make the video degrade in resolution with a slider! I had to figure out how to render the frame between downscaling and upscaling it, because directly chaining them together as transforms just undoes them essentially. This exact problem is something I've run into in a lot of programmatic graphics manipulation software! I also added controls to change the resizing filter, because that really makes the outcome look different!
+
+# Week 9
+Decided to follow the FireCards tutorial. Old version stuff brought a few inconsistencies. First one was this super old version of the Firebase library being incompatible with Xcode 27, so a version bump (from v7 to v13) did the trick. It did introduce its own issues! The library used to be split into different imports that have since changed. I used Claude to help me investigate some of the more esoteric issues, but the library docs were enough to figure out what was missing or whatever most of the time.
+
+I still need to get a better idea of the MVVM model, because I need to learn how to organize these things!

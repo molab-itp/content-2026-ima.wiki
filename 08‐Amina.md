@@ -288,6 +288,7 @@ Chapters: 1-6
 Total hours: 6
 
 Reflection: 
+* This week I had been learning about the Firebase and Xcode link, which 
 
 
 **homework09 (06/11/2026)**

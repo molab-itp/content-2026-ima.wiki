@@ -269,7 +269,7 @@ Resources used:
 * https://developer.apple.com/documentation/corehaptics/playing-haptics-on-game-controllers
 * https://developer.apple.com/documentation/avfaudio/using-voice-processing
 
-# week 08
+# week 09
 
 **practice09**
 
@@ -298,6 +298,13 @@ week 9 app -- [Song Wall](https://github.com/am13870/molab-2026-ima-amina/tree/m
 * SongModel combines UserModel and ChipModel, timeAlgo was also copied from UserListView.
 * Email and password accounts were added instead of anonymous users.
 * The main challenge was to connect Firebase, as it involved a lot of research of step-by-step instructions on how to connect it to Xcode, and then troubleshooting in Xcode itself (I could not change bundle identifier from the default one, which led to difficulties with connecting to the proper Firebase project).
+
+<img width="603" height="1311" alt="IMG_1189" src="https://github.com/user-attachments/assets/f7dd2cb0-b403-4ab0-97eb-cc1fcb812b97" /> <img width="603" height="1311" alt="IMG_1190" src="https://github.com/user-attachments/assets/6f786dd7-810d-48aa-b6ae-e30c54b1596a" />
+Sign in / sign up form, starting screen
+
+<img width="603" height="1311" alt="IMG_1191" src="https://github.com/user-attachments/assets/b7b0c349-ef50-4d9c-b880-c5cb39e07924" />
+Wall of songs added by different accounts
+
 
 References:
 * [MakeItSo tutorial](https://peterfriese.github.io/MakeItSo/tutorials/makeitso/)

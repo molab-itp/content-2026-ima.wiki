@@ -26,3 +26,12 @@ I decided to make the video degrade in resolution with a slider! I had to figure
 Decided to follow the FireCards tutorial. Old version stuff brought a few inconsistencies. First one was this super old version of the Firebase library being incompatible with Xcode 27, so a version bump (from v7 to v13) did the trick. It did introduce its own issues! The library used to be split into different imports that have since changed. I used Claude to help me investigate some of the more esoteric issues, but the library docs were enough to figure out what was missing or whatever most of the time.
 
 I still need to get a better idea of the MVVM model, because I need to learn how to organize these things!
+
+## final project proposal
+* Rank albums by comparing two at a time.
+* Scoring is ranked by a Beli-style/ELO-style algorithm.
+* Log in with Spotify, import your listening history from Spotify
+    * Need to see if I can do this for real!
+    * Pulls all your albums in for you
+    * It determines every album you've saved and/or listened to at least half of the songs on
+* Why mobile? This concept in any other interaction scheme would feel a little weird! Mobile is the most comfortable place for this!

@@ -15,6 +15,7 @@ Welcome to the content-2026-ima wiki!
 - Manda -- [week9](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week9)
 - ryan -- [week9](https://github.com/jiruiryanhan/98-MoGallery-Private/tree/ryan-han/Week09)
 - Claire -- [Final Project Proposal](https://docs.google.com/document/d/1EfaK7BAIf39CpKv8sXRw5igtsf1qGjGIuoTHxRmceVI/edit?tab=t.8o9hk4p5dsch)
+- Amina -- [week09](https://github.com/am13870/molab-2026-ima-amina/tree/main/week09/homework09)
 
 ## Week 08 Homework
 

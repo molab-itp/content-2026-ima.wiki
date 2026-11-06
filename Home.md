@@ -17,6 +17,8 @@ Welcome to the content-2026-ima wiki!
 - Claire -- [Final Project Proposal](https://docs.google.com/document/d/1EfaK7BAIf39CpKv8sXRw5igtsf1qGjGIuoTHxRmceVI/edit?tab=t.8o9hk4p5dsch)
 - Amina -- [week09](https://github.com/am13870/molab-2026-ima-amina/tree/main/week09/homework09)
 - Johnny -- [week09](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week09)
+- Silvia -- [week09](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week09-hw),
+[Final Project Proposal](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/tree/main)
 
 ## Week 08 Homework
 

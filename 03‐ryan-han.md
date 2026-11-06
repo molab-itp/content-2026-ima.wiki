@@ -40,3 +40,18 @@ the playback itself came from the class example, rather than the SwiftUI tutoria
 Documentations of learning
 
 this week i worked with photospicker and core image filters through the example. I connected four audio buttons to different filters and used a slider with a binding to adjust the effect. still trying to understand better: guard let, try? and await in the image-loading function. i kept that function from the template. 
+
+## week 8
+- progress: added four filters and sounds to the camera app. original resets both.
+- problems/questions: how do i check if the sound and filter are in sync?
+- plans: test them together.
+
+## week 9
+made a study status app with molobby. switching between working and on a break worked.
+the next step is to test with two accounts and restart the app.
+
+## final project proposal
+- i want to make a realtime multiplayer tug-of-war game using phone tilt.
+- two players tilt their phones to pull a rope on screen.
+- first i'll test the tilt, then try sharing it between phones.
+- im still figuring out sensitivity and delay. havent built it yet.

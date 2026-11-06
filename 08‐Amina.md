@@ -292,7 +292,7 @@ Reflection:
 
 **homework09 (06/11/2026)**
 
-week 9 app -- [Song Wall]()
+week 9 app -- [Song Wall](https://github.com/am13870/molab-2026-ima-amina/tree/main/week09/homework09)
 * This app has two pages - sign in/sign up, for the users to authenticate themselves; and song wall itself, where users can type and add the song they last listened to and check what other people added. Each entry has a coloured music note symbol next to it.
 * AnonLobbyCloud sample code from class was used as the main reference. SongsStore is UsersStore, but fields were renamed: computed collectionRef, removing the old listener before adding a new one, addSnapshotListener block written using compactMap.
 * SongModel combines UserModel and ChipModel, timeAlgo was also copied from UserListView.
@@ -300,8 +300,8 @@ week 9 app -- [Song Wall]()
 * The main challenge was to connect Firebase, as it involved a lot of research of step-by-step instructions on how to connect it to Xcode, and then troubleshooting in Xcode itself (I could not change bundle identifier from the default one, which led to difficulties with connecting to the proper Firebase project).
 
 References:
-* (MakeItSo tutorial)[https://peterfriese.github.io/MakeItSo/tutorials/makeitso/]
-* (Add Firebase to your Apple project)[https://firebase.google.com/docs/ios/setup]
+* [MakeItSo tutorial](https://peterfriese.github.io/MakeItSo/tutorials/makeitso/)
+* [Add Firebase to your Apple project](https://firebase.google.com/docs/ios/setup)
 * class repo molab-itp/09-MakeItSo
 
 

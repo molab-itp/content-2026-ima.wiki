@@ -51,3 +51,14 @@ I added a camera and Instagram-style editing to my vocab-a-day app. You can take
 Problems: My drawings showed up small in the bottom-left corner and upside down in the saved photo. The canvas was screen-sized but the photo was much bigger, and Core Graphics measures from the bottom while UIKit measures from the top.
 
 Plans: Build a real calendar that shows each day's picture, and add a new word every day. Add location back to the photo. For my final project, I want to expand on paperkit and continue with my DailyVocab app.
+
+Week 09
+
+Progress: I started the MakeItSo Firebase tutorial and set up my own Firebase project with Firestore. The app now connects to Firebase.
+https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week9
+
+Problems: I cannot see a user on Firebase's real time analytics.
+
+Plans: Finish the "Storing data in the cloud" chapter and implement it to my final project app. For my final project, I'm expanding my Vocab a Day app with a calendar, a map of photo locations, a step-unlocked vocab test, and multiple users who can share their entries.
+
+Questions: Why don't any users show up in Firebase Analytics real-time view? How can I let users choose to share only some of their entries with others?

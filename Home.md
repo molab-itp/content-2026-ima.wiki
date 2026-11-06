@@ -11,6 +11,7 @@ Welcome to the content-2026-ima wiki!
 - siksaka -- [week 9](https://github.com/siksakas/molab-2026-ima-siksakas/wiki/Week-9-HW---Proposal)
 - lucastricanico -- [week 9 MoLobby Lobby Map + final proposal draft](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week09)
 - Mukhlisa -- [week 9](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%209/FireHabitsApp)
+- Darmen -- [week9](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week9/FireCards.xcodeproj)
 
 ## Week 08 Homework
 

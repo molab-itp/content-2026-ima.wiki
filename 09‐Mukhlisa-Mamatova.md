@@ -52,6 +52,17 @@ project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%205
 
 progress and issues: this week I continued working with last week's project to expand it with the class examples. I added App storage so it remembers the sound picked last time. furthermore, I added motion detection on phone, so when you shake your phone the timer resets. some of the issues I ran into was figuring out all the class materials because I skipped the previous classing it took me some time to cover all the examples. 
 
+# week 7
+
+Progress: I started from my diary app code and rebuilt it into a photo editing app. The app now lets me pick a photo from my library with PhotosPicker, apply four Core Image filters (Sepia, Blur, Pixelate, Noir), and change the filter strength with a slider. I also added a caption feature that draws small text onto the bottom of the photo, and a share button that saves or shares the finished picture with the caption included.
+
+Time spent: 3 hours 
+
+Project: Photo Filters is a simple iPhone app built with SwiftUI. You pick a photo, choose a filter, adjust its strength, add a short caption, and share the result. It uses PhotosPicker (from PhotosUI) to access photos and Core Image (CIFilter, CIContext) to edit them. The app keeps three versions of the image: the original, the filtered one, and the final one with the caption, so each change can be updated without redoing everything.
+
+Issues: I got the error “Cannot find type ‘UIImage’ in scope” because Xcode was set to run on a Mac. I fixed it by switching the run destination to an iPhone simulator. The Xcode preview can’t open the real photo library, so I had to test in the Simulator instead. Very long captions run off the edge of the photo. A future improvement would be to make the text wrap or shrink to fit.
+
+
 # week 9
 
 Resource: Class Firebase materials: the FireCards and MakeItSo tutorials and the official Cloud Firestore documentation, and Claude.

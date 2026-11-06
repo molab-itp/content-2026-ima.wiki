@@ -1,5 +1,13 @@
 Welcome to the content-2026-ima wiki!
 
+## Week 10 Homework
+
+- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/10_multi.md#homework-week10)
+
+**Week 10 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week09)
+
 ## Week 09 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/09_multi.md#homework-week09)
@@ -19,7 +27,7 @@ Welcome to the content-2026-ima wiki!
 - Maggie -- [week09](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%209)
 - Johnny -- [week09](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week09)
 - Silvia -- [week09](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week09-hw),
-[Final Project Proposal](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/tree/main)
+  [Final Project Proposal](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/tree/main)
 
 ## Week 08 Homework
 
@@ -40,6 +48,7 @@ Welcome to the content-2026-ima wiki!
 - Amina -- [week08: Emotional Gallery](https://github.com/am13870/molab-2026-ima-amina/tree/main/week08/homework08/homework09)
 - Joyce --[week 08](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/week%2008%20emoji%20video)
 - Claire --[week 08](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week08)
+
 ## Week 07 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/07_photo.md#homework-week07)

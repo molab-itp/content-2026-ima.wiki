@@ -217,3 +217,26 @@ week 8 app -- **Filter Cam**, based on the 08-CameraRecorder class example
 - The most challenging part was understanding how each camera frame goes through the filter and then gets written into the video file with `AVAssetWriter`. I also had to fix warnings: adding `import Combine` for the timer and changing `videoOrientation` to `videoRotationAngle`.
 - Xcode still shows some deprecation warnings for `AVAssetWriter` in iOS 27, but the app works fine.
 - Next I want to add a button to switch between the front and back camera.
+
+# Week 9
+
+**homework09 (06/11/2026)**
+
+week 9 app -- **FireCards**, based on the 09-FireCards class example
+
+- **FireCards** – flashcards saved in Firestore with anonymous sign-in. I connected the app to my own Firebase project, so the cards are saved in my own database.
+- On top of the example I added a **card counter** ("12 cards, 5 learned"), a **shuffle button**, a **search bar** for questions, **favorites** saved in Firestore, and an **edit form** to change a card's text.
+- The most challenging part was the setup, not the code. I hit Apple's App ID limit, so I reused an old bundle ID and registered it as a new iOS app in Firebase. I also had to free up disk space to build the Firebase packages.
+- New fields like `favorite` and `learned` are optional (`Bool?`), because older cards don't have them and would fail to load otherwise.
+- Shuffling kept resetting when Firestore sent updates, so I save the shuffled order and apply it again.
+- Next I want to add sorting so favorite cards show first.
+
+**Final project proposal (first draft)**
+
+**Campus Secrets** – an iOS app for leaving short voice notes at real places around NYU.
+
+- Each note appears as a locked pin on a map and only unlocks when someone is within about 30 meters of it. Walking through campus becomes a way to discover what other people thought and felt in the same spot.
+- Users can record a note wherever they are, browse nearby pins, and tap an unlocked pin to listen.
+- I plan to build it with SwiftUI, MapKit, Core Location, AVFoundation, and Firebase for storing notes and audio.
+- The main challenges will be GPS accuracy around tall buildings and demoing it in class, so I will leave notes in the classroom ahead of time.
+- If I have extra time, I will add a notification when you walk past a note.

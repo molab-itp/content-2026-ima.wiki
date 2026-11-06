@@ -210,9 +210,9 @@ Questions: none
 
 This week I wrote the first draft of my final project proposal (Marmor) and added a Lobby Map to MoLobby, where everyone in the lobby shows up live on a map.
 
-**Part 1 — Final project proposal (first draft)**
+**Part 1: Final project proposal (first draft)**
 
-**Marmor** — a journaling app powered by Apple Intelligence.
+**Marmor**: a journaling app powered by Apple Intelligence.
 
 - **Problem:** I want to journal but by the end of the day I forget what happened, and a blank page is hard to start.
 - **Idea:** Marmor looks at what you did during the day and suggests things to write about, like the songs you played, your calendar events, photos you took and people you talked to. You pick what to include and it helps you turn it into an entry.
@@ -236,9 +236,9 @@ This week I wrote the first draft of my final project proposal (Marmor) and adde
 
 Total hours: 6
 
-**Part 2 — MoLobby: Lobby Map (option 2)**
+**Part 2: MoLobby: Lobby Map (option 2)**
 
-[Week09](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week09) — forked 98-MoGallery-Private and made a `lucas` branch. Added a Map tab to MoLobby: everyone in the lobby who shares their location shows up as a pin with their profile picture, and the pins move live as people move (saved in Firestore). There's a Share my location switch to take your pin off the map.
+[Week09](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week09) — forked 98-MoGallery-Private and made my own branch. Added a Map tab to MoLobby: everyone in the lobby who shares their location shows up as a pin with their profile picture, and the pins move live as people move (saved in Firestore). There's a Share my location switch to take your pin off the map.
 
 Problems: the first location came in before the user was loaded so it never got saved, fixed by sending it again once the user is ready. Tested it with two simulators signed in as two different users in a test lobby.
 

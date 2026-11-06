@@ -239,7 +239,7 @@ Chapters: Images, shapes, and media -> View layout
 | 1 | How to let users import videos using PhotosPicker, How to animate SF Symbols | 1 | none |
 | 2 | How to read the red, green, and blue values from a Color, How to combine shapes to create new shapes | 0.5 | none |
 | 3 | How to load custom colors from an asset catalog, How to create a mesh gradient, How to make SF Symbols draw themselves | 1 | none |
-| 4 | How to give a view a custom frame, How to control spacing around individual views using padding| 0.5 | none | 
+| 4 | How to give a view a custom frame, How to control spacing around individual views using padding | 0.5 | none | 
 | 5 | How to provide relative sizes using GeometryReader, How to place content outside the safe area | 1 | none |
 
 Total hours: 4
@@ -268,3 +268,47 @@ Resources used:
 * https://developer.apple.com/documentation/audiotoolbox/encoding-and-decoding-audio
 * https://developer.apple.com/documentation/corehaptics/playing-haptics-on-game-controllers
 * https://developer.apple.com/documentation/avfaudio/using-voice-processing
+
+# week 08
+
+**practice09**
+
+"Make It So: SwiftUI and Firebase"
+
+Chapters: 1-6
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 1 | Building a Simple UI | 1 | none |
+| 2 | Building Reusable UI Components | 1 | none |
+| 3 | Connecting Your App to Firebase | 1 | none |
+| 4 | Storing Data in the Cloud | 1 | none | 
+| 5 | Dependency Injection, Authenticating Users | 2 | none |
+
+Total hours: 6
+
+Reflection: 
+
+
+**homework09 (06/11/2026)**
+
+week 9 app -- [Song Wall]()
+* This app has two pages - sign in/sign up, for the users to authenticate themselves; and song wall itself, where users can type and add the song they last listened to and check what other people added. Each entry has a coloured music note symbol next to it.
+* AnonLobbyCloud sample code from class was used as the main reference. SongsStore is UsersStore, but fields were renamed: computed collectionRef, removing the old listener before adding a new one, addSnapshotListener block written using compactMap.
+* SongModel combines UserModel and ChipModel, timeAlgo was also copied from UserListView.
+* Email and password accounts were added instead of anonymous users.
+* The main challenge was to connect Firebase, as it involved a lot of research of step-by-step instructions on how to connect it to Xcode, and then troubleshooting in Xcode itself (I could not change bundle identifier from the default one, which led to difficulties with connecting to the proper Firebase project).
+
+References:
+* (MakeItSo tutorial)[https://peterfriese.github.io/MakeItSo/tutorials/makeitso/]
+* (Add Firebase to your Apple project)[https://firebase.google.com/docs/ios/setup]
+* class repo molab-itp/09-MakeItSo
+
+
+**final project proposal**
+* Concept: "Pocket DJ" mobile app that allows you to sample urban sounds on the go and mix them into musical compositions later.
+* Problem: The city is full of sounds that get overlooked easily, but appear curious and melodic when you pay attention: crosswalk signals, turn signals in idling cars, escalators, train wheels on subway, revolving doors, reversing trucks... All of these can be recorded and collected, and then combined into an audio track that documents soundscape of your journey in the city. The issue is that there is no simple way to record, categorise, and modify them into a track - the standard voice note app is not made for sound mixing. 
+* Users: Musicians interested in recording samples on the go.
+* How I will build this: I will build on the Good Night Notes and Sleep Timer pages from my previous homework apps. The audio recorder sample will save each sample as a file in the Documents folder, sorted by category with a Picker and shown in a list with playback and swipe-to-delete. For mixing I will be referring to WWDC Audio and Music projects and move to AVAudioEngine, which can layer samples into loops and add effects like pitch shift, reverb, and delay. I will build it in stages, with an OP-1 inspired interface: a few bold controls on one compact screen.
+* Inspiration: OP-1 synthesiser by Teenage Engineering.
+* Helpful resources: All links from previous "final project brainstorming" sections. The most important references would be the WWDC sample projects from Audio and Music section.

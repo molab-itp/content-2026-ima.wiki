@@ -205,3 +205,41 @@ Problems: phone videos are stored sideways, so the frames had to be rotated befo
 Idea: Marmor, a journaling app powered by Apple Intelligence. It suggests what to write about based on your day, like songs you played, calendar events, photos and messages. Looking into Apple's JournalingSuggestions framework for the day's activity and the Foundation Models framework for the on-device AI.
 
 Questions: none
+
+## Week 09
+
+This week I wrote the first draft of my final project proposal (Marmor) and added a Lobby Map to MoLobby, where everyone in the lobby shows up live on a map.
+
+**Part 1 — Final project proposal (first draft)**
+
+**Marmor** — a journaling app powered by Apple Intelligence.
+
+- **Problem:** I want to journal but by the end of the day I forget what happened, and a blank page is hard to start.
+- **Idea:** Marmor looks at what you did during the day and suggests things to write about, like the songs you played, your calendar events, photos you took and people you talked to. You pick what to include and it helps you turn it into an entry.
+- **Why only on a phone:** your phone already knows your day (music, photos, places, calendar), and Apple Intelligence can run on the phone itself so your journal stays private.
+- **Apple frameworks to use:**
+  - JournalingSuggestions — Apple's framework made for journaling apps, gives the day's music, photos, workouts, places and people (the user picks what to share)
+  - EventKit — calendar events
+  - Foundation Models — on-device Apple Intelligence model for writing prompts and summaries
+  - SwiftData — saving entries on the device
+- **First version:** daily suggestions screen, write an entry with suggestions attached, list of past entries.
+- **If there's time:** AI summary of your week, mood tracking, a "this day last year" view.
+- **Open questions:** apps can't read Messages directly, so "people you talked to" would come from JournalingSuggestions instead. JournalingSuggestions and Foundation Models only work on a real device (and Apple Intelligence needs a newer iPhone), so I'll need to test on my phone.
+
+100 Days of SwiftUI (https://www.hackingwithswift.com/100/swiftui), Days 34-36
+
+| Day | Topic | Hours | Issues / errors |
+| --- | --- | --- | --- |
+| 34 | Project 6 (Animation), part three | 2 | none |
+| 35 | Milestone: Projects 4-6 | 2 | none |
+| 36 | Project 7 (iExpense), part one | 2 | none |
+
+Total hours: 6
+
+**Part 2 — MoLobby: Lobby Map (option 2)**
+
+[Week09](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week09) — forked 98-MoGallery-Private and made a `lucas` branch. Added a Map tab to MoLobby: everyone in the lobby who shares their location shows up as a pin with their profile picture, and the pins move live as people move (saved in Firestore). There's a Share my location switch to take your pin off the map.
+
+Problems: the first location came in before the user was loaded so it never got saved, fixed by sending it again once the user is ready. Tested it with two simulators signed in as two different users in a test lobby.
+
+Questions: none

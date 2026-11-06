@@ -51,3 +51,15 @@ time spent: 4 hours
 project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%205
 
 progress and issues: this week I continued working with last week's project to expand it with the class examples. I added App storage so it remembers the sound picked last time. furthermore, I added motion detection on phone, so when you shake your phone the timer resets. some of the issues I ran into was figuring out all the class materials because I skipped the previous classing it took me some time to cover all the examples. 
+
+# week 9
+
+Resource: Class Firebase materials: the FireCards and MakeItSo tutorials and the official Cloud Firestore documentation, and Claude.
+
+Progress: I built FireHabits, an iPhone habit tracker that saves its data in the cloud. I created my own Firebase project, connected it to my Xcode app with the Firebase package, and set up a Firestore database. The app has a Habit model, a HabitStore class with a snapshot listener that updates the screen live and handles adding, updating and deleting, and a single ContentView screen. I followed the class tutorials and added my own features: a weekly goal for each habit, a progress bar that turns green when the goal is reached, a +1 button, and a “Reset week” option. I tested it by checking that the data in the simulator matched the data in the Firebase console.
+
+Time spent: 4 hours
+
+Project: [project](add your GitHub link here]](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%209/FireHabitsApp)
+
+Issues: The hardest part was the setup. The Firebase console menu was laid out differently than I expected, and Xcode showed errors about missing modules and a missing import Combine. I fixed them by relinking the package to my app, cleaning the build and adding the import. I also had to learn new ideas like the snapshot listener and @Published, but now I can explain how data flows from the screen to Firestore and back.

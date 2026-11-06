@@ -14,6 +14,7 @@ Welcome to the content-2026-ima wiki!
 - Darmen -- [week9](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week9/FireCards.xcodeproj)
 - Manda -- [week9](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week9)
 - ryan -- [week9](https://github.com/jiruiryanhan/98-MoGallery-Private/tree/ryan-han/Week09)
+- Claire -- [Final Project Proposal](https://docs.google.com/document/d/1EfaK7BAIf39CpKv8sXRw5igtsf1qGjGIuoTHxRmceVI/edit?tab=t.8o9hk4p5dsch)
 
 ## Week 08 Homework
 

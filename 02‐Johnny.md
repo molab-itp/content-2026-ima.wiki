@@ -149,3 +149,69 @@ Project: [link](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/mai
 Source: The class’s [07-Instafilter](https://github.com/molab-itp/07-Instafilter) example was the reference for photo selection, loading, previews, and sharing. Pixel access and direct photo saving required supplementary study of [CGContext](https://developer.apple.com/documentation/coregraphics/cgcontext), [Image I/O](https://developer.apple.com/documentation/imageio), and [PHAssetCreationRequest](https://developer.apple.com/documentation/photos/phassetcreationrequest).
 
 Related algorithm reference: [Arnold’s Cat Map example](https://github.com/zhanxw/cat/blob/master/cat.py) also uses coordinate formulas and modulo to rearrange pixels. It is a comparison for understanding the idea; this app uses custom row and column shift formulas rather than the standard cat map.
+
+
+# Final Project Proposal
+
+## Museum Passport
+
+I want to make an iPhone app for discovering museums and collecting achievements through museum visits. The idea is to create a digital passport that records the museums, exhibition areas, and artworks a person has visited.
+
+The app would show the museums included in its collection on a city map. Each museum would be marked as not visited, visited, or completed. Users could tap a museum to see its information and their progress.
+
+After arriving, users would start a visit and open the museum’s floor map. The map would show exhibition areas and distinguish visited areas from those still unexplored. Tapping an area would open its introduction and featured artworks.
+
+I would like to use NFC for check-ins. Users would hold their iPhone near a checkpoint to collect a stamp for that area. Location would help identify a nearby museum, while NFC would confirm visits to specific exhibition areas. A manual check-in could be available where NFC is unavailable, with those visits marked as self-recorded.
+
+## Collection and Achievements
+
+Users would collect several types of achievements:
+
+- Museum Visit: Check in at a museum.
+- Exhibition Stamp: Visit a specific exhibition area.
+- Museum Explorer: Complete all required permanent exhibition areas.
+- City Explorer: Visit every museum in a defined city collection.
+- Artwork Discovery: Visit a featured painting or artwork.
+- Limited Exhibition: Visit a temporary exhibition during its run.
+
+Progress could continue across multiple visits. Temporary exhibitions would have separate achievements, so an exhibition closing would not remove an achievement the user had already earned.
+
+Artwork cards would include the title, artist, date, a short introduction, and a detail to look for in person. I want collecting a card to encourage users to spend time looking at the artwork.
+
+## Visit History and Rankings
+
+The app would record the date and duration of each visit, along with newly collected stamps. Users would start and end a visit themselves. If they forgot to end it, the app would ask them to confirm the ending time.
+
+Possible rankings include museums visited, exhibition areas completed, unique artworks collected, and progress in a city challenge. Visit duration would mainly be a personal record. Public rankings would be optional and distinguish verified check-ins from self-recorded visits.
+
+## First Version
+
+For the final project, I plan to start with:
+
+- One city map containing three museums.
+- One museum with an interactive floor map.
+- Five exhibition checkpoints.
+- Three collectible artworks.
+- NFC check-ins and locally saved progress.
+- Basic achievements and visit history.
+
+For the classroom demonstration, I could place NFC tags on cards representing exhibition areas. Scanning each card would update the museum map and collection.
+
+Additional cities, online rankings, and updates for temporary exhibitions would be future extensions.
+
+## Notes
+
+- Main interaction: Find a museum, start a visit, explore exhibition areas, and collect stamps.
+- iPhone features: Location services, maps, and NFC.
+- New topics to study: Reading NFC tags and connecting checkpoints to exhibition information.
+- Design questions: How can achievements encourage exploration without making museum visits feel rushed?
+- Practical challenges: Indoor location accuracy, museum floor maps, changing exhibitions, and permission to install NFC checkpoints.
+- Data questions: Which museums provide usable artwork information and current exhibition details?
+
+## References
+
+- [Apple — Building an NFC Tag-Reader App](https://developer.apple.com/documentation/corenfc/building-an-nfc-tag-reader-app)
+- [Apple — MapKit for SwiftUI](https://developer.apple.com/documentation/mapkit/mapkit-for-swiftui)
+- [Apple — Location Accuracy](https://developer.apple.com/documentation/corelocation/cllocation/horizontalaccuracy)
+- [The Metropolitan Museum of Art Collection API](https://metmuseum.github.io/)
+```

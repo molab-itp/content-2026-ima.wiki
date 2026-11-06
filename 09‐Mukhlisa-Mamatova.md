@@ -58,7 +58,8 @@ Progress: I started from my diary app code and rebuilt it into a photo editing a
 
 Time spent: 3 hours 
 
-Project: Photo Filters is a simple iPhone app built with SwiftUI. You pick a photo, choose a filter, adjust its strength, add a short caption, and share the result. It uses PhotosPicker (from PhotosUI) to access photos and Core Image (CIFilter, CIContext) to edit them. The app keeps three versions of the image: the original, the filtered one, and the final one with the caption, so each change can be updated without redoing everything.
+Project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%207/week%207/week%207/ContentView.swift
+Photo Filters is a simple iPhone app built with SwiftUI. You pick a photo, choose a filter, adjust its strength, add a short caption, and share the result. It uses PhotosPicker (from PhotosUI) to access photos and Core Image (CIFilter, CIContext) to edit them. The app keeps three versions of the image: the original, the filtered one, and the final one with the caption, so each change can be updated without redoing everything.
 
 Issues: I got the error “Cannot find type ‘UIImage’ in scope” because Xcode was set to run on a Mac. I fixed it by switching the run destination to an iPhone simulator. The Xcode preview can’t open the real photo library, so I had to test in the Simulator instead. Very long captions run off the edge of the photo. A future improvement would be to make the text wrap or shrink to fit.
 

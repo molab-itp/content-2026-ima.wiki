@@ -288,7 +288,8 @@ Chapters: 1-6
 Total hours: 6
 
 Reflection: 
-* This week I had been learning about the Firebase and Xcode link, which 
+* This week I had been learning about the Firebase and Xcode link, which was challenging to set up. Connecting Your App to Firebase was very helpful for this.
+* The last two chapters, Dependency Injection, Authenticating Users, took long to go through, but they were also the most helpful for this week's project.
 
 
 **homework09 (06/11/2026)**

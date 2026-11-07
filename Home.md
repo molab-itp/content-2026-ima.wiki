@@ -28,6 +28,8 @@ Welcome to the content-2026-ima wiki!
 - Johnny -- [week09](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/Week09)
 - Silvia -- [week09](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week09-hw),
   [Final Project Proposal](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/tree/main)
+- Joyce --[week 09](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week09/KuaKuaDuckLocal)
+
 
 ## Week 08 Homework
 

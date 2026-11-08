@@ -39,8 +39,6 @@ I plan to build the app using SwiftUI and SwiftData, focusing on creating a func
 - Test the complete user experience.
 - Prepare the final demo and documentation.
 
----
-
 ### Progress
 I have completed a clickable prototype with 64 screens, developed the visual design system, and set up the initial Xcode project with reusable SwiftUI components.
 
@@ -55,14 +53,13 @@ I will focus on implementing the core features first, starting with SwiftData, n
 - What is the best way to organize different types of pet health records in SwiftData?
 - Should I focus on completing the core app before exploring Firebase synchronization?
 
----
-
 **Feedback:** my friend.
 
 **Changes based on feedback:** To be added.
 
-## Project Links
+### Project Links
 [Silvia Final Repository](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/README.md)
+
 
 ## Silvia Week09 HW Documentation
 

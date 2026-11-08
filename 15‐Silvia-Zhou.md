@@ -41,8 +41,6 @@ I plan to build the app using SwiftUI and SwiftData, focusing on creating a func
 
 ---
 
-## Progress | Problems | Plans | Questions
-
 ### Progress
 I have completed a clickable prototype with 64 screens, developed the visual design system, and set up the initial Xcode project with reusable SwiftUI components.
 
@@ -59,15 +57,12 @@ I will focus on implementing the core features first, starting with SwiftData, n
 
 ---
 
-## Peer Feedback
-
 **Feedback:** my friend.
 
 **Changes based on feedback:** To be added.
 
 ## Project Links
-
-- **GitHub Repository:** [https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/README.md]
+[Silvia Final Repository](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/README.md)
 
 ## Silvia Week09 HW Documentation
 

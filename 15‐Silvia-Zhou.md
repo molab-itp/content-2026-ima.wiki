@@ -1,4 +1,74 @@
 
+# Silvia Week 10 Final Project Proposal
+
+### Project Description
+
+For my final project, I am developing **PawHome**, an iOS pet-care app that helps pet owners organize their pet's health records, daily activities, appointments, and caregiving information in one place.
+
+The idea came from my experience as a new dog owner and the challenges of keeping track of different types of pet-related information.
+
+The app will have four main sections: **Home, Health, Schedule, and Pet**. I also want to explore how multiple caregivers can share information and stay updated on a pet's daily care.
+
+I plan to build the app using SwiftUI and SwiftData, focusing on creating a functional prototype with essential features before exploring more advanced functions such as Firebase synchronization, document importing, and AI-assisted notes.
+
+### Week-by-Week Work Plan
+
+**Week 10 — Planning & Setup**
+- Finalize the project proposal and design system.
+- Review the interactive prototype.
+- Set up and organize the Xcode project.
+- Collect peer feedback.
+
+**Week 11 — Core Development**
+- Implement SwiftData models.
+- Build the main navigation and pet profile.
+- Develop the Home dashboard.
+
+**Week 12 — Health & Schedule**
+- Implement health records and vaccination tracking.
+- Build appointment scheduling.
+- Connect features to persistent data.
+
+**Week 13 — Daily Care & Integration**
+- Implement daily activity logging and notes.
+- Connect and test the main features.
+- Explore additional features if time allows.
+
+**Week 14 — Final Testing & Presentation**
+- Refine the UI and fix bugs.
+- Test the complete user experience.
+- Prepare the final demo and documentation.
+
+---
+
+## Progress | Problems | Plans | Questions
+
+### Progress
+I have completed a clickable prototype with 64 screens, developed the visual design system, and set up the initial Xcode project with reusable SwiftUI components.
+
+### Problems
+My main challenge is translating the large design prototype into a functional app within the remaining time and deciding which features to prioritize.
+
+### Plans
+I will focus on implementing the core features first, starting with SwiftData, navigation, pet profiles, and the Home dashboard.
+
+### Questions
+- How should I prioritize features for the final prototype?
+- What is the best way to organize different types of pet health records in SwiftData?
+- Should I focus on completing the core app before exploring Firebase synchronization?
+
+---
+
+## Peer Feedback
+
+**Feedback:** my friend.
+
+**Changes based on feedback:** To be added.
+
+## Project Links
+
+- **GitHub Repository:** [https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/README.md]
+
 ## Silvia Week09 HW Documentation
 
 This week, I chose Option 1 and worked with the MakeItSo tutorial from the class repository.

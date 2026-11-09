@@ -3,7 +3,7 @@
 github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3512-lab](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab)
 
 - **coded before:** mostly JS / p5.js, some Python, a bit of Arduino. swift is new
-- **fav app:** I Am Sober. on day one it asks why you're quitting and shows it back to you on bad days. stole that idea for a gym app
+- **fav app:** instagram. i like the ui
 - **final project:** [HabitaBull](https://github.com/wl3512-lab/habitabull-ios), the native iOS version of my lifting web app ([habitabull.vercel.app](https://habitabull.vercel.app)). one-handed, works offline in a basement gym. planning to put it on the App Store. research: [final-research.md](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/blob/main/Week07/final-research.md)
 
 ## tracker

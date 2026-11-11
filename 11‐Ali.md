@@ -64,22 +64,36 @@ Professor responded by email with an explanation. Turns out the audio files were
 Made the fix! 
 
 # Week-5
-## Title : 
+## Title : Magic 8 ball
 ### Introduction :
+I have a bad habit of overthinking. Since we had a bit of a freedom with this homework, I decided to go with a magic 8 ball app which incorporated device sensors and buttons both to mimic a magic 8 ball toy.
+It stores the previous choice and upon frequent shake gives the same answer (i.e persistence), and shaking the ball demonstrates the integration of device sensors. I imported UI kit and made sure that motion detection code was written inside of an helper file. 
 ### Progress :
+Done
 ### Problems : 
+None
 ### Plans : 
+Increase the list of outputs the ball can show.
 ### Questions : 
+NA
 ### Learning Sources:
+London App Brewery's github repo.
 
 # Week-6
-## Title : 
+## Title : Saving data on the phone - persistence storage
 ### Introduction :
+For this assignment we were tasked with storing information locally on the phone, triggered by the app. I decided to go forward with the typical photo-editing example.
+I set the top, bottom, left, and right as float variables, and adjusted their values using their respective sliders. The corresponding values reduce loaded image size in all 4 directions, and then saves it.
 ### Progress :
+Done
 ### Problems : 
+None
 ### Plans : 
+None
 ### Questions : 
+None
 ### Learning Sources:
+None
 
 # Week-7
 ## Title : 

@@ -35,6 +35,7 @@ Class notes and Stanford's iOS dev course.
 ## Title : MultiView app
 ### Introduction :
 Assignment asks us to create a multi-view app that has image composed of different images. I mistook the directions and ended up creating an assignment that had multiple images stack onto a screen, and different screens being re-routed
+
 <img width="278" height="559" alt="image" src="https://github.com/user-attachments/assets/c6c09b11-aa13-4db6-9ef8-38bcb5d1c0b5" />
 
 <img width="289" height="570" alt="image" src="https://github.com/user-attachments/assets/58b8bb73-1e08-4f8d-9c0d-115dfa7cfe1a" />

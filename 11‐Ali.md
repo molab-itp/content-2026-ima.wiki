@@ -35,11 +35,6 @@ Class notes and Stanford's iOS dev course.
 ## Title : MultiView app
 ### Introduction :
 Assignment asks us to create a multi-view app that has image composed of different images. I mistook the directions and ended up creating an assignment that had multiple images stack onto a screen, and different screens being re-routed
-
-<img width="278" height="559" alt="image" src="https://github.com/user-attachments/assets/c6c09b11-aa13-4db6-9ef8-38bcb5d1c0b5" />
-
-<img width="289" height="570" alt="image" src="https://github.com/user-attachments/assets/58b8bb73-1e08-4f8d-9c0d-115dfa7cfe1a" />
-
 I did however add counter and professor allowed it! By now my fascination with soccer may seem unnecessary, but what can I do - I live this sport!
 ### Progress :
 Done
@@ -53,13 +48,20 @@ None
 Standford iOS development course - much better than 100 days of Swift!
 
 # Week-4
-## Title : 
+## Title : Audio Playback
 ### Introduction :
+We were tasked with creating an app that incorporates Audio-playback. Part of me wanted to through in funny sounds, but then realized it wasn't so worth it. Therefore, playing it safe, I ended up adding the typical animal sounds. I started with cat's meow because I have a gut feeling that Professor is a cat person!
 ### Progress :
+Completed
 ### Problems : 
+Dog and Frog sounds won't work.
 ### Plans : 
+Discuss it with the professor in class.
 ### Questions : 
-### Learning Sources:
+How to make the sound work for the frog and the dog, despite the file working on my laptop
+### Fix:
+Professor responded by email with an explanation. Turns out the audio files were note the right format!
+Made the fix! 
 
 # Week-5
 ## Title : 
@@ -71,6 +73,42 @@ Standford iOS development course - much better than 100 days of Swift!
 ### Learning Sources:
 
 # Week-6
+## Title : 
+### Introduction :
+### Progress :
+### Problems : 
+### Plans : 
+### Questions : 
+### Learning Sources:
+
+# Week-7
+## Title : 
+### Introduction :
+### Progress :
+### Problems : 
+### Plans : 
+### Questions : 
+### Learning Sources:
+
+# Week-8
+## Title : 
+### Introduction :
+### Progress :
+### Problems : 
+### Plans : 
+### Questions : 
+### Learning Sources:
+
+# Week-9
+## Title : 
+### Introduction :
+### Progress :
+### Problems : 
+### Plans : 
+### Questions : 
+### Learning Sources:
+
+# Week-10
 ## Title : 
 ### Introduction :
 ### Progress :

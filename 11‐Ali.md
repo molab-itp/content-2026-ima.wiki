@@ -96,13 +96,20 @@ None
 None
 
 # Week-7
-## Title : 
+## Title : Image Manipulation
 ### Introduction :
+For this assignment we were tasked with manipulating the pictures loaded into the app. The examples shows in class were quite interesting!
+For me, I wanted to start simple and apply filters. So I picked up my previous work (homework 6), and then incorporated the CoreImage library to add filter capability. As a whole the app is now a complete photo-editing package with minor features missing.
 ### Progress :
+Done
 ### Problems : 
+None
 ### Plans : 
+None
 ### Questions : 
+None
 ### Learning Sources:
+Apple Documentations
 
 # Week-8
 ## Title : 

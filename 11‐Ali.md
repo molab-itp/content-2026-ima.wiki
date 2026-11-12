@@ -112,13 +112,21 @@ None
 Apple Documentations
 
 # Week-8
-## Title : 
+## Title : Video Manipulation
 ### Introduction :
-### Progress :
+I am someone who hasn't done a lot of video editing. When professor discussed it, I expected color grading, and professor video manipulation. FaceMeshUI and FilterTheWorld were both helpful examples shared in class.
+Because it is a learning experience, I decided to carry on with the CoreImage library that I imported for homework 7 to fit into this assignment. However, after cross checking with the documentations on Apple and a quick ChatGPT, I realized I was missing the AVKIT player as well.
+AVFoundation from within AVKit applies the filters to each frame. This is how the filters are embedded into each frame, and the code utilized this technique. Towards the end, the user can preview, and save the video into the phone - locally!
+### Progress : 
+Done
 ### Problems : 
+A lot! Ran into a lot of deprecated libraries. The current ones worked out well!
 ### Plans : 
+None
 ### Questions : 
+None
 ### Learning Sources:
+Apple Documentation and ChatGPT
 
 # Week-9
 ## Title : 

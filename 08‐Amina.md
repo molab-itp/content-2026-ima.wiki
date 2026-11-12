@@ -324,33 +324,38 @@ References:
 * Inspiration: OP-1 synthesiser by Teenage Engineering.
 * Helpful resources: All links from previous "final project brainstorming" sections. The most important references would be the WWDC sample projects from Audio and Music section.
 
+
+# week 10
+
 **homework10 (13/11/2026)**
 
 **final project proposal - updates**
+
 * General idea of the app stays the same. After presenting it to the whole class last week and getting feedback from peers, I decided to emphasise that Pocket DJ's target audience are beginner musicians. Experienced sound mixers are not afraid of switching between platforms - in contrast, they have an established workflow for recording samples in one app and editing in another.
 * Considering that this is an entry-level application, I will need to go through rounds of user testing on both experiences and amateur musicians. Two kinds of user groups will provide different feedback, which will let me approach potential issues and bugs from different sides.
 
 
 **weekly work plan**
-* **week1: November 9-15; proposal and setup**
+
+**week1: November 9-15; proposal and setup**
 * Finish the proposal, collect references. I will go through the WWDC Audio and Music samples and the AudioKit Cookbook again to pick a mixing approach: plain AVAudioEngine, or AudioKit if it turns out simpler.
 * Sketch the OP-1-style interface on paper: a record screen, a sample library, and a mixer, each with a few bold controls.
 * Set up the Xcode project. Copy AudioRecorder, AudioPlayer, and the Recording struct over from Good Night Notes, and add the microphone permission in the target’s Info tab.
 * Record 5–10 test sounds around the city to work with in the coming weeks.
 
-* **week2: November 16-22; recorder and sample library**
+**week2: November 16-22; recorder and sample library**
 * Build the record screen: a big record button, a name field, a category Picker (Traffic, Transit, Buildings, Machines, Custom).
 * Save the category in the file name (e.g. Transit_Q-train.m4a), the same principle as in Good Night Notes, so no separate database is needed.
 * Build the library: a List filtered by category, with play/stop buttons and swipe-to-delete.
 * Test using my phone outside, and fix the audio session so that playback is not quiet after recording.
 
-* **week3: November 23-29; mixer, effects, export**
+**week3: November 23-29; mixer, effects, export**
 * Set up AVAudioEngine with three track slots, each an AVAudioPlayerNode that loops a sample from the library. Give each track a volume slider and a mute button, plus one play/stop control for the whole mix.
 * Add pitch shift, reverb, and delay to each track. If the engine gets stuck, fall back to the matching AudioKit Cookbook example.
 * Export the finished mix as an audio file saved next to the samples, so it can be played back and shared.
 * Design custom UI on Illustrator: bold colours, big round controls. Add haptic taps.
 
-* **week4: November 30 - December 4; test and present**
+**week4: November 30 - December 4; test and present**
 * Do user testing with other people, collect feedback, fix bugs.
 * Record a new set of city sounds and make one demo track from them.
 * Create a presentation deck.

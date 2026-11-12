@@ -27,6 +27,8 @@ I continued working on my Thai flashcard app. I tried to explore saving vocabula
 
 ## WEEK 6
 
+I recreated my app from scratch attempting to have a more organized structure. I separated application data, models, and ui components. I also learned about mvvm architecture which I'd like to learn more about.This time vocabulary is stored in JSON so we no longer hardcode everything into views. I tried using reusable styling components.
+
 ## WEEK 7
 
 For this week I made an app that converts an image into pixel art. I used PhotosPicker to let users select an image from their photo library. The original image is drawn onto a smaller canvas, and the size of the pixels is controlled by a slider.

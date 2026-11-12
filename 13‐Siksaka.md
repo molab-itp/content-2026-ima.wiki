@@ -21,6 +21,20 @@ During this time I ended up following the [Develop in Swift](https://developer.a
 
 This week I created a flashcard review app. I used the knowledge I got from Develop in Swift, and also from this [WWDC2020](https://developer.apple.com/videos/play/wwdc2020/10022/?time=175) video. In the section below the video, you can view their example code directly.
 
+## WEEK 5
+
+I continued working on my Thai flashcard app. I tried to explore saving vocabulary and displaying words across different screens. I practiced using @State and bindings to manage interactive elements, and after completing the Apple Develop in Swift tutorials, I tried making my own data models to represent vocabulary. I want to explore JSON and SwiftData in more detail.
+
+## WEEK 6
+
+## WEEK 7
+
+For this week I made an app that converts an image into pixel art. I used PhotosPicker to let users select an image from their photo library. The original image is drawn onto a smaller canvas, and the size of the pixels is controlled by a slider.
+
+## WEEK 8
+
+For this week I was a bit confused since I had been absent the previous class. I previously made something for my website that turned a 3D model into ascii art so for this week I did something similar in swift. For each frame of video, at each point it gets a brightness value and converts that to an ascii character.
+
 ## WEEK 9
 
 This week for homework I set up the MakeItSo app. It wasn't too hard, I just followed the instructions that they had in firebase. For my final, I want to build on my ideas from earlier in the semester for making a language learning app. I was inspired by a feature that Duolingo never seemed to flush out, duolingo adventures, where it would be closer to an experience of someone moving to a new country and learning the language throughout their day.

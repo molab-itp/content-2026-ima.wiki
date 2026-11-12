@@ -145,10 +145,19 @@ While the idea maybe not 100% confirmed, in theory a mix or AR and AI will help 
 MoLobby is an amazing template for us students to experiment with Swift code and dependencies. For starters, I forked Professor Thompson's repo right into my GitHub. From there I cloned it on my laptop. Wrote my changes, and then after committing, I pushed it into another branch upstream called 'Ali Noor'.
 The simple philosophy behind this was to keep other aware of your state of 'availability'. If lets say you have to be gaming, then other can know and maybe ping you to join an online gameplay. Hence, I decided to implement this!
 ### Progress :
+Working on it
 ### Problems : 
+Data collection for machine learning model
 ### Plans : 
+1. start with .obj files of the furniture
+2. sort AR out
+3. work on an LLM that runs on the phone
+4. set up the database and backend
+5. work with reinforcement learning
 ### Questions : 
+none
 ### Learning Sources:
+none
 
 # Week-10
 ## Title : 

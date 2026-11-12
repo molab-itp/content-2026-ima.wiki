@@ -19,9 +19,95 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 07 | Progress Pics photo app + HabitaBull WWDC research (AI-assisted) | 3 | [Progress Pics](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week07) |
 | 08 | Ghost Cam on the class CameraRecorder (AI-assisted) | 5 | [Ghost Cam](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08) |
 | 09 | Swift fundamentals + MakeItSo Firebase setup + due dates (AI-assisted) | 2 | [MakeItSo](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09) |
+| 10 | HabitaBull: workout loop, Live Activity, planner, progress + final proposal (AI-assisted) | – | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) · [Week10](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week10) |
 
 36 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
+
+## week 10: final project proposal, HabitaBull
+
+[habitabull-ios repo](https://github.com/wl3512-lab/habitabull-ios) (newest work is on the [feat/workout-loop branch](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop)) · [Week10 folder](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week10) · [assignment](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/10_multi.md#homework-week10) · [research + WWDC links](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/blob/main/Week07/final-research.md) · [first draft, week 09](#week-09-makeitso--final-proposal-draft)
+
+### the project
+
+**HabitaBull:** a lifting log for iPhone, built for the gym floor. one hand, sweaty, phone face down between sets, no signal in a basement gym. you open it, it tells you if today is a workout day, you log one set at a time, and the rest timer runs on the Lock Screen while the phone is down
+
+it's the native version of my web app ([habitabull.vercel.app](https://habitabull.vercel.app)). the web app is the design, the Swift is all new. I'm planning to put it on the App Store after the class
+
+**who it's for:** people who are new to lifting or keep stopping and starting. so it counts the days you showed up and the times you came back after a week off. it never shows a missed day as a fail
+
+**why it has to be a phone app:** a web app can't buzz on iPhone, can't put a countdown on the Lock Screen or the Dynamic Island, and can't be started from Control Center. those 3 things are the reason for the native version
+
+### what the final is
+
+| | what | status |
+| --- | --- | --- |
+| must | workout loop: today → log a set → rest → next lift → finished, saved on the phone with no account | built |
+| must | rest countdown on the Lock Screen + Dynamic Island (Live Activity) | built, ran on my iPhone 15 |
+| must | a full real workout in the gym with it, and the fixes from that | not yet |
+| must | someone else tests it | not yet |
+| should | "start rest" without opening the app: a Control Center / Lock Screen control (App Intents) | not started |
+| should | a timer for planks + cardio. right now you type the seconds in | not started |
+| stretch | progress pics with last time's photo as a ghost on the camera (week 07 + 08) | after the class, most likely |
+| not in the final | accounts, sharing with friends, Apple Health, the App Store release itself | later |
+
+### week by week
+
+| week | plan |
+| --- | --- |
+| 10 · Nov 6–12 | done: the workout loop, the Live Activity, first run, home, week planner, progress, goal (list below) |
+| 11 · Nov 13–19 | pair up for proposal feedback in class and add it here. get everything on GitHub and merged to main. do one full real workout with it, phone locked between sets, and write down everything that goes wrong. watch Meet ActivityKit |
+| 12 · Nov 20–26 | fix the gym list. build the "start rest" control with App Intents. timer for planks + cardio if there's time. work on it in the class workshop |
+| break · Nov 27–Dec 3 | 2 or 3 other people do a workout with it while I watch. write down where they get stuck, fix the worst ones. no new features after Dec 1. write the docs: screenshots, sources, lessons learned, next steps |
+| 13 · Dec 4 | due: working build on my phone, docs, test notes. practice the demo |
+| 14 · Dec 11 | present. live on my phone, with a screen recording as backup |
+
+after the class: Apple Developer Program, TestFlight, privacy label, App Store. then progress pics, then Apple Health
+
+### progress
+
+the week 09 draft said "core loop" for this week and "Live Activity" for next week. both are in, plus more:
+
+- **workout loop:** today → log a set with big one-thumb steppers → rest → pick the next lift → finished screen. 67 lifts or add your own, swap a lift, load the bar by plate
+- **rest timer:** notification + buzz, and the countdown stays on the Lock Screen and Dynamic Island with the phone locked. ran it on my iPhone 15 over a cable
+- **saves on the phone:** JSON + `Codable`, like my week 06 iDine saving. no account, no signal. a workout you left open offers to resume for 24 hours
+- **the weight moves by itself:** hit every rep and the lift opens one step heavier next time. miss some and it stays. 3 hard sessions in a row and it backs off 10%. these rules are a Swift package checked against the web app's rules
+- **first run:** 3 skippable questions (name, why you lift, how long you rest), then you lift
+- **launch + home:** opens on workout day / rest day / done for today. home shows this week as 7 circles, today's lifts with the weight you'll use, and your goal
+- **week planner:** tap the days you train, and it names them (3 days = push, pull, legs)
+- **progress tab:** days this month, a month grid where you can open any day you trained, comebacks counted, and a line for each lift
+- **tests:** 232 test functions in the repo (rules, saving, and UI tests that tap through a workout in the simulator)
+
+### problems
+
+- **my iPhone 15 has no Action button.** the draft plan was "start rest from the Action button". changing it to a Control Center / Lock Screen control. it's the same App Intent, so it'd still work from the Action button on phones that have one, I just can't test that part
+- **it hasn't been to the gym yet.** a lot of screens got built before one real workout. that's backwards, so the gym test is first next week, before anything new
+- **free signing runs out after 7 days,** so I have to reinstall from Xcode before every test + before the demo. and TestFlight needs the paid developer program
+- **GitHub is behind my laptop.** main only has the October rest timer. the new work is on a branch and the last few days aren't pushed yet
+- **the code is ahead of me.** Claude wrote the Swift. I picked what it does, reviewed it and tested it, but I couldn't write most of it myself yet. I'm going through it file by file with the 100 Days lessons that match
+- the home screen was bland the first time (half the phone was empty). rebuilt it around "the day, then the proof"
+
+### plans
+
+- the table above. gym test first
+- push + merge so main is the real app
+- watch [Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/) and [Extend your app's controls across the system](https://developer.apple.com/videos/play/wwdc2024/10157/) before building the control
+- screenshots + a short screen recording for the docs
+
+### questions
+
+- for "someone else testing it": does it have to be TestFlight, or is installing it on a classmate's phone with a cable ok?
+- is JSON + `Codable` fine for workout history, or should I move to SwiftData before the App Store?
+- best way to demo a Lock Screen timer in class? mirror the phone, or a screen recording?
+- does a Control Center control work with free signing, or does it need the paid account?
+
+### feedback from my partner
+
+to add after we pair up in class on Nov 13
+
+sources / AI assistance:
+- behavior, wording, lift list and art come from my own [HabitaBull Lifting](https://github.com/wl3512-lab/habitabull-lifting) web app. [Barlow](https://github.com/jpt/barlow) fonts, SIL Open Font License
+- Claude (Anthropic) wrote the Swift code from November 5, 2026, and helped write this proposal on November 12, 2026. I chose the features and the changes from the web version, reviewed and tested it, and am learning how it works. AI-assisted work
 
 ## week 09: MakeItSo + final proposal draft
 

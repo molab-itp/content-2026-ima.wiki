@@ -10,6 +10,7 @@ Welcome to the content-2026-ima wiki!
 - Silvia -- [week10](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/README.md)
 - lucy -- [week 10 HabitaBull final proposal + work plan](https://github.com/molab-itp/content-2026-ima/wiki/05%E2%80%90Lucy#week-10-final-project-proposal-habitabull), [repo](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop)
 - Claire -- [week10](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week10)
+- Maggie -- [week 10 SOS final proposal + work plan](https://github.com/molab-itp/content-2026-ima/wiki/07%E2%80%90Maggie#week-10), [repo](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%2010)
 
 
 ## Week 09 Homework

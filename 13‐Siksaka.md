@@ -20,3 +20,7 @@ During this time I ended up following the [Develop in Swift](https://developer.a
 ## WEEK 4
 
 This week I created a flashcard review app. I used the knowledge I got from Develop in Swift, and also from this [WWDC2020](https://developer.apple.com/videos/play/wwdc2020/10022/?time=175) video. In the section below the video, you can view their example code directly.
+
+## WEEK 9
+
+This week for homework I set up the MakeItSo app. It wasn't too hard, I just followed the instructions that they had in firebase. For my final, I want to build on my ideas from earlier in the semester for making a language learning app. I was inspired by a feature that Duolingo never seemed to flush out, duolingo adventures, where it would be closer to an experience of someone moving to a new country and learning the language throughout their day.

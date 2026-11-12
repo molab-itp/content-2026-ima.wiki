@@ -17,6 +17,7 @@ Welcome to the content-2026-ima wiki!
 **Week 09 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week09)
+- Ali Noor -- [Week 9 Part 1](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/blob/main/Final%20Project/readme.md) , [Week 9 Part 2](https://github.com/alinoorisnerd/Homework9_98-MoGallery-Private/tree/Ali)
 - lucy -- [week 09 MakeItSo + final proposal draft](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09)
 - siksaka -- [week 9](https://github.com/siksakas/molab-2026-ima-siksakas/wiki/Week-9-HW---Proposal)
 - lucastricanico -- [week 9 MoLobby Lobby Map + final proposal draft](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week09)
@@ -40,6 +41,7 @@ Welcome to the content-2026-ima wiki!
 **Week 08 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week08)
+- Ali Noor -- [Week 8](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/Homework%208/Untitled%20Project)
 - Silvia -- [week08](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week08-hw)
 - lucy -- [week 08 Ghost Cam: motion-trail camera](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08)
 - Manda -- [week08](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week8/VocapAppWithCamera)
@@ -60,6 +62,7 @@ Welcome to the content-2026-ima wiki!
 **Week 07 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week07)
+- Ali Noor -- [Week 7](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/Homework%207/Untitled%20Project)
 - Silvia -- [week07](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week07-hw/silvia-week07-hw)
 - Claire -- [week07](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week07)
 - lucy -- [week 07 progress pics: before/after photo compare](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week07)
@@ -81,6 +84,7 @@ Welcome to the content-2026-ima wiki!
 **Week 06 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week06)
+- Ali Noor --[Week 6](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/Homework%206/Untitled%20Project)
 - Maggie -- [Week 06](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%206)
 - Silvia -- [week06](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week06-hw/week06)
 - lucy -- [week 06 iDine + JSON order saving](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week06)
@@ -103,6 +107,7 @@ Welcome to the content-2026-ima wiki!
 **Week 05 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week05)
+- Ali Noor -- [Week 5](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/homework%205)
 - Silvia -- [week05](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week05-hw/week05App)
 - lucy -- [week 05 BasicNav + AppStorage](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week05)
 - Mukhlisa -- [week 5](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/blob/main/week%205/pomodoro%20technique/pomodoro%20technique/ContentView.swift)
@@ -124,6 +129,7 @@ Welcome to the content-2026-ima wiki!
 **Week 04 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week04)
+- Ali Noor -- [Week 4](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/Homework%204)
 - Silvia -- [week04](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week04-silvia)
 - lucy -- [week 4 SongPlayer, music player](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week04)
 - ryan -- [week4](https://github.com/jiruiryanhan/molab-2026-ima-jrhan/tree/main/week4)
@@ -146,6 +152,7 @@ Welcome to the content-2026-ima wiki!
 **Week 03 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week03)
+- Ali Noor -- [Week 3](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/Homework%203)
 - lucy -- [week 3 Canvas-Explore, multi-view](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/week03/homework-week3)
 - Silvia -- [Week3](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week03-hw)
 - lucastricanico -- [week 3 random grid art, multi-view](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week03/RandomArt)
@@ -168,6 +175,7 @@ Welcome to the content-2026-ima wiki!
 **Week 02 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week02)
+- Ali Noor -- [Week 2](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/Homework%202)
 - Darmen -- [week02](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/week02)
 - Silvia Zhou -- [week 2 ascii](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/week02-ascii.playground)
 - oddhorse -- [week 2](https://github.com/oddhorse/molab-2026-ima-oddhorse/tree/main/Week02)
@@ -193,6 +201,7 @@ Welcome to the content-2026-ima wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week01)
 - jht -- [week 1 playground](https://github.com/jht9629-nyu/molab-2026-ima-jht/tree/main/Week01/MyPlayground.playground)
+- Ali Noor - [Week 1 Playground](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/Homework%201)
 - siksaka -- [week 1 playground](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week01.playground/Pages)
 - wl3512-lab -- [week 1 text art playground](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week01/MyPlayground.playground)
 - Claire -- [week 1 assignment](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week01/Week01Playground.playground)

@@ -7,12 +7,14 @@ The weekly reports below are replicated from my [repository README](https://gith
 ## week 01
 
 **Part 1: 100 Days of SwiftUI (Days 1–7)**
+
 - **Resource:** https://www.hackingwithswift.com/100/swiftui
 - **Time spent:** 7 hours
 
 **Issues/errors:** Rough learning curve with Swift fundamentals, but I think I'll get the hang of it over time.
 
 **Part 2: Homework**
+
 Homework was surprisingly easier than I expected. No troubles with it.
 
 **Original Week 1 links**
@@ -25,6 +27,7 @@ maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-20
 ## week 02
 
 **Part 1: 100 Days of SwiftUI (Days 8–14)**
+
 - **Resource:** https://www.hackingwithswift.com/100/swiftui
 - **Time spent:** 7 hours
 
@@ -39,6 +42,7 @@ maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-20
 | 14 | Optionals, nil coalescing, and checkpoint |
 
 **Part 2: Text art playground**
+
 **`Week02/week2.playground`**: apple ASCII art using variables, loops, and string manipulation.
 
 **Project link:** https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week2.playground
@@ -50,10 +54,12 @@ maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-20
 ## week 03
 
 **Part 1: 100 Days of SwiftUI (Days 15–21)**
+
 - **Resource:** https://www.hackingwithswift.com/100/swiftui
 - **Time spent:** 7 hours
 
 **Part 2: Homework**
+
 **Apple juice tabs**
 
 **Issues/errors:** Nothing much, just getting used to SwiftUI.
@@ -65,11 +71,13 @@ maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-20
 ## week 04
 
 **Part 1: 100 Days of SwiftUI (Days 22–28)**
+
 - **Resource:** https://www.hackingwithswift.com/100/swiftui
 - **Topics:** finished Guess the Flag, views and modifiers, the Rock Paper Scissors milestone, and started BetterRest
 - **Time spent:** 10 hours
 
 **Part 2: Homework**
+
 **`week 4/ContentView.swift`**: a two-tab emergency app built in SwiftUI.
 
 - **SOS tab:** a big red button you have to hold for 3 seconds. It counts down 3, 2, 1, and if you let go early it cancels. After 3 seconds it opens a red alert screen with buttons to call or text your emergency contact. The text opens Messages with your alert message already filled in. The screen also shows your blood type and allergies.
@@ -88,11 +96,13 @@ maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-20
 ## week 05
 
 **Part 1: 100 Days of SwiftUI (Days 29–35)**
+
 - **Resource:** https://www.hackingwithswift.com/100/swiftui
 - **Topics:** Word Scramble (List, loading files from the bundle, UITextChecker), animations
 - **Time spent:** 10 hours
 
 **Part 2: Homework**
+
 **`week 5/ContentView.swift`**: updated my two-tab SOS app from Week 4.
 
 - Added haptics: a small buzz on each count (3, 2, 1) and a strong warning buzz when the alert screen opens
@@ -118,11 +128,13 @@ maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-20
 ## week 06
 
 **Part 1: 100 Days of SwiftUI (Days 36–42)**
+
 - **Resource:** https://www.hackingwithswift.com/100/swiftui
 - **Topics:** iExpense (`@Observable`, sheets, deleting items with `onDelete`, saving with `UserDefaults` and `Codable`) and Moonshot (loading JSON, scroll views, composing smaller views)
 - **Time spent:** 10 hours
 
 **Part 2: Homework**
+
 **`week 6/ContentView.swift`**: added a new way of saving data to my SOS app.
 
 - You can now save **multiple emergency contacts** instead of just one. Before, I used `@AppStorage`, which can only hold single values like one name and one phone number, not a list.
@@ -150,11 +162,13 @@ maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-20
 ## week 07
 
 **Part 1: 100 Days of SwiftUI (Days 43–49)**
+
 - **Resource:** https://www.hackingwithswift.com/100/swiftui
 - **Topics:** Drawing (shapes, paths, `Canvas`-style drawing)
 - **Time spent:** 10 hours
 
 **Part 2: Homework**
+
 **`week 7/week 7/Evidence.swift`, `ContentView.swift`, `PhotoHelpers.swift`**: added photos to my SOS app and made the alert screen simpler.
 
 - **Contact photos:** you can add a photo to your emergency contact with `PhotosPicker`, either when you add them or by tapping their circle later. When you're panicking, a face is faster to recognize than a name. Without a photo it shows their initials.
@@ -190,12 +204,14 @@ maggiesapplejuice -- [week 1 playground](https://github.com/jht9629-nyu/molab-20
 ## week 08
 
 **Part 1: 100 Days of SwiftUI (Days 50–56)**
+
 - **Resource:** https://www.hackingwithswift.com/100/swiftui
 - **Topics:** Cupcake Corner (`Codable`, `URLSession` networking, haptics) and Bookworm (SwiftData)
 - **Time spent:** 9 hours
 - Past assignments: Weeks 1–7 all have folders in this repo already.
 
 **Part 2: Homework (video manipulation app)**
+
 **Project:** [`week 8/`](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/blob/7afe0f9e90d8a772af4258d4ff43c17802cdde4d/week%208): `VideoEvidence.swift` (new), `Evidence.swift`
 
 I added evidence videos to my SOS app. My twist on the 08-CameraRecorder demo is that the "filter" isn't a look. It writes the time and GPS location onto every frame, so the video itself shows when and where it was filmed.
@@ -264,6 +280,7 @@ I added evidence videos to my SOS app. My twist on the 08-CameraRecorder demo is
 - Should texts use a link instead of a code? A link would need a website or Universal Links.
 
 **Part 2: Homework (Firebase multi-user experience)**
+
 **Project:** [`week 9/`](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/blob/7afe0f9e90d8a772af4258d4ff43c17802cdde4d/week%209): `LiveAlert.swift` (new), `ContentView.swift`, `Evidence.swift`, `MyApp.swift`, [`firestore.rules`](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/blob/7afe0f9e90d8a772af4258d4ff43c17802cdde4d/week%209/firestore.rules)
 
 My multi-user twist: instead of my SOS alert being a text that just sits there, the person I text can **follow my alert live in the app**, and I can see that they're coming.

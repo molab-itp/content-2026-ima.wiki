@@ -129,9 +129,21 @@ None
 Apple Documentation and ChatGPT
 
 # Week-9
-## Title : Customizing MOlobby app
+## Title : Drafting my final project and Customizing MOlobby app
 ### Introduction :
+**Part1:**
+For my final project, I wanted to do something relevant. Something that incorporates the recent trends in the tech world, but has a different flavor to it. Since I have been struggling to keep up with cramped spaces in New York, be it my class room or dorm, I have a gut feeling that somewhere therein, furniture can be sorted in a manner which relieves more space to the room.
+Therefore, I have decided to settle in with my app called "NotIkea" (I am terrible with names!)
+The following digram illustrates the timeline:
+
+<img width="434" height="598" alt="Screenshot 2026-11-11 at 11 37 02 PM" src="https://github.com/user-attachments/assets/44e16d76-27cd-4b48-b383-b8d6af95a364" />
+
+
+While the idea maybe not 100% confirmed, in theory a mix or AR and AI will help the person test furniture in their augmented reality before buying or selling it!
+
+**Part2:**
 MoLobby is an amazing template for us students to experiment with Swift code and dependencies. For starters, I forked Professor Thompson's repo right into my GitHub. From there I cloned it on my laptop. Wrote my changes, and then after committing, I pushed it into another branch upstream called 'Ali Noor'.
+The simple philosophy behind this was to keep other aware of your state of 'availability'. If lets say you have to be gaming, then other can know and maybe ping you to join an online gameplay. Hence, I decided to implement this!
 ### Progress :
 ### Problems : 
 ### Plans : 

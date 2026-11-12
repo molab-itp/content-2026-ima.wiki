@@ -19,9 +19,9 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 07 | Progress Pics photo app + HabitaBull WWDC research (AI-assisted) | 3 | [Progress Pics](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week07) |
 | 08 | Ghost Cam on the class CameraRecorder (AI-assisted) | 5 | [Ghost Cam](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08) |
 | 09 | Swift fundamentals + MakeItSo Firebase setup + due dates (AI-assisted) | 2 | [MakeItSo](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09) |
-| 10 | HabitaBull: workout loop, Live Activity, planner, progress + final proposal (AI-assisted) | – | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) · [Week10](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week10) |
+| 10 | HabitaBull: workout loop, Live Activity, planner, progress + final proposal (AI-assisted) | 6 | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) · [Week10](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week10) |
 
-36 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
+42 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
 
 ## week 10: final project proposal, HabitaBull
@@ -56,7 +56,7 @@ it's the native version of my web app ([habitabull.vercel.app](https://habitabul
 | week | plan |
 | --- | --- |
 | 10 · Nov 6–12 | done: the workout loop, the Live Activity, first run, home, week planner, progress, goal (list below) |
-| 11 · Nov 13–19 | pair up for proposal feedback in class and add it here. get everything on GitHub and merged to main. do one full real workout with it, phone locked between sets, and write down everything that goes wrong. watch Meet ActivityKit |
+| 11 · Nov 13–19 | pair up for proposal feedback in class and add it here. merge the branch so main is the real app. do one full real workout with it, phone locked between sets, and write down everything that goes wrong. watch Meet ActivityKit |
 | 12 · Nov 20–26 | fix the gym list. build the "start rest" control with App Intents. timer for planks + cardio if there's time. work on it in the class workshop |
 | break · Nov 27–Dec 3 | 2 or 3 other people do a workout with it while I watch. write down where they get stuck, fix the worst ones. no new features after Dec 1. write the docs: screenshots, sources, lessons learned, next steps |
 | 13 · Dec 4 | due: working build on my phone, docs, test notes. practice the demo |
@@ -83,14 +83,14 @@ the week 09 draft said "core loop" for this week and "Live Activity" for next we
 - **my iPhone 15 has no Action button.** the draft plan was "start rest from the Action button". changing it to a Control Center / Lock Screen control. it's the same App Intent, so it'd still work from the Action button on phones that have one, I just can't test that part
 - **it hasn't been to the gym yet.** a lot of screens got built before one real workout. that's backwards, so the gym test is first next week, before anything new
 - **free signing runs out after 7 days,** so I have to reinstall from Xcode before every test + before the demo. and TestFlight needs the paid developer program
-- **GitHub is behind my laptop.** main only has the October rest timer. the new work is on a branch and the last few days aren't pushed yet
+- **main is behind.** main only has the October rest timer. everything new is pushed, but it's on the feat/workout-loop branch and still has to be merged
 - **the code is ahead of me.** Claude wrote the Swift. I picked what it does, reviewed it and tested it, but I couldn't write most of it myself yet. I'm going through it file by file with the 100 Days lessons that match
 - the home screen was bland the first time (half the phone was empty). rebuilt it around "the day, then the proof"
 
 ### plans
 
 - the table above. gym test first
-- push + merge so main is the real app
+- merge so main is the real app
 - watch [Meet ActivityKit](https://developer.apple.com/videos/play/wwdc2023/10184/) and [Extend your app's controls across the system](https://developer.apple.com/videos/play/wwdc2024/10157/) before building the control
 - screenshots + a short screen recording for the docs
 

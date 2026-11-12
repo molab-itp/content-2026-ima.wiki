@@ -129,8 +129,9 @@ None
 Apple Documentation and ChatGPT
 
 # Week-9
-## Title : 
+## Title : Customizing MOlobby app
 ### Introduction :
+MoLobby is an amazing template for us students to experiment with Swift code and dependencies. For starters, I forked Professor Thompson's repo right into my GitHub. From there I cloned it on my laptop. Wrote my changes, and then after committing, I pushed it into another branch upstream called 'Ali Noor'.
 ### Progress :
 ### Problems : 
 ### Plans : 

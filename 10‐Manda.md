@@ -73,7 +73,7 @@ Vocab a Day teaches you one new word every day and ties it to a memory with a ph
 **Core features**
 - Daily word, photo (library or camera) with PaperKit drawing (done in weeks 7–8)
 - Calendar that shows each day's photo
-- Location saved with each photo, a map of all entries
+- Location saved with each photo, a map of all entries, won't be able to upload from same place again (50m radius)
 - Voice recording for each word (based on [10-SpeakUp](https://github.com/molab-itp/10-SpeakUp))
 - Step count that unlocks a vocab test
 - Multiple users with opt-in sharing (Firebase, from week 9)

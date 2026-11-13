@@ -9,7 +9,7 @@ Welcome to the content-2026-ima wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week09)
 - Silvia -- [week10](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/README.md)
 - lucy -- [week 10 HabitaBull final proposal + work plan](https://github.com/molab-itp/content-2026-ima/wiki/05%E2%80%90Lucy#week-10-final-project-proposal-habitabull), [repo](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop)
-- Claire -- [Weekly plan](https://docs.google.com/document/d/1Qm5t4xx93uHz-HGuzoSTk_eiJlckO2BxYmZjfEI1c98/edit?tab=t.i7chk6l049t1)[week10](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week10)
+- Claire -- [Weekly-plan](https://docs.google.com/document/d/1Qm5t4xx93uHz-HGuzoSTk_eiJlckO2BxYmZjfEI1c98/edit?tab=t.i7chk6l049t1), [week10](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week10)
 - Maggie -- [week 10 SOS final proposal + work plan](https://github.com/molab-itp/content-2026-ima/wiki/07%E2%80%90Maggie#week-10), [repo](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%2010)
 - lucastricanico -- [week 10 Marmor final proposal + work plan](https://github.com/molab-itp/content-2026-ima/wiki/06%E2%80%90Lucas#week-10), [repo (private)](https://github.com/lucastricanico/marmor)
 - ryan -- [week 10 tilt tug-of-war final proposal + work plan](https://github.com/jiruiryanhan/molab-tug-of-war)

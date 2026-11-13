@@ -240,3 +240,28 @@ week 9 app -- **FireCards**, based on the 09-FireCards class example
 - I plan to build it with SwiftUI, MapKit, Core Location, AVFoundation, and Firebase for storing notes and audio.
 - The main challenges will be GPS accuracy around tall buildings and demoing it in class, so I will leave notes in the classroom ahead of time.
 - If I have extra time, I will add a notification when you walk past a note.
+
+# Week 10
+
+# Final Project Proposal
+
+Project: **Campus Secrets**
+
+| Week | Focus | Hours | Tasks / Deliverables | Issues / errors |
+| --- | --- | --- | --- | --- |
+| 1 | Project Setup & Backend Architecture | 5 | Initialize Xcode project with SwiftUI, configure Firebase project, set up Firestore collections for notes/pins, and set up Firebase Storage for audio files. | none |
+| 2 | Map & Location Tracking | 5 | Request and manage Core Location permissions; integrate MapKit to display user's live location and render custom map pins across campus. | none |
+| 3 | Proximity Calculation & Unlocking Logic | 5 | Implement distance calculation algorithms to track user proximity to pin coordinates and create state management for unlocking pins within a ~30-meter radius. | managing location polling frequency for battery efficiency |
+| 4 | Audio Recording & Playback (AVFoundation) | 5 | Integrate AVAudioRecorder to capture voice notes, upload files to Firebase Storage, sync metadata to Firestore, and use AVAudioPlayer for playback on tapped unlocked pins. | handling audio session interruptions and file format compatibility |
+| 5 | UI/UX Refinement & Campus Field Testing | 5 | Connect all SwiftUI views into a polished user experience, distinguish locked vs. unlocked visual states, and perform real-world testing around NYU buildings. | GPS drift and signal reflection in urban canyons |
+| 6 | Demo Preparation, Polish & Stretch Goals | 5 | Fix final bugs, optimize performance, pre-record and plant notes inside the presentation classroom ahead of time, and implement push/local notifications for nearby hidden notes if time permits. | none |
+
+Total hours: 30
+
+**Campus Secrets** – an iOS app for leaving short voice notes at real places around NYU.
+
+- Each note appears as a locked pin on a map and only unlocks when someone is within about 30 meters of it. Walking through campus becomes a way to discover what other people thought and felt in the same spot.
+- Users can record a note wherever they are, browse nearby pins, and tap an unlocked pin to listen.
+- I plan to build it with SwiftUI, MapKit, Core Location, AVFoundation, and Firebase for storing notes and audio.
+- The main challenges will be GPS accuracy around tall buildings and demoing it in class, so I will leave notes in the classroom ahead of time.
+- If I have extra time, I will add a notification when you walk past a note.

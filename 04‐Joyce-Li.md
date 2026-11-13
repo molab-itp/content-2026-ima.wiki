@@ -97,3 +97,43 @@ I added a commented-out connection sketch explaining this problem. It records my
 
 ### Testing
 checked it's proformence on my phone
+
+**Week 09 - use AI to translate android app to swift**
+
+Progress: I used AI to help convert my Android English-learning game from Kotlin to Swift and SwiftUI. I ran and tested the iOS version to check its main features. My goal was to keep the original game structure while adapting the interface for iPhone.
+
+Problems: The migration required changes to the interface, navigation, and data handling. These parts could not be translated directly between platforms.
+
+
+
+**Week 10 — Final Project Progress Report**
+
+This week, I developed two possible directions for my Swift final project: **Curio** and **Exercising Companion**. I created separate GitHub repositories, organized their proposals, and wrote individual work plans. I also documented my AI-assisted design discussions, preserving my original inputs and summarizing the feedback.
+
+**Progress**
+
+- **[[Curio](https://github.com/Joyful-coder-x/Curio_2026_swift_moblie)](https://github.com/Joyful-coder-x/Curio_2026_swift_moblie)** is a photo-sharing app about noticing small things in everyday life. Users send photo invitations, receive photo replies as letters, and keep a shared journal. I explored names and created a visual mockup of the main flow. It is currently a static mockup, not a working app.
+- **[[Exercising Companion](https://github.com/Joyful-coder-x/exercise_companion_2026_swift_moblie)](https://github.com/Joyful-coder-x/exercise_companion_2026_swift_moblie)** is a mobile companion that suggests short movement breaks based on the user’s setting and available time. I completed English and Chinese proposals and researched how the character could appear outside the app.
+- For Exercising Companion, I narrowed the first technical test to a small ball with two eyes, random movement, Picture in Picture, and Live Activity presentations in Dynamic Island and on the Lock Screen.
+
+**Problems**
+
+The main technical limitation is cross-app display on iOS. Public APIs do not support a transparent character freely moving over other apps. Picture in Picture provides a system-managed video window, while Dynamic Island and Lock Screen presentations have animation and lifecycle restrictions. I still need to test these approaches on a physical device.
+
+Neither project has a runnable iOS prototype yet.
+
+**Plans**
+
+Before Friday, **November 20**, I will build and test two small feasibility prototypes in parallel:
+
+- **Curio:** test the photo invitation → reply → shared journal flow.
+- **Exercising Companion:** test character animation, Picture in Picture, and Live Activities.
+
+I will ask classmates and the professor for feedback and select one project on Friday. For the selected project, I aim to complete a usable prototype before November 27, then spend two weeks testing and refining it. Final presentation materials should be ready before December 18, with completion around December 20.
+
+**Questions**
+
+- Does Curio’s shared journal make people want to participate and revisit their exchanges?
+- Does the exercise companion feel encouraging or distracting?
+- Do PiP or Dynamic Island provide enough presence to support the companion idea?
+- Which project offers the strongest experience within the remaining time?

@@ -7,6 +7,7 @@ Welcome to the content-2026-ima wiki!
 **Week 10 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week09)
+- Ali Noor -- [Week 10](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/Final%20Project)
 - Silvia -- [week10](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/README.md)
 - lucy -- [week 10 HabitaBull final proposal + work plan](https://github.com/molab-itp/content-2026-ima/wiki/05%E2%80%90Lucy#week-10-final-project-proposal-habitabull), [repo](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop)
 - Claire -- [Weekly-plan](https://docs.google.com/document/d/1Qm5t4xx93uHz-HGuzoSTk_eiJlckO2BxYmZjfEI1c98/edit?tab=t.i7chk6l049t1), [week10](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week10)

@@ -42,6 +42,21 @@ For this week I was a bit confused since I had been absent the previous class. I
 This week for homework I set up the MakeItSo app. It wasn't too hard, I just followed the instructions that they had in firebase. For my final, I want to build on my ideas from earlier in the semester for making a language learning app. I was inspired by a feature that Duolingo never seemed to flush out, duolingo adventures, where it would be closer to an experience of someone moving to a new country and learning the language throughout their day.
 
 ## WEEK 10
+Proposal:
+
+The app will eventually have three main sections:
+
+Players will explore a small world, interact with NPCs, and complete quests that require them to use Thai. For example, the first scenario takes place at a convenience store, where the player learns how to politely ask for items such as water, rice, or coffee. The player will first learn the necessary vocabulary and sentence structures through short lessons, then apply what they have learned when speaking to the cashier.
+
+* Adventure: A top-down game where players explore environments, interact with NPCs, and learn conversational Thai.
+* Word Review: A spaced repetition system (SRS) where players review vocabulary encountered during the adventure and gradually learn to recognize written Thai.
+* Thai Script: A separate learning section that teaches Thai consonants, vowels, and reading fundamentals.
+
+I will be developing the app using SwiftUI and SpriteKit. SpriteKit will handle the explorable world, player movement, and NPC interactions, while SwiftUI will be used for dialogue interfaces, language lessons, and navigation.
+
+I also plan to experiment with Apple's speech recognition and text-to-speech frameworks to allow players to hear and practice Thai pronunciation. If time permits, I will use SwiftData or maybe Firebase to save lesson progress and vocabulary.
+
+
 
 The plan for the next couple weeks is:
 Week 10: 

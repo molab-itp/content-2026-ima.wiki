@@ -75,3 +75,48 @@ Time spent: 4 hours
 Project: [project](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%209/FireHabitsApp)
 
 Issues: The hardest part was the setup. The Firebase console menu was laid out differently than I expected, and Xcode showed errors about missing modules and a missing import Combine. I fixed them by relinking the package to my app, cleaning the build and adding the import. I also had to learn new ideas like the snapshot listener and @Published, but now I can explain how data flows from the screen to Firestore and back.
+
+
+# Week 10 
+
+**Footprints: Final Project Description**
+
+** Overview
+Footprints is an app that lets users save their memories on a map as a visual diary. Instead of showing every photo automatically the way the iPhone Photos map does, Footprints lets the user choose which photos to attach, write their own story, and decorate each memory.
+
+## How It Works
+Each memory is created at a chosen location and can include:
+- Selected photos
+- A title and a personal note
+- A background color for the memory card
+- Stickers
+- A short voice clip
+- A category tag (Home, Uni, Fun or Trips)
+
+## Screens
+The app has three screens:
+1. **Map (home):** A full-screen map where each memory appears as a round photo pin with a colored ring. Zoomed out, pins shrink into small dots. Zoomed in, they turn into photo thumbnails. A filter bar at the top shows one category at a time, and tapping a pin opens a preview card.
+2. **Memory editor:** A single sheet, opened with the "+" button, where the user picks a place, adds photos, writes text, chooses a color, places stickers, records sound and sets a category.
+3. **Memory detail:** A diary-style page with a photo carousel, the user's text, stickers placed on top, and a play button for the sound clip.
+
+## Technology
+- **SwiftUI** for the interface
+- **MapKit** for the map and place search
+- **SwiftData** to store memories on the device
+- **PhotosUI** to choose photos
+- **CoreLocation** for the current location
+- **AVFoundation** to record and play audio
+
+## Week-by-Week Work Plan
+**Week 1: Foundations and map.** Set up the Xcode project and a Git repository, create the Memory data model, and show sample photo pins on the map. Goal: a map that launches without errors.
+
+**Week 2: Core loop.** Build the editor sheet, choosing a place by current location, search or tapping the map, picking photos, and entering a title and note. Save to SwiftData. Goal: a real memory shows on the map and is still there after the app is closed and reopened.
+
+**Week 3: Detail and customization.** Build the detail screen with a photo carousel, editing and deleting, the background color picker, category tags with the filter bar, and the date field. Goal: all essential features work.
+
+**Week 4: Creative features.** Add stickers that can be added, dragged and resized, voice recording and playback, and the zoom behavior that switches between dots and photo thumbnails. Stretch goals (search, sharing a memory as an image) only if I am ahead of schedule. Goal: a memory with a sticker and a voice clip that survive a relaunch.
+
+**Week 5: Polish and delivery.** Design the app icon and launch screen, add small animations and an empty-state message, test on a real iPhone, fix bugs, and prepare sample data, screenshots and a short demo. Goal: a demo that runs start to finish without a crash.
+
+## Alternative Plan
+If I fall behind, I will cut features in this order: the zoom switch, the voice clip, sticker resizing, and the category filter. I will never cut the map, saving memories, the detail view or card colors, since those make up the core of the app.

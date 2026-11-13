@@ -335,6 +335,15 @@ References:
 * Considering that this is an entry-level application, I will need to go through rounds of user testing on both experiences and amateur musicians. Two kinds of user groups will provide different feedback, which will let me approach potential issues and bugs from different sides.
 
 
+**app research**
+* Koala Sampler: a pocket sampler used to record anything with the phone’s mic, then use those samples to build beats, add effects, and make a track. It is a beat-making tool built around pads and a sequencer, not collecting sounds. Users have been asking for easier ways to tell samples apart, like colours, emojis, or pictures, because rows of waveforms are hard to read, especially for beginners - this is what I will implement into my app.
+<img width="160" height="350" alt="image" src="https://github.com/user-attachments/assets/d40c8726-cc90-4c7f-a4bc-2900c2cad7f9" />
+
+* Field Scaper: a field recorder with several ways to capture environmental sound and a sample editor for cutting and splitting recordings. Users can apply presets to turn recordings into looped textures. It is an older app aimed at experimental design, and it is not beginner-friendly - my goal is to develop a simplified version of this.
+<img width="160" height="350" alt="image" src="https://github.com/user-attachments/assets/d90b0c3a-f01c-4d14-b4d7-db013efff0ce" />
+
+
+
 **weekly work plan**
 
 **week1: November 9-15; proposal and setup**

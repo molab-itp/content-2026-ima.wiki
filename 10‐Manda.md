@@ -71,9 +71,9 @@ Questions: Why don't any users show up in Firebase Analytics real-time view? How
 Vocab a Day teaches you one new word every day and ties it to a memory with a photo you take that day. You can draw on the photo with PaperKit (marker, text, shapes, stickers, loupe), and every entry saves with the date and the place it was taken. Your entries build up into a calendar and a map, so you can look back at your words and where you learned them. You can also record yourself saying the word, or just record your thoughts like a voice journal. To unlock a vocab test, you have to walk a certain number of steps first, because I heard walking is good for memory. Friends can sign in and choose which entries to share with each other.
 
 **Core features**
-- Daily word + photo (library or camera) with PaperKit drawing (done in weeks 7–8)
+- Daily word, photo (library or camera) with PaperKit drawing (done in weeks 7–8)
 - Calendar that shows each day's photo
-- Location saved with each photo + a map of all entries
+- Location saved with each photo, a map of all entries
 - Voice recording for each word (based on [10-SpeakUp](https://github.com/molab-itp/10-SpeakUp))
 - Step count that unlocks a vocab test
 - Multiple users with opt-in sharing (Firebase, from week 9)
@@ -87,8 +87,8 @@ Vocab a Day teaches you one new word every day and ties it to a memory with a ph
 **Week-by-week plan**
 - **Week 10:** Removed unused code, start researching the calendar
 - **Week 11:** Finish the calendar (month grid with photo thumbnails), save photos as separate files, new word every day
-- **Week 12:** Location + map view, voice recording
-- **Week 13:** Step counter + vocab test, Firebase sign-in and sharing
+- **Week 12:** Location, map view, voice recording
+- **Week 13:** Step counter, vocab test, Firebase sign-in and sharing
 - **Week 14:** Polish, test on my phone, stretch goals if there's time, final presentation
 
 ## Progress

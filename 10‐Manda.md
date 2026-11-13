@@ -65,7 +65,7 @@ Questions: Why don't any users show up in Firebase Analytics real-time view? How
 
 # Week 10
 
-## Final Project Proposal: Vocab a Day
+## Final Project Proposal Vocab a Day
 
 **Description**
 Vocab a Day teaches you one new word every day and ties it to a memory with a photo you take that day. You can draw on the photo with PaperKit (marker, text, shapes, stickers, loupe), and every entry saves with the date and the place it was taken. Your entries build up into a calendar and a map, so you can look back at your words and where you learned them. You can also record yourself saying the word, or just record your thoughts like a voice journal. To unlock a vocab test, you have to walk a certain number of steps first, because I heard walking is good for memory. Friends can sign in and choose which entries to share with each other.

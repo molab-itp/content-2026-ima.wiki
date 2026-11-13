@@ -45,25 +45,25 @@ This week for homework I set up the MakeItSo app. It wasn't too hard, I just fol
 
 The plan for the next couple weeks is:
 Week 10: 
-Basic lesson structures, spriteKit map and movement
-Design menus
+* Basic lesson structures, spriteKit map and movement
+* Design menus
 
 Week 11: 
-Implement the first lesson introducing Thai polite particles, ครับ (khrap) and ค่ะ (kha).
-Implement a second lesson teaching players how to request items using ขอ ___ ครับ/ค่ะ.
-Add basic vocabulary such as water, rice, and coffee.
-Create reusable SwiftUI components for lesson activities.
-Connect the lesson system to the game.
+* Implement the first lesson introducing Thai polite particles, ครับ (khrap) and ค่ะ (kha).
+* Implement a second lesson teaching players how to request items using ขอ ___ ครับ/ค่ะ.
+* Add basic vocabulary such as water, rice, and coffee.
+* Create reusable SwiftUI components for lesson activities.
+* Connect the lesson system to the game.
 
 Week 12:
-Implement interactive NPC dialogue.
-Connect lessons to NPC conversations and quest progression.
-Add Thai audio playback and experiment with speech recognition.
-Allow players to practice speaking the phrases they have learned.
-Complete the first playable convenience-store scenario.
+* Implement interactive NPC dialogue.
+* Connect lessons to NPC conversations and quest progression.
+* Add Thai audio playback and experiment with speech recognition.
+* Allow players to practice speaking the phrases they have learned.
+* Complete the first playable convenience-store scenario.
 
 Week 13
-Implement saving and loading player progress.
-Build a basic vocabulary review system using words learned during gameplay.
-Add a simple introductory Thai Script lesson if time permits.
-Improve the UI and transitions between the game and lessons.
+* Implement saving and loading player progress.
+* Build a basic vocabulary review system using words learned during gameplay.
+* Add a simple introductory Thai Script lesson if time permits.
+* Improve the UI and transitions between the game and lessons.

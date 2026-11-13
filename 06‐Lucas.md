@@ -243,3 +243,34 @@ Total hours: 6
 Problems: the first location came in before the user was loaded so it never got saved, fixed by sending it again once the user is ready. Tested it with two simulators signed in as two different users in a test lobby.
 
 Questions: none
+
+## Week 10
+
+This week I wrote my final project proposal and work plan and made a private repo for the project ([lucastricanico/marmor](https://github.com/lucastricanico/marmor), shared with the professor).
+
+**Final project proposal — Marmor**
+
+A journaling app powered by Apple Intelligence.
+
+- **Problem:** I want to journal but by the end of the day I forget what happened, and a blank page is hard to start.
+- **Idea:** Marmor looks at what you did during the day and suggests things to write about, like the songs you played, your calendar events, photos you took, places you went and people you talked to. You pick what to include and it helps you turn it into an entry.
+- **Why only on a phone:** your phone already knows your day, and Apple Intelligence runs on the phone itself so your journal stays private.
+- **Frameworks:** JournalingSuggestions (the day's music, photos, workouts, places and people), EventKit (calendar), Foundation Models (on-device AI for prompts and a first draft), SwiftData (saving entries).
+- **First version:** today screen with suggestions, write an entry with suggestions attached, AI writing prompts, list of past entries.
+- **If there's time:** weekly AI summary, mood per entry, "this day last year".
+
+**Work plan**
+
+| Week | Dates | Plan |
+| --- | --- | --- |
+| 10 | Nov 6 - 12 | Proposal, work plan, repo |
+| 11 | Nov 13 - 19 | Xcode project, SwiftData entry model, entries list + editor |
+| 12 | Nov 20 - Dec 3 | JournalingSuggestions on my iPhone, attach suggestions to entries, calendar events with EventKit |
+| 13 | Dec 4 - 10 | Foundation Models prompts and first draft, UI polish |
+| 14 | Dec 11 | Bug fixes, app icon, demo video, presentation |
+
+Problems: JournalingSuggestions and Foundation Models only work on a real device, so most testing will be on my iPhone. Apps can't read Messages directly, so "people you talked to" has to come from JournalingSuggestions.
+
+Plans: start the Xcode project and the entries list/editor next week.
+
+Questions: none

@@ -15,6 +15,7 @@ Welcome to the content-2026-ima wiki!
 - ryan -- [week 10 tilt tug-of-war final proposal + work plan](https://github.com/jiruiryanhan/molab-tug-of-war)
 - Mandea -- [week10](https://github.com/molab-itp/content-2026-ima/wiki/10%E2%80%90Manda)
 - siksaka -- [week 10](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week10)
+- Amina -- [week10](https://github.com/molab-itp/content-2026-ima/wiki/08%E2%80%90Amina)
 
 
 ## Week 09 Homework

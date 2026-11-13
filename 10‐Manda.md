@@ -62,3 +62,43 @@ Problems: I cannot see a user on Firebase's real time analytics.
 Plans: Finish the "Storing data in the cloud" chapter and implement it to my final project app. For my final project, I'm expanding my Vocab a Day app with a calendar, a map of photo locations, a step-unlocked vocab test, and multiple users who can share their entries.
 
 Questions: Why don't any users show up in Firebase Analytics real-time view? How can I let users choose to share only some of their entries with others?
+
+# Week 10
+
+## Final Project Proposal: Vocab a Day
+
+**Description**
+Vocab a Day teaches you one new word every day and ties it to a memory with a photo you take that day. You can draw on the photo with PaperKit (marker, text, shapes, stickers, loupe), and every entry saves with the date and the place it was taken. Your entries build up into a calendar and a map, so you can look back at your words and where you learned them. You can also record yourself saying the word, or just record your thoughts like a voice journal. To unlock a vocab test, you have to walk a certain number of steps first, because I heard walking is good for memory. Friends can sign in and choose which entries to share with each other.
+
+**Core features**
+- Daily word + photo (library or camera) with PaperKit drawing (done in weeks 7–8)
+- Calendar that shows each day's photo
+- Location saved with each photo + a map of all entries
+- Voice recording for each word (based on [10-SpeakUp](https://github.com/molab-itp/10-SpeakUp))
+- Step count that unlocks a vocab test
+- Multiple users with opt-in sharing (Firebase, from week 9)
+
+**Stretch goals**
+- Home Screen widget that shows today's word
+- Journaling Suggestions to help write about your day
+- Notification when you walk past a place where you took a photo
+- Traditional Mongolian script version of the words (if I have free time)
+
+**Week-by-week plan**
+- **Week 10:** Removed unused code, start researching the calendar
+- **Week 11:** Finish the calendar (month grid with photo thumbnails), save photos as separate files, new word every day
+- **Week 12:** Location + map view, voice recording
+- **Week 13:** Step counter + vocab test, Firebase sign-in and sharing
+- **Week 14:** Polish, test on my phone, stretch goals if there's time, final presentation
+
+## Progress
+[VocabADay](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/VocabADay) I removed the video recording code I got from 08-CameraRecorder, since I only need photos. Now the camera uses UIImagePickerController, which is about 50 lines instead of 450. Today's word, the photo library, the camera, and PaperKit drawing all work again, and everything saves to JSON.
+
+## Problems
+The project wouldn't build at first because I forgot to bring over PhotoEditorView from week 8. Getting confused with all the files.
+
+## Plans
+Build the calendar. Then add a new word every day instead of always "Halcyon".
+
+## Questions
+- Where should the daily word list come from?

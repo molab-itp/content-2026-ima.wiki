@@ -12,6 +12,7 @@ Welcome to the content-2026-ima wiki!
 - Claire -- [week10](https://github.com/hungrykoala3/molab-2026-ima-Claire/tree/main/Week10)
 - Maggie -- [week 10 SOS final proposal + work plan](https://github.com/molab-itp/content-2026-ima/wiki/07%E2%80%90Maggie#week-10), [repo](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%2010)
 - lucastricanico -- [week 10 Marmor final proposal + work plan](https://github.com/molab-itp/content-2026-ima/wiki/06%E2%80%90Lucas#week-10), [repo (private)](https://github.com/lucastricanico/marmor)
+- ryan -- [week 10 tilt tug-of-war final proposal + work plan](https://github.com/jiruiryanhan/molab-tug-of-war)
 
 
 ## Week 09 Homework

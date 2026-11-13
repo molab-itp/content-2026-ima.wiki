@@ -102,3 +102,7 @@ Build the calendar. Then add a new word every day instead of always "Halcyon".
 
 ## Questions
 - Where should the daily word list come from?
+
+## Useful links
+[Widgets](https://developer.apple.com/documentation/appintents/widgets-live-activities-and-controls)
+[Calendar](https://developer.apple.com/documentation/appintents/app-schema-domain-calendar)

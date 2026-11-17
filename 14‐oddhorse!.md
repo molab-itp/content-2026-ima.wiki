@@ -85,3 +85,6 @@ I still need to get a better idea of the MVVM model, because I need to learn how
 ### Stretch (only if ahead)
 - [ ] Export ranked list as a shareable image
 - [ ] Rank from recently played / top albums]
+
+# Week 11
+https://github.com/oddhorse/album-ranker

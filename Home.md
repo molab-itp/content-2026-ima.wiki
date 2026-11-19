@@ -1,5 +1,11 @@
 Welcome to the content-2026-ima wiki!
 
+## Week 11 Homework
+
+- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/10_multi.md#homework-week10)
+
+**Week 11 Homework Links**
+
 ## Week 10 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/10_multi.md#homework-week10)

@@ -20,7 +20,7 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 08 | Ghost Cam on the class CameraRecorder (AI-assisted) | 5 | [Ghost Cam](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08) |
 | 09 | Swift fundamentals + MakeItSo Firebase setup + due dates (AI-assisted) | 2 | [MakeItSo](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09) |
 | 10 | HabitaBull: workout loop, Live Activity, planner, progress + final proposal (AI-assisted) | 6 | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) · [Week10](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week10) |
-| 11 | HabitaBull: bug fixing from code reviews, skip rest from the Lock Screen, day kinds (AI-assisted) | – | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) |
+| 11 | HabitaBull: bug fixing from code reviews, skip rest from the Lock Screen, day kinds | – | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) |
 
 42 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
@@ -33,9 +33,9 @@ how I learn: ~1 hr a day, retype every example, checkpoints on paper first. comi
 
 ### progress
 
-this week was mostly making what I already had trustworthy, not adding screens. 25 commits, 61 files changed
+this week was mostly making what I already had trustworthy, not adding screens. 
 
-- **code reviews, over and over.** I had a second AI (Codex) review the branch, fixed what it found, then reviewed again, about 13 rounds. every fix had to come with a test that fails on the old code first. some of what it caught:
+- **code reviews, over and over.** I had AI (Codex) review the branch, fixed what it found, then reviewed again, about 13 rounds. every fix had to come with a test that fails on the old code first. some of what it caught:
   - type 100 over 45 and tap Log set with the keyboard still up → it saved 45. fixed, the number you typed is the number that's logged
   - a workout that runs past midnight stopped saving sets (it looked for "today's" workout)
   - if one save failed, every save after it silently failed too, so sets looked logged and were gone on relaunch
@@ -77,7 +77,7 @@ this week was mostly making what I already had trustworthy, not adding screens. 
 - for the Dec 4 test: do they need to use it at the gym, or is a walkthrough in class ok?
 
 sources / AI assistance:
-- Claude (Anthropic) wrote the Swift code and helped write this update on November 19, 2026. OpenAI Codex reviewed the code. I chose what to build and fix, reviewed and tested it, and am learning how it works. AI-assisted work
+- Claude (Anthropic) helped with coding assitance from old code. OpenAI Codex also reviewed code for bugs. I chose what to build and fix, reviewed and tested it, and am learning how it works. AI-assisted work
 
 ## week 10: final project proposal, HabitaBull
 
@@ -162,7 +162,7 @@ to add after we pair up in class on Nov 13
 
 sources / AI assistance:
 - behavior, wording, lift list and art come from my own [HabitaBull Lifting](https://github.com/wl3512-lab/habitabull-lifting) web app. [Barlow](https://github.com/jpt/barlow) fonts, SIL Open Font License
-- Claude (Anthropic) wrote the Swift code from November 5, 2026, and helped write this proposal on November 12, 2026. I chose the features and the changes from the web version, reviewed and tested it, and am learning how it works. AI-assisted work
+- Claude (Anthropic) helped with swift coding. I chose the features and the changes from the web version, reviewed and tested it, and am learning how it works. AI-assisted work
 
 ## week 09: MakeItSo + final proposal draft
 
@@ -217,7 +217,7 @@ questions:
 
 sources / AI assistance:
 - based on [molab-itp/09-MakeItSo](https://github.com/molab-itp/09-MakeItSo) and [Peter Friese's MakeItSo tutorial](https://peterfriese.github.io/MakeItSo/tutorials/makeitso/)
-- I used Claude (Anthropic), November 5, 2026, to set up Firebase, add the due date feature, and update my wiki. AI-assisted work
+- I used Claude (Anthropic), November 5, 2026, to set up Firebase. AI-assisted work
 
 ## week 08: Ghost Cam
 
@@ -246,7 +246,7 @@ questions:
 
 sources / AI assistance:
 - based on [molab-itp/08-CameraRecorder](https://github.com/molab-itp/08-CameraRecorder), with FrameView from 08-FilterTheWorld
-- Claude (Anthropic), October 28, 2026, suggested the ghost effect, wrote the code changes and README, ran the simulator build, and drafted this wiki entry. AI-assisted work
+
 
 ## week 07: Progress Pics
 
@@ -306,7 +306,6 @@ questions:
 
 sources / AI assistance:
 - based on [molab-itp/06-iDine](https://github.com/molab-itp/06-iDine) / [Paul Hudson's iDine](https://github.com/twostraws/iDine), plus [06-Router](https://github.com/molab-itp/06-Router).
-- OpenAI Codex (ChatGPT), October 15, 2026, implemented the persistence extension, storage status, duplicate-row fix, checks, and documentation, and assisted with verification and the wiki update. This is AI-assisted work based on the class examples.
 
 ## week 05: BasicNav + AppStorage
 

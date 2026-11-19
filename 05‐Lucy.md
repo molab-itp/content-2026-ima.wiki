@@ -20,9 +20,64 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 08 | Ghost Cam on the class CameraRecorder (AI-assisted) | 5 | [Ghost Cam](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week08) |
 | 09 | Swift fundamentals + MakeItSo Firebase setup + due dates (AI-assisted) | 2 | [MakeItSo](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09) |
 | 10 | HabitaBull: workout loop, Live Activity, planner, progress + final proposal (AI-assisted) | 6 | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) · [Week10](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week10) |
+| 11 | HabitaBull: bug fixing from code reviews, skip rest from the Lock Screen, day kinds (AI-assisted) | – | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) |
 
 42 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
+
+## week 11: HabitaBull, fixing before adding
+
+[habitabull-ios repo](https://github.com/wl3512-lab/habitabull-ios) (all of this week is on the [feat/workout-loop branch](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop)) · [assignment](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/11_proposal.md#homework-week11) · [proposal + plan, week 10](#week-10-final-project-proposal-habitabull)
+
+**how I'm tracking it:** its own repo, [wl3512-lab/habitabull-ios](https://github.com/wl3512-lab/habitabull-ios), not a homework folder. every change is a commit that says what it fixes and why. the plan + status are the tables in week 10, and each flow is a sticky on my FigJam board (green = built, yellow = half built)
+
+### progress
+
+this week was mostly making what I already had trustworthy, not adding screens. 25 commits, 61 files changed
+
+- **code reviews, over and over.** I had a second AI (Codex) review the branch, fixed what it found, then reviewed again, about 13 rounds. every fix had to come with a test that fails on the old code first. some of what it caught:
+  - type 100 over 45 and tap Log set with the keyboard still up → it saved 45. fixed, the number you typed is the number that's logged
+  - a workout that runs past midnight stopped saving sets (it looked for "today's" workout)
+  - if one save failed, every save after it silently failed too, so sets looked logged and were gone on relaunch
+  - the Lock Screen kept showing the old weight after I changed it on the rest screen
+  - a weight typed as 22,5 (decimal comma) got thrown away
+  - undo on the plate loader took weight from the wrong set
+  - assisted machines (assisted pull-up etc.) counted the help as work, so more help looked like more progress
+- **comebacks make sense now.** the web app rule was "7+ days off = comeback", which calls someone who trains once a week, every week, a comeback every time. now it's "missed 2 or more of the workouts you planned", read against your own week
+- **new:**
+  - skip the rest from the Lock Screen: a button on the Live Activity (a `LiveActivityIntent`, so it's App Intents, which was the week 12 plan, started early)
+  - take a lift out of today, with an undo
+  - the last set of the workout says it's the last set
+  - each workout day has a kind (push, pull, legs...) and can fill itself with lifts from that kind. if a day grows past its kind it offers a better name
+  - training on a rest day asks which workout you want
+- **it can be archived now.** the Xcode scheme couldn't make an archive at all, which is the step that gets a build onto someone else's phone. needed for the tester
+- **bigger text:** UI tests at the largest accessibility text size, and a number VoiceOver wouldn't read out is fixed
+- **tests:** 232 → 408 test functions
+- **checked the build against my FigJam board:** 84 of ~180 flows built (83 with tests), 15 half built, 56 not started
+
+### problems
+
+- **it still hasn't been to the gym.** I said the gym test was first this week and then spent the week on bugs. the bugs were real (lost sets, wrong weights) so I'm glad they're gone before a real workout, but the gym test is now the very first thing next week
+- **main is still behind.** everything is on feat/workout-loop, not merged yet
+- **fixes made new bugs.** a few times the fix for one bug broke something nearby (the midnight fix made the planner forget last night's sets). the rule now: every fix gets a test that fails without it, and the review runs again after
+- **tests that fail at midnight.** test data that started a workout "an hour ago" broke for an hour every night. fixed by pinning test data to the start of today
+- **the code is still ahead of me.** Claude writes the Swift. I pick what it does, review it, test it, and go through it with the matching 100 Days lessons
+
+### plans
+
+- one full real workout in the gym, phone locked between sets, write down everything that goes wrong
+- merge the branch so main is the real app
+- the "start rest" Control Center / Lock Screen control (App Intents)
+- timer for planks + cardio. right now cardio and holds are kept out of the day planner on purpose, because there's no screen to log them yet
+- add my partner feedback from class
+
+### questions
+
+- is it ok to use a second AI to review the code the first one wrote? I'm crediting both below
+- for the Dec 4 test: do they need to use it at the gym, or is a walkthrough in class ok?
+
+sources / AI assistance:
+- Claude (Anthropic) wrote the Swift code and helped write this update on November 19, 2026. OpenAI Codex reviewed the code. I chose what to build and fix, reviewed and tested it, and am learning how it works. AI-assisted work
 
 ## week 10: final project proposal, HabitaBull
 

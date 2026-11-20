@@ -371,5 +371,16 @@ References:
 * Create a presentation deck.
 
 
+# week 11
 
+**homework11 (20/11/2026)**
 
+**final project - progress**
+
+[First prototype](https://github.com/am13870/molab-2026-ima-amina/tree/main/week11)
+* This week I assembled three pages of the app: Home Screen, Record, and Library. All of them are based on my Music to Sleep app from previous weeks, which has similar functionality (at this stage of PocketDJ development).
+* Home Screen features title of the app, count of samples recorded, a sound wave symbol, and two buttons - Record and Library, each with a relevant emoji.
+* Record page allows you to choose a category, name the sample, and record it. There is a timer that shows how long the recording is. After brief user testing I realised that I should add some visual proof that the recording is saved after you stop. In this version the name field clears up, but a friend who tested the app was unsure if the recording was saved properly and not just deleted. Next update will include an animation or a text acknowledgement that the sample had been successfully added to the library.
+* Each file name includes its category and a title that the user typed into the field. If no title was added, the recording time is used to make sure that there are no duplicate file names.
+* Next version of the app will also include an opportunity to make a custom category, in case if none of the pre-determined ones (traffic, transit, buildings, machines) fit the user's intention.
+* Library page hosts all recorded samples, displayed as a full list or sorted into categories, in chronological order (from the newest to the oldest). I believe this page will remain as it is now in terms of functionality, since it already does its job. Next update will be UI-focused.

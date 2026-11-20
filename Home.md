@@ -14,6 +14,7 @@ Welcome to the content-2026-ima wiki!
 - manda -- [week11](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week10/VocabADay)
 - Amina -- [week11](https://github.com/am13870/molab-2026-ima-amina/tree/main/week11/Untitled%20Project%203)
 - Mukhlisa -- [week 11](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%2011/week%2011)
+- Silvia -- [week11](https://github.com/molab-itp/content-2026-ima/wiki/15%E2%80%90Silvia-Zhou)
 
 ## Week 10 Homework
 

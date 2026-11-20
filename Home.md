@@ -6,6 +6,7 @@ Welcome to the content-2026-ima wiki!
 
 **Week 11 Homework Links**
 
+- Ali Noor -- [Week 11 NotIkea}(https://github.com/alinoorisnerd/molab-2026-IMA-Ali/tree/main/)
 - lucy -- [week 11 HabitaBull progress](https://github.com/molab-itp/content-2026-ima/wiki/05%E2%80%90Lucy#week-11-habitabull-fixing-before-adding), [repo](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop)
 - siksaka -- [progress on final](https://github.com/molab-itp/content-2026-ima/wiki/13%E2%80%90Siksaka#week-11)
 - maggie -- [progress on chud, subway app](https://github.com/molab-itp/content-2026-ima/wiki/07%E2%80%90Maggie#week-11), [repo (private)](https://github.com/maggiesapplejuice/chud)

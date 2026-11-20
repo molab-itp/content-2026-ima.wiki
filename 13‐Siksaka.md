@@ -82,3 +82,6 @@ Week 13
 * Build a basic vocabulary review system using words learned during gameplay.
 * Add a simple introductory Thai Script lesson if time permits.
 * Improve the UI and transitions between the game and lessons.
+
+# WEEK 11
+This week I started by first building my own SRS flashcard system. I coded the FlashcardView by myself, and then I had Claude help me implement more advanced features of the SRS system. I also created a basic spritekit scene, and had Claude help me with player grid-based movement. I drew my own very basic sprites, and decided to lean into the hand-drawn look for now. The prompts I used are saved in each commit on the branch.

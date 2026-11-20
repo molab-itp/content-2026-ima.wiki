@@ -2,7 +2,7 @@ Welcome to the content-2026-ima wiki!
 
 ## Week 11 Homework
 
-- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/10_multi.md#homework-week10)
+- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/11_proposal.md#homework-week11)
 
 **Week 11 Homework Links**
 
@@ -27,7 +27,6 @@ Welcome to the content-2026-ima wiki!
 - siksaka -- [week 10](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week10)
 - Amina -- [week10](https://github.com/molab-itp/content-2026-ima/wiki/08%E2%80%90Amina)
 
-
 ## Week 09 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/09_multi.md#homework-week09)
@@ -50,7 +49,6 @@ Welcome to the content-2026-ima wiki!
 - Silvia -- [week09](https://github.com/SilviaZzz1/molab-2026-ima-Silvia/tree/main/silvia-week09-hw),
   [Final Project Proposal](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/tree/main)
 - Joyce --[week 09](https://github.com/Joyful-coder-x/molab-2026-ima-joyce/tree/main/Week09/KuaKuaDuckLocal)
-
 
 ## Week 08 Homework
 

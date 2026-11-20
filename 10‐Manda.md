@@ -106,3 +106,23 @@ Build the calendar. Then add a new word every day instead of always "Halcyon".
 ## Useful links
 [Widgets](https://developer.apple.com/documentation/appintents/widgets-live-activities-and-controls)
 [Calendar](https://developer.apple.com/documentation/appintents/app-schema-domain-calendar)
+
+# Week 11
+
+## Progress
+I finished the calendar. It's a month grid where each day shows that day's photo as a thumbnail, with the day number on top. You can go to the previous or next month with the arrows, and tapping a day shows its photo bigger below the calendar. I used [LazyVGrid](https://www.hackingwithswift.com/quick-start/swiftui/how-to-position-views-in-a-grid-using-lazyvgrid-and-lazyhgrid) for the grid and Apple's [Calendar](https://developer.apple.com/documentation/foundation/calendar) for the date math (how many days are in the month, and which weekday the 1st falls on, so I know how many blank squares to put before it). I tried the [graphical DatePicker](https://developer.apple.com/documentation/swiftui/datepicker) first because it's much simpler, but it can't show photos inside the days, so I made my own grid.
+
+I also changed how photos are saved. Before, every photo was stored inside vocab.json as a long text string, so the file got huge and the whole thing was rewritten on every save. Now each photo is saved as its own .jpg file named after the date (like 2026-11-13.jpg, and 2026-11-13-edited.jpg after drawing), and the JSON only keeps the file name. This made the calendar possible, because it only opens the photos for the days it's showing.
+[week10/VocabADay](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week10/VocabADay)
+
+## Problems
+- After changing DayEntry from photo data to file names, I had to rename the properties everywhere (imageData → imageFile) and delete the app once, so the old JSON wouldn't load.
+
+## Plans
+- Add a new word every day instead of always "Halcyon"
+- Save the location with each photo and show all entries on a map
+- Add voice recording based on 10-SpeakUp
+
+## Questions
+- Where should the daily word list come from?
+- Each calendar square loads the full-size photo. Should I save a small thumbnail too, or is that only needed when there are many photos?

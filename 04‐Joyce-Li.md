@@ -137,3 +137,27 @@ I will ask classmates and the professor for feedback and select one project on F
 - Does the exercise companion feel encouraging or distracting?
 - Do PiP or Dynamic Island provide enough presence to support the companion idea?
 - Which project offers the strongest experience within the remaining time?
+
+
+## Week 11 — Final Project Progress Report
+
+This week, I chose **Curio** as my final project. I tested real-time Picture in Picture for Exercising Companion, but the floating window got in the way when I used other apps. I decided to focus on Curio and turned last week’s static mockup into a working SwiftUI simulator prototype. [[Curio on GitHub](https://github.com/Joyful-coder-x/Curio_2026_swift_moblie)](https://github.com/Joyful-coder-x/Curio_2026_swift_moblie)
+
+### Progress
+
+- I built a two-column Discover feed where each photo invitation looks like one Polaroid. For example, “Find something yellow” starts with one photo. As people reply, their photos form a collage inside the same frame, with the original prompt underneath.
+- I added photo selection, square cropping, and a preview before posting. A thread has room for nine people, including its creator. For testing, I shortened its lifetime from 12 hours to 10 minutes so I can see it become a journal during one class demo.
+- I set up ten local test accounts with different roles. In the simulator, I verified that Rea could join a thread and read a message Eli had posted before she joined. Switching to Jun let me see how the same app feels to someone returning to a saved journal. [[Simulator screenshots and test notes](https://github.com/Joyful-coder-x/Curio_2026_swift_moblie/blob/87bb41f/prototype/round1/cuiro%20round1/docs/ai-dialogue/Curio_Progress_Dialogue.md)](https://github.com/Joyful-coder-x/Curio_2026_swift_moblie/blob/87bb41f/prototype/round1/cuiro%20round1/docs/ai-dialogue/Curio_Progress_Dialogue.md)
+
+### Problems
+
+The accounts share data inside one running simulator. Two classmates on separate phones still cannot exchange photos, and restarting the app loses new posts. Private invitations also need access checks. In the thread view, photos and messages appear in separate sections, which makes it hard to tell which photo someone is responding to.
+
+### Plans
+
+Before Friday, November 27, my goal is to connect one complete exchange to Firebase: Maya posts an invitation on one device, Rea replies with a photo on another, and both can reopen the thread after restarting the app. I also plan to put photo arrivals and messages into one timeline, then ask two classmates to try the flow without instructions.
+
+### Questions
+
+- When a four-photo collage looks complete but says **4/9**, do people realize they can still join?
+- When someone opens a saved journal, what do they look for first—their own photo, the other contributors, or the conversation?

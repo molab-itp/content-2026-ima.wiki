@@ -7,6 +7,7 @@ Welcome to the content-2026-ima wiki!
 **Week 11 Homework Links**
 
 - lucy -- [week 11 HabitaBull progress](https://github.com/molab-itp/content-2026-ima/wiki/05%E2%80%90Lucy#week-11-habitabull-fixing-before-adding), [repo](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop)
+- siksaka -- [progress on final](https://github.com/molab-itp/content-2026-ima/wiki/13%E2%80%90Siksaka#week-11)
 
 ## Week 10 Homework
 

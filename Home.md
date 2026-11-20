@@ -10,6 +10,7 @@ Welcome to the content-2026-ima wiki!
 - siksaka -- [progress on final](https://github.com/molab-itp/content-2026-ima/wiki/13%E2%80%90Siksaka#week-11)
 - maggie -- [progress on chud, subway app](https://github.com/molab-itp/content-2026-ima/wiki/07%E2%80%90Maggie#week-11), [repo (private)](https://github.com/maggiesapplejuice/chud)
 - lucastricanico -- [Marmor progress: journal app with SwiftData](https://github.com/molab-itp/content-2026-ima/wiki/06%E2%80%90Lucas#week-11), [repo (private)](https://github.com/lucastricanico/marmor)
+- manda -- [week11](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/week10/VocabADay)
 
 ## Week 10 Homework
 

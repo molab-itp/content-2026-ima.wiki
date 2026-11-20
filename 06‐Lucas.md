@@ -274,3 +274,13 @@ Problems: JournalingSuggestions and Foundation Models only work on a real device
 Plans: start the Xcode project and the entries list/editor next week.
 
 Questions: none
+
+## Week 11
+
+Started building Marmor, my final project ([repo, private](https://github.com/lucastricanico/marmor)). The basic journal works in the simulator: a Today screen with the date and today's entries, and a Journal tab with every entry grouped by month. You can write, edit and delete entries with a title, text, date and photos, and everything is saved on the phone with SwiftData. Gave it a warm paper look with serif type so it feels like a notebook.
+
+Problems: entries disappeared if you closed the app right after saving, because SwiftData only autosaves every so often. Fixed it by saving right away after every save and delete.
+
+Plans: week 12 is the part only a phone can do: JournalingSuggestions (songs, photos, places, people from your day) and today's calendar events with EventKit, tested on my iPhone.
+
+Questions: none

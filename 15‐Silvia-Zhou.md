@@ -1,4 +1,47 @@
 
+## Silvia Week 11 Final Project Update
+
+Progress
+This week I started turning the prototype into a working SwiftUI app. The app now has the four-tab structure (Home, Health, Schedule, Pet) and three of the tabs work in the simulator, using my puppy Lizzy as the demo pet.
+
+Design system: I updated it to v3 to follow Apple’s design guidelines.
+Lavender is the only button and selection color.
+Body text is SF Pro, and Lilita One is used only for headings.
+The tab bar is Apple’s standard tab bar, with all four tabs labeled.
+Every color has light, dark and high-contrast versions.
+Home: greeting, quick log (meals, walks, potty and more, with Undo), today’s checklist, the next appointment, and a “Write a note” bar.
+Schedule: upcoming, calendar and past views, appointment details, and add/edit with a warning before unsaved changes are discarded. “Ask the vet” notes attach to the next vet visit as questions.
+Health: an overview, a timeline grouped by year, record categories, record details, and an Add Health Record form. Records without a known date show as “Date to confirm” instead of a guessed date.
+Code structure: I kept the data separate from the screens, so I can add SwiftData later without redoing the UI.
+
+I’m ahead on screens (Health and Schedule were planned for Week 12) but behind on saving data.
+
+Problems
+
+Nothing is saved yet. All data lives in memory and resets when the app closes, so SwiftData is now my biggest technical task.
+Appointment reminders are saved, but they don’t send notifications yet.
+Some of Lizzy’s real information is still missing: her food and daily routine, and the exact dates of her three DHPP shots.
+I still need to click through Health and Schedule carefully in the simulator to catch layout bugs.
+
+Plans
+
+Build the Pet tab: profile, care info, the notes list, and caregivers.
+Add SwiftData so pets, records, appointments, notes and logs are saved between launches.
+Test all four tabs in the simulator and fix bugs.
+Fill in Lizzy’s real routine and confirm her vaccine dates from her vaccine card.
+
+Questions
+
+How should I organize health records in SwiftData? Should it be one model with a type field (what I have now), or a separate model for each type, like vaccine or medication?
+For the final, do reminders need to send real notifications, or is saving them enough?
+Can caregiver sharing be shown as a concept, or does it need real syncing with Firebase?
+
+This week I built the app’s four-tab structure and got the Home, Schedule and Health tabs working in SwiftUI, following my updated Apple-aligned design system. Next I’ll build the Pet tab and add SwiftData so the data is saved, which is now the main challenge.
+
+### Project Links
+[Silvia Final Repository](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/README.md)
+
+
 ## Silvia Week 10 Final Project Proposal
 
 ### Project Description

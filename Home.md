@@ -8,7 +8,7 @@ Welcome to the content-2026-ima wiki!
 
 - lucy -- [week 11 HabitaBull progress](https://github.com/molab-itp/content-2026-ima/wiki/05%E2%80%90Lucy#week-11-habitabull-fixing-before-adding), [repo](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop)
 - siksaka -- [progress on final](https://github.com/molab-itp/content-2026-ima/wiki/13%E2%80%90Siksaka#week-11)
-- maggie -- [week 11 pivot to Chud, a subway leave-time app](https://github.com/molab-itp/content-2026-ima/wiki/07%E2%80%90Maggie#week-11), [repo (private)](https://github.com/maggiesapplejuice/chud)
+- maggie -- [progress on chud, subway app](https://github.com/molab-itp/content-2026-ima/wiki/07%E2%80%90Maggie#week-11), [repo (private)](https://github.com/maggiesapplejuice/chud)
 
 ## Week 10 Homework
 

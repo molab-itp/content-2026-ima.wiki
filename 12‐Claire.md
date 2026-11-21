@@ -1,4 +1,3 @@
-Claire --[SwiftUIweeklylearningnote](https://app.notion.com/p/moLAB-Notes-3d16ca66d29580ceb52ae30b9ea76a5e)
 <h2><strong>Week 1 Swift Basics</strong></h2>
 <p>A lot of the stuff I learned in Swift Basics part of the course was easy because I knew most of them.</p>
 <ol>

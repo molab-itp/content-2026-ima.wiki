@@ -1,5 +1,11 @@
 Welcome to the content-2026-ima wiki!
 
+## Week 12 Homework
+
+- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/11_proposal.md#homework-week11)
+
+-- Mukhlisa -- [week 12](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%2012/demo%20diary%20app%20)
+
 ## Week 11 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/11_proposal.md#homework-week11)

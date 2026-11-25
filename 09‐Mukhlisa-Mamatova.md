@@ -121,3 +121,18 @@ The app has three screens:
 **Alternative Plan**
 If I fall behind, I will cut features in this order: the zoom switch, the voice clip, sticker resizing, and the category filter. I will never cut the map, saving memories, the detail view or card colors, since those make up the core of the app.
 <img width="800" height="512" alt="Screenshot 2026-11-13 at 07 08 25" src="https://github.com/user-attachments/assets/e7a16347-40a2-4f9f-8f43-a9ea7307a9e3" />
+
+# Week 11
+
+Progress
+I started with a diary app called Little Moments that had an animated floating-circles background, title and text fields, and a Save button that stored entries in a JSON file. I then added the ability to pick photos from the phone's gallery using SwiftUI's PhotosPicker, so a page can hold both text and pictures, like the iPhone Notes app. To keep the app simple, I removed the JSON saving and the memory list, so it is now a single page. I also fixed a "cannot find UIImage in scope" error by switching to SwiftUI's built-in Image type, which works on iPhone, iPad and Mac. this will be used for the second page of my final project app
+
+App description
+Little Moments is a one-page journaling app with a soft cream background and slowly drifting pastel circles. You write a title and your thoughts in the text fields, then tap "Add Photos" to choose pictures from your gallery. The photos appear on the page with rounded corners, and the page scrolls as it grows.
+
+
+# Week 12
+
+Footprints is an iOS app, built in Xcode with SwiftUI, that works as a visual diary on a map. The user picks a place, then builds a memory card for it with photos, a title and note, a background color, draggable emoji stickers, a short voice recording, and a category tag (Home, Uni, Fun or Trips). Each memory appears on the map as a colored dot when zoomed out and as a round photo pin when zoomed in. A filter bar at the top shows one category at a time, and tapping a pin opens a diary-style detail page where the user can play the sound or delete the memory.
+
+Progress so far: I have planned the project and built a working prototype. The planning includes a full feature list, a week-by-week schedule and screen mockups for the map, the memory editor and the memory detail page. The prototype is a single SwiftUI file that I installed and ran in Xcode. It includes the map with zoom-based pins, the category filter, place search and tap-to-pin, photo picking, text, card colors, draggable stickers, voice recording and playback, and viewing and deleting memories. Memories are not saved yet, so they disappear when the app closes. Next steps are saving memories on the device with SwiftData, letting the user edit memories, and improving the visual design.

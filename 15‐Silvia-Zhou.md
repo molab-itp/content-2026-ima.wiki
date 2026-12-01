@@ -1,3 +1,50 @@
+Final Project Update — Week 12
+
+Progress
+
+This week I finished the last tab and started real accounts. All four tabs (Home, Health, Schedule, Pet) now work in SwiftUI, still using my puppy Lizzy as the demo pet.
+
+Pet tab:
+Lizzy's profile
+a notes list with filters by category
+care information: feeding, favorite treats with a daily limit and a "Give" button that logs the treat, foods to never feed, daily routine, comfort and behavior, and an emergency contact
+the people who help care for her
+Care summary for sitters: I can pick the sitter and the dates and get a one-page summary of vet info, vaccines, feeding, routine and medication. It can be shared as text or exported as a PDF. It only uses data saved in the app; anything missing says "Not added yet — ask Silvia".
+Accounts: I decided on Supabase, a hosted database with sign-in.
+I built the sign-in screen: Sign in with Apple, or a 6-digit email code with no passwords.
+After signing in, you create your pet's "home" or join one with a 6-character invite code.
+The Account screen has Sign Out and Delete Account. The App Store requires in-app account deletion for apps that create accounts.
+Database: I wrote the schema with access rules. Owners can change everything; caregivers can see everything but only add daily care (notes, logs, routine check-offs).
+Documentation: I wrote up the full project, and I keep a changelog after every work session (now at v0.15).
+
+I'm on track with screens, and I've started the sharing feature early. Saving data is still behind.
+
+Problems
+
+I changed my plan for saving data. SwiftData can't share data between two people's iCloud accounts, so it can't handle caregiver sharing on its own. That's why I switched to Supabase. The sign-in code is finished and builds, but I still need to set up the Supabase project (bundle ID, the Sign in with Apple capability, the package and keys) before it actually works.
+
+Even after setup, only the pet and its people will come from the server at first. Appointments, records, notes and logs still reset when the app closes.
+
+Reminders still don't send notifications. I also haven't clicked carefully through the Pet tab in the simulator yet.
+
+Lizzy's rabies vaccine was due Nov 18, and I need to confirm whether and when it was given. Her real food, routine and DHPP dates are still missing too.
+
+Plans
+
+Finish the Supabase setup and test sign-in on my iPhone.
+Save appointments, health records, notes, logs, the routine and care info on the server, so Tim and I see the same Lizzy on two phones.
+Test all four tabs and fix layout bugs.
+Add Lizzy's real routine, food and vaccine dates.
+If there's time: appointment reminders as real notifications, and photos on notes.
+
+Questions
+
+For the final demo, is it okay to show sharing with two test accounts, or does it need to work on two real phones?
+Should I also keep a local copy of the data (SwiftData as an offline cache), or is saving to the server enough for this project?
+Should the "Explore the Demo" mode with sample data stay in the app for the presentation, or should I show only the real signed-in flow?
+
+This week I finished the Pet tab and the care summary, so all four tabs now work, and I started real accounts with Supabase so caregivers can share one pet. Next I'll set up the server and save all the data there, which is now my main task.
+
 
 ## Silvia Week 11 Final Project Update
 

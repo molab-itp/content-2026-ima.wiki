@@ -439,12 +439,12 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 
 **Progress**
 
-- No new commits this week ([last commits Nov 12](https://github.com/maggiesapplejuice/chud/commits/main)). The plan was to use Chud on my own phone every day and log every time it was wrong.
-- Daily-use notes: _TODO (how many trips, times it was early / late / wrong train)_
+- No new commits this week ([last commits Nov 12](https://github.com/maggiesapplejuice/chud/commits/main)). The plan was to use Chud for my own subway trips instead of adding features.
 
 **Problems**
 
-- _TODO_
+- Only I could test it. Installing it straight from Xcode works for my phone, but friends can't install it that way, so testing with other people had to wait.
+- The Lock Screen Live Activity wasn't always updating correctly (fixed in week 13).
 
 **Plans**
 
@@ -475,10 +475,10 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 - Google Calendar still needs Google's verification before people outside my test list can sign in, so for now it's iPhone calendar only.
 - Alerts depend on my server (a free Google Cloud VM) staying up.
 - Underground there's often no signal, so a late change to the train can't always reach the phone.
-- Friend testing: _TODO_
 
 **Plans (week 14)**
 
+- Now that anyone can download it, give Chud to 2–3 friends who take the subway and write down where they get stuck
 - Fix what comes up in friend testing
 - Record a demo of a real trip, from the "Leave now" push to the platform
 - Final presentation
@@ -503,4 +503,6 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 
 **Questions**
 
-- _TODO_
+- Is it worth going through Google's verification before the final, or is iPhone calendar enough for the demo?
+- When there's no signal underground, is it better to warn people before they go down, or to just trust the last plan?
+- For a real app, should the server move off the free VM, and what would you use?

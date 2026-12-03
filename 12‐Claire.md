@@ -89,4 +89,5 @@ Checks the system's thermal condition and identifies whether the device is runni
 <h1>Week 10</h1>
 <p>Final Project Development week</p>
 <h1>Week 11</h1>
+https://github.com/hungrykoala3/MoLAB-final <-- new private repo (added prof as a collaborator)
 <!-- notionvc: 22b6ad9b-2cf0-42fd-b467-8a00e4e1fd3c -->

@@ -308,7 +308,7 @@ My multi-user twist: instead of my SOS alert being a text that just sits there, 
 
 **Repo folder:** [week 10](https://github.com/maggiesapplejuice/molab-2026-ima-maggiesapplejuice/tree/main/week%2010)
 
-### SOS: a personal safety app
+**SOS: a personal safety app**
 
 **The idea:** One big button you hold for 3 seconds when you feel unsafe. It gets you to the people who can help as fast as possible, lets them follow you live, and keeps a record of what happened.
 
@@ -335,7 +335,7 @@ My multi-user twist: instead of my SOS alert being a text that just sits there, 
 
 ---
 
-### Week-by-week plan
+**Week-by-week plan**
 
 **Week 10: Proposal + background location**
 - Write this proposal, make the `week 10` folder, move my Week 9 code in
@@ -365,13 +365,13 @@ My multi-user twist: instead of my SOS alert being a text that just sits there, 
 
 ---
 
-### Biggest risks / questions
+**Biggest risks / questions**
 - **Background location:** Apple is strict about "Always" location. If it doesn't work well, the fallback is "While Using" + a Live Activity, which keeps the app alive in the background.
 - **Privacy:** Is a 6-letter code enough, or should only my saved contact be able to open the alert?
 - **Push notifications** need a paid Apple developer account and Firebase Cloud Functions (Blaze plan). That's why it's a stretch goal.
 - **Code vs link in the text:** a tappable link is easier for a parent, but needs Universal Links and a website.
 
-### Feedback from my pair
+**Feedback from my pair**
 - Partner: Siksaka
 - What they liked:
 - What was confusing:
@@ -379,7 +379,7 @@ My multi-user twist: instead of my SOS alert being a text that just sits there, 
 
 ---
 
-### Progress | Problems | Plans | Questions
+**Progress | Problems | Plans | Questions**
 
 - **Progress:** Wrote the final proposal and week-by-week plan. Week 9 live alert works between two phones.
 - **Problems:** Location sharing stops when the phone locks, which is exactly when it matters most.
@@ -390,18 +390,18 @@ My multi-user twist: instead of my SOS alert being a text that just sits there, 
 
 ## week 11
 
-### Pivot: from SOS to Chud (a subway leave-time app)
+**Pivot: from SOS to Chud (a subway leave-time app)**
 
 I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homework, but my final is now **Chud**, an app that tells you the exact second to walk out the door to catch your train.
 
 **Why I switched:** I take the subway every day. I leave too early and wait on the platform, or leave too late and watch the doors close. SOS is something I hope nobody needs, so it's hard to test with real people. Chud I can test on myself every morning, and so can my friends.
 
-### How I'm tracking it
+**How I'm tracking it**
 
 - **New repo:** [maggiesapplejuice/chud](https://github.com/maggiesapplejuice/chud) (private; jht9629-nyu is added as a collaborator). It's a new repo instead of a homework folder because it has two parts, the SwiftUI app and a Python server, and it already had its own commit history.
 - Each week I'll add a section here with progress, problems, plans, and questions, and link to the commits from that week.
 
-### What Chud does
+**What Chud does**
 
 1. **Reads your calendar** (Google Calendar or the iPhone calendar). Every event with an address becomes a trip.
 2. **Finds the subway routes** between home and the event, including transfers (e.g. L at 1 Av → Union Sq → 4/5/6).
@@ -410,7 +410,7 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 5. **Lock Screen Live Activity:** about 20 minutes before, the Lock Screen and Dynamic Island show a countdown.
 6. **Learns your walk:** after 5 trips, your real walking times replace the default guesses.
 
-### Progress
+**Progress**
 
 - Working app + server ([commits](https://github.com/maggiesapplejuice/chud/commits/main)): onboarding, home address search, Today screen with the countdown, map of places, Lock Screen countdown.
 - Redesigned it as **Chud**: hand-drawn, graph-paper look with Permanent Marker and Patrick Hand fonts. Onboarding says "welcome to chudnation".
@@ -419,13 +419,13 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 - Server runs on a free Google Cloud VM. 13 backend tests pass.
 - Public homepage and privacy policy pages (needed for Google sign-in).
 
-### Problems
+**Problems**
 
 - **MTA live data is messy:** trains disappear from the feed, transfers can be tight, and underground there's no signal to get the update.
 - **Google Calendar sign-in** needs Google to approve the app before people outside my test list can use it.
 - The server has to be running for alerts to work. If the VM goes down, nobody gets told to leave.
 
-### Plans
+**Plans**
 
 | Week | Plan |
 |---|---|
@@ -437,16 +437,16 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 
 ## week 12
 
-### Progress
+**Progress**
 
 - No new commits this week ([last commits Nov 12](https://github.com/maggiesapplejuice/chud/commits/main)). The plan was to use Chud on my own phone every day and log every time it was wrong.
 - Daily-use notes: _TODO (how many trips, times it was early / late / wrong train)_
 
-### Problems
+**Problems**
 
 - _TODO_
 
-### Plans
+**Plans**
 
 - Get Chud ready for the App Store so friends can install it without Xcode.
 
@@ -456,7 +456,7 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 
 **Repo:** [maggiesapplejuice/chud](https://github.com/maggiesapplejuice/chud) (private) · [commits](https://github.com/maggiesapplejuice/chud/commits/main)
 
-### Progress
+**Progress**
 
 **Chud is live on the App Store.** Builds 3–18 (Dec 1–2) got it through review:
 
@@ -470,20 +470,20 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 - **Server:** each user's work runs in isolation, and inputs have limits. 23 backend tests (engine, routing, calendar, worker).
 - Lock Screen Live Activity fix.
 
-### Problems
+**Problems**
 
 - Google Calendar still needs Google's verification before people outside my test list can sign in, so for now it's iPhone calendar only.
 - Alerts depend on my server (a free Google Cloud VM) staying up.
 - Underground there's often no signal, so a late change to the train can't always reach the phone.
 - Friend testing: _TODO_
 
-### Plans (week 14)
+**Plans (week 14)**
 
 - Fix what comes up in friend testing
 - Record a demo of a real trip, from the "Leave now" push to the platform
 - Final presentation
 
-### Final presentation checklist
+**Final presentation checklist**
 
 - **App buildable:** iOS app in `ios/`, FastAPI server in `backend/`, setup steps in the repo README
 - **Testable by another person:** anyone can download Chud from the App Store (jht9629-nyu is also a collaborator on the repo)
@@ -501,6 +501,6 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
   - Getting through App Store review takes a lot besides features: privacy manifest, account deletion, permission wording, support pages.
 - **Possible next steps:** Google verification so anyone can connect Google Calendar, learn each person's walk time from real trips, handle no-signal stations better, buses and LIRR / Metro-North, Apple Watch.
 
-### Questions
+**Questions**
 
 - _TODO_

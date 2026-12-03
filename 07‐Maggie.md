@@ -448,7 +448,7 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 
 ### Plans
 
-- Get Chud ready for TestFlight so friends can install it without Xcode.
+- Get Chud ready for the App Store so friends can install it without Xcode.
 
 ---
 
@@ -458,7 +458,7 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 
 ### Progress
 
-Builds 3–18 (Dec 1–2), getting Chud ready for TestFlight / App Store review:
+**Chud is live on the App Store.** Builds 3–18 (Dec 1–2) got it through review:
 
 - **App Store prep:** app icon, support and privacy contact, privacy manifest, privacy policy links, a neutral permission button (Apple doesn't allow "Allow" buttons that push you to accept).
 - **Account deletion** that removes everything on the server, plus clear errors if it fails.
@@ -486,7 +486,7 @@ Builds 3–18 (Dec 1–2), getting Chud ready for TestFlight / App Store review:
 ### Final presentation checklist
 
 - **App buildable:** iOS app in `ios/`, FastAPI server in `backend/`, setup steps in the repo README
-- **Testable by another person:** TestFlight build (jht9629-nyu is a collaborator on the repo)
+- **Testable by another person:** anyone can download Chud from the App Store (jht9629-nyu is also a collaborator on the repo)
 - **Sources:**
   - [MTA real-time GTFS feeds](https://api.mta.info/) for live train times
   - Apple docs: ActivityKit (Live Activities), EventKit (calendar), Time Sensitive notifications / APNs, MapKit
@@ -498,7 +498,7 @@ Builds 3–18 (Dec 1–2), getting Chud ready for TestFlight / App Store review:
 - **Lessons learned:**
   - Pick a project you can test on yourself every day. That's why I switched from SOS to Chud.
   - Live transit data is messy (trains vanish from the feed, no signal underground), so the app has to plan for missing data.
-  - App Store review asks for a lot besides features: privacy manifest, account deletion, permission wording, support pages.
+  - Getting through App Store review takes a lot besides features: privacy manifest, account deletion, permission wording, support pages.
 - **Possible next steps:** Google verification so anyone can connect Google Calendar, learn each person's walk time from real trips, handle no-signal stations better, buses and LIRR / Metro-North, Apple Watch.
 
 ### Questions

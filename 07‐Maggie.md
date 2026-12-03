@@ -432,3 +432,75 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 | 12 | Put it on my own phone and use it every day for a week. Write down every time it's wrong (too early, too late, wrong train). |
 | 13 | Give it to 2–3 friends who take the subway. Fix the walk-time guesses and the onboarding where they get stuck. |
 | 14 | Polish, record a demo of a real trip from push to platform, present. |
+
+---
+
+## week 12
+
+### Progress
+
+- No new commits this week ([last commits Nov 12](https://github.com/maggiesapplejuice/chud/commits/main)). The plan was to use Chud on my own phone every day and log every time it was wrong.
+- Daily-use notes: _TODO (how many trips, times it was early / late / wrong train)_
+
+### Problems
+
+- _TODO_
+
+### Plans
+
+- Get Chud ready for TestFlight so friends can install it without Xcode.
+
+---
+
+## week 13
+
+**Repo:** [maggiesapplejuice/chud](https://github.com/maggiesapplejuice/chud) (private) · [commits](https://github.com/maggiesapplejuice/chud/commits/main)
+
+### Progress
+
+Builds 3–18 (Dec 1–2), getting Chud ready for TestFlight / App Store review:
+
+- **App Store prep:** app icon, support and privacy contact, privacy manifest, privacy policy links, a neutral permission button (Apple doesn't allow "Allow" buttons that push you to accept).
+- **Account deletion** that removes everything on the server, plus clear errors if it fails.
+- **Calendar:** iPhone calendar now syncs in near real time, and events that are moved or deleted are cleaned up. Google sign-in is hidden until Google verifies the app.
+- **Fixed changing your home address:** old routes are dropped when a place moves.
+- **Final Chud look:** briefly renamed it "Five More Minutes", then went back to Chud with crayon fonts, a cobalt / orange-red palette, a new blueberry chud icon and logo animation. Subway line letters stay uppercase.
+- **Onboarding:** shorter, more honest calendar step. Events without a location get a note. The pace step starts with "Maps says 7 minutes, how long does it really take you?"
+- **"Go now" is red** so it stands out.
+- **Server:** each user's work runs in isolation, and inputs have limits. 23 backend tests (engine, routing, calendar, worker).
+- Lock Screen Live Activity fix.
+
+### Problems
+
+- Google Calendar still needs Google's verification before people outside my test list can sign in, so for now it's iPhone calendar only.
+- Alerts depend on my server (a free Google Cloud VM) staying up.
+- Underground there's often no signal, so a late change to the train can't always reach the phone.
+- Friend testing: _TODO_
+
+### Plans (week 14)
+
+- Fix what comes up in friend testing
+- Record a demo of a real trip, from the "Leave now" push to the platform
+- Final presentation
+
+### Final presentation checklist
+
+- **App buildable:** iOS app in `ios/`, FastAPI server in `backend/`, setup steps in the repo README
+- **Testable by another person:** TestFlight build (jht9629-nyu is a collaborator on the repo)
+- **Sources:**
+  - [MTA real-time GTFS feeds](https://api.mta.info/) for live train times
+  - Apple docs: ActivityKit (Live Activities), EventKit (calendar), Time Sensitive notifications / APNs, MapKit
+  - [Google Calendar API](https://developers.google.com/calendar)
+  - [FastAPI](https://fastapi.tiangolo.com/), Google Cloud (free VM)
+  - Claude (Anthropic) for event-aware notification wording, and AI coding help
+  - [Hacking with Swift: 100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+  - Fonts: Permanent Marker, Patrick Hand (Google Fonts)
+- **Lessons learned:**
+  - Pick a project you can test on yourself every day. That's why I switched from SOS to Chud.
+  - Live transit data is messy (trains vanish from the feed, no signal underground), so the app has to plan for missing data.
+  - App Store review asks for a lot besides features: privacy manifest, account deletion, permission wording, support pages.
+- **Possible next steps:** Google verification so anyone can connect Google Calendar, learn each person's walk time from real trips, handle no-signal stations better, buses and LIRR / Metro-North, Apple Watch.
+
+### Questions
+
+- _TODO_

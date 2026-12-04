@@ -377,7 +377,7 @@ References:
 
 **final project - progress**
 
-[First prototype](https://github.com/am13870/molab-2026-ima-amina/tree/main/week11)
+[Second prototype]()
 * This week I assembled three pages of the app: Home Screen, Record, and Library. All of them are based on my Music to Sleep app from previous weeks, which has similar functionality (at this stage of PocketDJ development).
 * Home Screen features title of the app, count of samples recorded, a sound wave symbol, and two buttons - Record and Library, each with a relevant emoji.
 * Record page allows you to choose a category, name the sample, and record it. There is a timer that shows how long the recording is. After brief user testing I realised that I should add some visual proof that the recording is saved after you stop. In this version the name field clears up, but a friend who tested the app was unsure if the recording was saved properly and not just deleted. Next update will include an animation or a text acknowledgement that the sample had been successfully added to the library.
@@ -393,4 +393,18 @@ References:
 * Over the past two weeks I have been actively working on the full functional prototype of the app. My goal was to finish building it to the point at which it can be tested by other students in class, after which I would refine UX and implement custom UI.
 * I developed my own visual language for the app: for the whole semester I wanted to do something unconventional and less Apple-like, so for my final project I designed custom graphics. So far I have created the Home Screen illustration and wireframes for each page, designed using Adobe Illustrator.
 <img width="180" height="390" alt="Screenshot 2026-12-03 at 22 38 51" src="https://github.com/user-attachments/assets/aaedc858-1a1e-4133-8c02-484422f28daf" />
+* I completed the Record page and built the main new feature of the app - the Mixer. It is accessible via the Home Screen, there is a new button for it.
+* Record page now has 3 built-in categories (vehicles, machines, nature) instead of the original four (vehicles, buildings, traffic, machines). They are shown as large coloured tiles in the middle of the screen. "Add yours" tile was added to the let the user create a custom category with any name and an icon from a preset list. Custom categories can be removed by pressing and holding the tile.
+* Following last week's user testing, a green note now appears at the top of the Record page after you stop recording, confirming the sample was saved. It disappears after 2 seconds. The timer also now resets to zero as soon as the current recording stops instead of when the new one starts.
+* Library page stayed the same in terms of functionality, but each sample now has an icon in its category's colour, matching the Record page and the Mixer.
+* Mixer page has two tabs: pads and songs. On the first tab the user fills a grid with their samples, each pad showing its category icon and colour, which addresses a problem I found in reviews of Koala Sampler: samples shown as sound waves are hard to tell apart. A sample can only be added to the grid once, and only one sound plays at a time while setting up the pads.
+* Each pad has four effects: volume, speed, radio ,and reverb. I first tried pitch and echo, but they sounded too similar to each other, so I replaced pitch with speed (which works like a record player). I then tried a muffle effect, which made the sound almost disappear, so I replaced it with radio, which makes a sample sound like it is coming from an old radio.
+* On the Song tab the user chooses a song length, which is split into four parts. Tapping a cell decides which sounds play in which part. A wand button automatically creates a build-up structure, where sounds join one by one and drop out near the end, and an eraser button clears the grid. I first planned preset moods for this tab, but they sounded too similar, so I replaced them with this arrangement, which gives beginners a song structure to start from.
+* The finished song can be saved as an audio file and shared from the phone. The mixer is built on Apple's AVAudioEngine and follows the Audio and Music sample code, as well as the AudioKit Cookbook drum pads for the grid.
 
+**Questions for user testing in class**
+1. Was there a moment when you did not know what to do next? If yes, where?
+2. After you pressed save on the song, where do you think the file went and how would you get it off your phone?
+3. Which of the four effects (volume, speed, radio, reverb) did you actually use? Could you tell how the sound was changed?
+4. Did the wand button give you an arrangement you liked, or did you change it after? If you did, how?
+5. What is one thing that would make you open this app again on your way home from class?

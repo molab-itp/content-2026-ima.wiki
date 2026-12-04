@@ -27,6 +27,8 @@ repo: [Week4-5](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/We
 
 This week I created a flashcard review app. I used the knowledge I got from Develop in Swift, and also from this [WWDC2020](https://developer.apple.com/videos/play/wwdc2020/10022/?time=175) video. In the section below the video, you can view their example code directly.
 
+I also utilized AVSpeechSynthesizer to read the flashcard content out loud. The problem I had was it had to be set to a specific language, so I used an if statement to switch it to the Thai language, which required this line: AVSpeechSynthesisVoice(language: "th-TH"). I also wanted to make the buttons look a bit more 3D, so I used two stacked RoundedRectangle backgrounds, the second with an offset to look like a shadow.
+
 ## WEEK 5
 
 repo: [Week4-5](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week4-5)

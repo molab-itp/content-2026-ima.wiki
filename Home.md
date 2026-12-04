@@ -9,6 +9,7 @@ Welcome to the content-2026-ima wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week12)
 - Mukhlisa -- [week 12](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%2012/demo%20diary%20app%20)
 - Silvia -- [week12](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/PawHome/README.md)
+- Manda -- [week12](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/FinalProject)
 
 ## Week 11 Homework
 

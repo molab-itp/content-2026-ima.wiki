@@ -14,6 +14,7 @@ Welcome to the content-2026-ima wiki!
 - Claire -- [week12](https://github.com/hungrykoala3/MoLAB-Final/tree/main/Zine)
 - Amina -- [week12](https://github.com/am13870/molab-2026-ima-amina/tree/main/week12)
 - Joyce -- [week12](https://github.com/Joyful-coder-x/Curio_2026_swift_moblie.git)
+- Johnny -- [Week12](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/FinalProject)
 
 ## Week 11 Homework
 

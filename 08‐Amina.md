@@ -377,7 +377,7 @@ References:
 
 **final project - progress**
 
-[Second prototype]()
+[First prototype](https://github.com/am13870/molab-2026-ima-amina/tree/main/week11)
 * This week I assembled three pages of the app: Home Screen, Record, and Library. All of them are based on my Music to Sleep app from previous weeks, which has similar functionality (at this stage of PocketDJ development).
 * Home Screen features title of the app, count of samples recorded, a sound wave symbol, and two buttons - Record and Library, each with a relevant emoji.
 * Record page allows you to choose a category, name the sample, and record it. There is a timer that shows how long the recording is. After brief user testing I realised that I should add some visual proof that the recording is saved after you stop. In this version the name field clears up, but a friend who tested the app was unsure if the recording was saved properly and not just deleted. Next update will include an animation or a text acknowledgement that the sample had been successfully added to the library.
@@ -390,6 +390,8 @@ References:
 **homework12 (4/12/2026)**
 
 **final project - progress**
+[Second prototype](https://github.com/am13870/molab-2026-ima-amina/tree/main/week12)
+
 * Over the past two weeks I have been actively working on the full functional prototype of the app. My goal was to finish building it to the point at which it can be tested by other students in class, after which I would refine UX and implement custom UI.
 * I developed my own visual language for the app: for the whole semester I wanted to do something unconventional and less Apple-like, so for my final project I designed custom graphics. So far I have created the Home Screen illustration and wireframes for each page, designed using Adobe Illustrator.
 

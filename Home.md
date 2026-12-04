@@ -11,7 +11,7 @@ Welcome to the content-2026-ima wiki!
 - Silvia -- [week12](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/PawHome/README.md)
 - Manda -- [week12](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/FinalProject)
 - lucastricanico -- [Marmor progress: calendar + journaling suggestions](https://github.com/molab-itp/content-2026-ima/wiki/06%E2%80%90Lucas#week-12), [repo (private)](https://github.com/lucastricanico/marmor)
-
+- Claire -- [week12](https://github.com/hungrykoala3/MoLAB-Final/tree/main/Zine)
 ## Week 11 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/11_proposal.md#homework-week11)

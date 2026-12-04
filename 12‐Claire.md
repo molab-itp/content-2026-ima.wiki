@@ -88,7 +88,7 @@ Checks the system's thermal condition and identifies whether the device is runni
 <p>Firebase connect</p>
 <h1>Week 10</h1>
 <p>Final Project Development week</p>
-<h1>Week 11-14 (Final Project Development Weeks)</h1>
+<h1>Week 11-13 (Final Project Development Weeks)</h1>
 https://github.com/hungrykoala3/MoLAB-final <-- new private repo (added prof as a collaborator) 
 
 I started to build a database from the archives I found on the internet. 

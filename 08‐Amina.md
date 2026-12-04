@@ -392,7 +392,9 @@ References:
 **final project - progress**
 * Over the past two weeks I have been actively working on the full functional prototype of the app. My goal was to finish building it to the point at which it can be tested by other students in class, after which I would refine UX and implement custom UI.
 * I developed my own visual language for the app: for the whole semester I wanted to do something unconventional and less Apple-like, so for my final project I designed custom graphics. So far I have created the Home Screen illustration and wireframes for each page, designed using Adobe Illustrator.
+
 <img width="180" height="390" alt="Screenshot 2026-12-03 at 22 38 51" src="https://github.com/user-attachments/assets/aaedc858-1a1e-4133-8c02-484422f28daf" />
+
 * I completed the Record page and built the main new feature of the app - the Mixer. It is accessible via the Home Screen, there is a new button for it.
 * Record page now has 3 built-in categories (vehicles, machines, nature) instead of the original four (vehicles, buildings, traffic, machines). They are shown as large coloured tiles in the middle of the screen. "Add yours" tile was added to the let the user create a custom category with any name and an icon from a preset list. Custom categories can be removed by pressing and holding the tile.
 * Following last week's user testing, a green note now appears at the top of the Record page after you stop recording, confirming the sample was saved. It disappears after 2 seconds. The timer also now resets to zero as soon as the current recording stops instead of when the new one starts.

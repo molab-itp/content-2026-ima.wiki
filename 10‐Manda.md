@@ -126,3 +126,23 @@ I also changed how photos are saved. Before, every photo was stored inside vocab
 ## Questions
 - Where should the daily word list come from?
 - Each calendar square loads the full-size photo. Should I save a small thumbnail too, or is that only needed when there are many photos?
+
+## Week 12
+
+### Progress
+Every day now has its own word. I wrote a [words.json](https://github.com/M-Manda/molab-2026-ima-manda_/blob/main/FinalProject/VocabADay/VocabADay/VocabADay/words.json) file with 90 words, and each word has its part of speech, pronunciation, meaning, where it comes from, and a hint for what to photograph that day. The app loads it from the app bundle with a function based on `load()` from Apple's [Landmarks tutorial](https://developer.apple.com/tutorials/swiftui/building-lists-and-navigation), and picks the word by counting the days since November 1, so the same date always gets the same word. The story of where the word comes from is hidden in a [DisclosureGroup](https://developer.apple.com/documentation/swiftui/disclosuregroup) until you tap it.
+
+I also added location. Photos from the library already have GPS stored inside the file, so I read it with [ImageIO](https://developer.apple.com/documentation/imageio). Camera photos don't, so for those I use where the phone is right now, with the LocationManager from [09-Location](https://github.com/molab-itp/09-Location). The place name (like "Shanghai, China") comes from [MKReverseGeocodingRequest](https://developer.apple.com/documentation/mapkit/mkreversegeocodingrequest) and shows small in the photo's corner. Today and the Calendar show a small map under the photo, and a new Map page shows all my photos where I took them. Last, I added a Past Days list from November 1 to today with each day's word, so I can add photos for days I missed, but not for future days. It reuses the Today screen with a different date instead of copying it. [FinalProject/VocabADay](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/FinalProject)
+
+### Problems
+- The old code was written for only Today, so to make it flexible for all the days including the past days, I had to change few stuff.
+- The map code from 09-Location is from 2022, so `Map(coordinateRegion:)`, `MapMarker` and `MapAnnotation` show deprecation warnings. They still work though. I wonder if it will a problem in the future.
+
+### Plans
+- Add voice recording based on [10-SpeakUp](https://github.com/molab-itp/10-SpeakUp)
+- Vocab test
+- Firebase sign-in and sharing entries with friends
+- Don't allow a new photo from the same place (50 m radius)
+
+### Questions
+- Should I switch to the newer MapKit to get rid of the warnings, or is it fine to keep the class sample's version?

@@ -87,10 +87,10 @@ Checks the system's thermal condition and identifies whether the device is runni
 <h1>Week 9</h1>
 <p>Firebase connect</p>
 <h1>Week 10</h1>
-<p>Final Project Proposal
-An archival app that allows users to view archives of magazines with illustrated covers like Vogue, The New Yorker, or the New York Times and in addition to that, will have a colorpicker feature where users can extract colors used in the covers to save it to their color swatches. Will possibly add a feature where those colors become filters and can be applied when the user turns on the camera within the app.
+<p1>Final Project Proposal</p1>
+<p2>An archival app that allows users to view archives of magazines with illustrated covers like Vogue, The New Yorker, or the New York Times and in addition to that, will have a colorpicker feature where users can extract colors used in the covers to save it to their color swatches. Will possibly add a feature where those colors become filters and can be applied when the user turns on the camera within the app.
 It will not only show you the cover, but also information about the artist, when it was published, who was the editor at the time etc so users can feel like they actually traveled some time back alongside with the covers
-</p>
+</p2>
 <h1>Week 11-13 (Final Project Development Weeks)</h1>
 https://github.com/hungrykoala3/MoLAB-final <-- new private repo (added prof as a collaborator) 
 

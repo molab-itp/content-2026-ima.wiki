@@ -18,6 +18,7 @@ Welcome to the content-2026-ima wiki!
 - ryan -- [weeek12](https://github.com/jiruiryanhan/molab-tug-of-war)
 - darmen [week12](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/renew/renew)
 - Ali Noor [week12]()
+- john -- [week12](https://github.com/oddhorse/album-ranker/tree/main)
 
 ## Week 11 Homework
 

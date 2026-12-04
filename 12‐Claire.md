@@ -91,5 +91,8 @@ Checks the system's thermal condition and identifies whether the device is runni
 <h1>Week 11</h1>
 https://github.com/hungrykoala3/MoLAB-final <-- new private repo (added prof as a collaborator)
 I started to build a database from the archives I found on the internet
+348 Vogue covers have no palette yet. 725 of 1,073 got colors; the rest most likely failed to download because Wikimedia limited how fast the script could download images. This is easy to fix with a rerun that only fills in the missing ones.
+Many Met requests failed. The line 2895 could not be fetched means about 64% of Met lookups failed, which points to the Met throttling the requests. Most of those were the irrelevant results from the broad search, but some real New Yorker records may have been among them, so 21 is probably an undercount.
+The New Yorker has no images, as predicted. The Met doesn't release images of covers still under copyright. Those 21 will show as grey boxes with a date and artist, and no colors.
 <h1>Week 12</h1>
 <!-- notionvc: 22b6ad9b-2cf0-42fd-b467-8a00e4e1fd3c -->

@@ -390,6 +390,7 @@ References:
 **homework12 (4/12/2026)**
 
 **final project - progress**
+
 [Second prototype](https://github.com/am13870/molab-2026-ima-amina/tree/main/week12)
 
 * Over the past two weeks I have been actively working on the full functional prototype of the app. My goal was to finish building it to the point at which it can be tested by other students in class, after which I would refine UX and implement custom UI.

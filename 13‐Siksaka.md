@@ -85,3 +85,8 @@ Week 13
 
 # WEEK 11
 This week I started by first building my own SRS flashcard system. I coded the FlashcardView by myself, and then I had Claude help me implement more advanced features of the SRS system. I also created a basic spritekit scene, and had Claude help me with player grid-based movement. I drew my own very basic sprites, and decided to lean into the hand-drawn look for now. The prompts I used are saved in each commit on the branch.
+
+# WEEK 12
+This week I started by adding more map assets and restyling the practice tabs so they match the hand-drawn look of the rest of the app. Then I had Claude redraw the game maps from a side-on perspective, like Stardew Valley, instead of top-down, while keeping my main character the same. I adjusted the line thicknesses so the maps matched my sprites, and turned my drawings of the bear and cashier dog into NPC sprites. Next I replaced the old speech bubbles with a proper dialogue box and added six new NPCs.
+
+With Claude's help I built a conversation system where NPCs say lines, show short lesson cards, and ask you to answer out loud using a mic button with Thai speech recognition. I then wrote the lessons into the NPC conversations, connected them to new flashcard sets, and added Thai text-to-speech so you can hear every phrase. I also added a small script that checks that every NPC conversation's expected answers can actually be matched. The prompts I used are saved in the commit messages on the branch.

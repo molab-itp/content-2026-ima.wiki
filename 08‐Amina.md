@@ -392,4 +392,4 @@ References:
 **final project - progress**
 * Over the past two weeks I have been actively working on the full functional prototype of the app. My goal was to finish building it to the point at which it can be tested by other students in class, after which I would refine UX and implement custom UI.
 * I developed my own visual language for the app: for the whole semester I wanted to do something unconventional and less Apple-like, so for my final project I designed custom graphics. So far I have created the Home Screen illustration and wireframes for each page, designed using Adobe Illustrator.
-<img width="120" height="260" alt="Screenshot 2026-12-03 at 22 36 55" src="https://github.com/user-attachments/assets/9d638f0b-505b-496e-90d7-4ce9671b4913" />
+<img width="180" height="520" alt="Screenshot 2026-12-03 at 22 36 55" src="https://github.com/user-attachments/assets/9d638f0b-505b-496e-90d7-4ce9671b4913" />

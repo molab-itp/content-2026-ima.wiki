@@ -384,3 +384,9 @@ References:
 * Each file name includes its category and a title that the user typed into the field. If no title was added, the recording time is used to make sure that there are no duplicate file names.
 * Next version of the app will also include an opportunity to make a custom category, in case if none of the pre-determined ones (traffic, transit, buildings, machines) fit the user's intention.
 * Library page hosts all recorded samples, displayed as a full list or sorted into categories, in chronological order (from the newest to the oldest). I believe this page will remain as it is now in terms of functionality, since it already does its job. Next update will be UI-focused.
+
+# week 12
+
+**homework12 (4/12/2026)**
+
+**final project - progress**

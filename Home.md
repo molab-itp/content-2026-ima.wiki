@@ -13,6 +13,7 @@ Welcome to the content-2026-ima wiki!
 - lucastricanico -- [Marmor progress: calendar + journaling suggestions](https://github.com/molab-itp/content-2026-ima/wiki/06%E2%80%90Lucas#week-12), [repo (private)](https://github.com/lucastricanico/marmor)
 - Claire -- [week12](https://github.com/hungrykoala3/MoLAB-Final/tree/main/Zine)
 - Amina -- [week12](https://github.com/am13870/molab-2026-ima-amina/tree/main/week12)
+- Joyce -- [week12] (https://github.com/Joyful-coder-x/Curio_2026_swift_moblie.git)
 
 ## Week 11 Homework
 

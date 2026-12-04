@@ -16,6 +16,7 @@ Welcome to the content-2026-ima wiki!
 - Joyce -- [week12](https://github.com/Joyful-coder-x/Curio_2026_swift_moblie.git)
 - Johnny -- [Week12](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/FinalProject)
 - ryan -- [weeek12](https://github.com/jiruiryanhan/molab-tug-of-war)
+- darmen [week12] (https://github.com/darveloff/molab-2026-ima-darmen/tree/main/renew/renew)
 
 ## Week 11 Homework
 

@@ -33,13 +33,15 @@ I also utilized AVSpeechSynthesizer to read the flashcard content out loud. The 
 
 repo: [Week4-5](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week4-5)
 
-I continued working on my Thai flashcard app. I tried to explore saving vocabulary and displaying words across different screens. I practiced using @State and bindings to manage interactive elements, and after completing the Apple Develop in Swift tutorials, I tried making my own data models to represent vocabulary. I want to explore JSON and SwiftData in more detail.
+I continued working on my Thai flashcard app. I tried to explore saving vocabulary and displaying words across different screens. I practiced using @State and bindings to manage interactive elements, and after completing the Apple Develop in Swift tutorials, I tried making my own data models to represent vocabulary. I also used @AppStorage so the app can remember if the definition or word shows first on any given card. For data models I created one called called SavedWords to store and used modelContext.insert to save words to it using the bookmark button. I also created TestingView which is a quiz where one random button gets assigned to a correct answer.
+
+I want to explore JSON and SwiftData in more detail.
 
 ## WEEK 6
 
 repo: [Week6](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week6)
 
-I recreated my app from scratch attempting to have a more organized structure. I separated application data, models, and ui components. I also learned about mvvm architecture which I'd like to learn more about.This time vocabulary is stored in JSON so we no longer hardcode everything into views. I tried using reusable styling components.
+I recreated my app from scratch attempting to have a more organized structure. I separated application data, models, and ui components. I also learned about mvvm architecture which I'd like to learn more about, but I haven't used yet. This time vocabulary is stored in JSON so we no longer hardcode everything into views. I tried using reusable styling components.
 
 ## WEEK 7
 

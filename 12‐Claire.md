@@ -106,5 +106,9 @@ The line 2895 could not be fetched means about 64% of Met lookups failed, which 
 **3. The New Yorker has no images, as predicted.** 
 
 The Met doesn't release images of covers still under copyright. Those 21 will show as grey boxes with a date and artist, and no colors.
-<h1>Week 12</h1>
+# Week 12
+
+# Week 13
+
+# Week 14 (Final Project Presentation)
 <!-- notionvc: 22b6ad9b-2cf0-42fd-b467-8a00e4e1fd3c -->

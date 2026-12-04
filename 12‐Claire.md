@@ -88,7 +88,7 @@ Checks the system's thermal condition and identifies whether the device is runni
 <p>Firebase connect</p>
 <h1>Week 10</h1>
 <p>Final Project Development week</p>
-<h1>Week 11</h1>
+<h1>Week 11-14 (Final Project Development Weeks)</h1>
 https://github.com/hungrykoala3/MoLAB-final <-- new private repo (added prof as a collaborator) 
 
 I started to build a database from the archives I found on the internet. 
@@ -106,9 +106,82 @@ The line 2895 could not be fetched means about 64% of Met lookups failed, which 
 **3. The New Yorker has no images, as predicted.** 
 
 The Met doesn't release images of covers still under copyright. Those 21 will show as grey boxes with a date and artist, and no colors.
-# Week 12
 
-# Week 13
+Each cover's 6 main colors come from k-means clustering, run byApple's built-in Core
+Image filter; the same code runs in the builder (for archive covers) and on the phone (for
+covers users add). File: CoverKit/PaletteExtractor.swift .
+What k-means does
+
+1. Treat every pixel as a point in color space (red, green, blue).
+2. Place 6 cluster centers.
+3. Assign each pixel to its nearest center, then move each center to the average of its
+pixels.
+4. Repeat ( passes = 10 ). The centers settle on the image's dominant colors, and the
+share of pixels in each cluster is that color's weight.
+
+## 5. CoverStore: the app's single source of truth
+
+**CoverStore loads all three databases at launch and answers every question the screens
+ask: what to show, how to search, what's saved, how to add a cover.** 
+
+**Files: Zine/CoverStore.swift , Zine/Models.swift** 
+
+**Code Highlight**
+
+Observable state
+@MainActor
+@Observable
+final class CoverStore {
+private(set) var items: [CoverItem] = []
+private(set) var favorites: Set<String>
+private(set) var recentSearches: [String]
+...
+}
+- **@Observable :** any view that reads store.items redraws automatically when it
+changes. No manual refresh.
+- **@MainActor :** all UI state changes happen on the main thread, which SwiftUI requires.
+- **private(set)** : views can read the data but only the store can change it, so every
+change goes through one place.
+The app creates one store in ZineApp.swift and passes it down with
+.environment(store) ; views get it with @Environment(CoverStore.self) .
+Loading three databases into one list
+items = load(vogueDB, .vogue) + load(newYorkerDB, .newYorker) + load(userDB,
+.user)
+Each cover is wrapped in a CoverItem together with its palette and its origin. The origin
+matters: cover id 5 in the Vogue database and id 5 in user.db are different covers, so
+[CoverItem.id](http://coveritem.id/) is "vogue-5" or "user-5" .
+
+**One search bar, three kinds of search**
+if let color = ColorQuery.parse(q) { // "red", "navy",
+"#AA3355"
+return items
+.compactMap { item in item.colorDistance(to: color).map { (item, $0)
+} }
+.filter { $0.1 < 0.22 }
+.sorted { $0.1 < $1.1 }
+.map(\.0)
+}
+let matched = items.filter { $0.searchText.contains(q) } // zine name, date,
+artist, title
+- **Color search:** a color name or hex code becomes an RGB point. For each cover, the
+distance from that point to its nearest palette color is measured: the square root of
+(Δred² + Δgreen² + Δblue²). Covers within 0.22 are kept, closest first.
+- **Text search:** everything searchable about a cover is joined into one lowercase string,
+so "1917", "august" and "vogue" all work.
+- **Sorting by color** uses the hue of each cover's dominant color, so the grid runs through
+the rainbow; greys sort last.
+
+**User-added covers ( addUserCover )**
+
+1. Save the photo as a JPEG in the app's private folder, recorded as
+local:user_covers/<uuid>.jpg (a relative path, because the absolute path changes
+when the app is reinstalled).
+2. Compute its palette on the phone with PaletteExtractor .
+3. Insert a Cover into user.db with source: "user" and isVerified: false .
+4. Reload, so the grid shows it with an Unverified badge.
+existingIssue(magazine:date:) warns when the archive already has a cover for that
+magazine and day. That's the app's answer to "how do you check what users submit?":
+label it, keep it separate and private, and flag duplicates.
 
 # Week 14 (Final Project Presentation)
 <!-- notionvc: 22b6ad9b-2cf0-42fd-b467-8a00e4e1fd3c -->

@@ -32,6 +32,7 @@ Welcome to the content-2026-ima wiki!
 - Amina -- [week11](https://github.com/am13870/molab-2026-ima-amina/tree/main/week11)
 - Mukhlisa -- [week 11](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%2011/week%2011)
 - Silvia -- [week11](https://github.com/molab-itp/content-2026-ima/wiki/15%E2%80%90Silvia-Zhou)
+- Johnny -- [Week11](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/FinalProject)
 
 ## Week 10 Homework
 
@@ -50,6 +51,7 @@ Welcome to the content-2026-ima wiki!
 - Manda -- [week10](https://github.com/molab-itp/content-2026-ima/wiki/10%E2%80%90Manda)
 - siksaka -- [week 10](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week10)
 - Amina -- [week10](https://github.com/molab-itp/content-2026-ima/wiki/08%E2%80%90Amina)
+- Johnny -- [Week10](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/FinalProject)
 
 ## Week 09 Homework
 

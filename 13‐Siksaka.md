@@ -1,6 +1,8 @@
 Siksaka [week 1 playground](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week01.playground/Pages)
 ## WEEK 1:
 
+repo: [Week01.playground](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week01.playground/Pages)
+
 ### Part 1 - study of swift fundamentals
 
 I didn't encounter much issues during this part when I was moving through days 1-7
@@ -15,33 +17,49 @@ This first one happened when I was picking a random element from an array to add
 
 ## WEEK 2-3
 
+repos: [week 2 playground page](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week01.playground/Pages/HomeworkWeek2.xcplaygroundpage) · [Week3](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week3)
+
 During this time I ended up following the [Develop in Swift](https://developer.apple.com/tutorials/develop-in-swift) tutorials created by Apple. Here they had me practice more of the basics of SwiftUI, and I also completed the Data Modeling chapter, so I learned to work with SwiftData models for persistent data between app launches.
 
 ## WEEK 4
+
+repo: [Week4-5](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week4-5)
 
 This week I created a flashcard review app. I used the knowledge I got from Develop in Swift, and also from this [WWDC2020](https://developer.apple.com/videos/play/wwdc2020/10022/?time=175) video. In the section below the video, you can view their example code directly.
 
 ## WEEK 5
 
+repo: [Week4-5](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week4-5)
+
 I continued working on my Thai flashcard app. I tried to explore saving vocabulary and displaying words across different screens. I practiced using @State and bindings to manage interactive elements, and after completing the Apple Develop in Swift tutorials, I tried making my own data models to represent vocabulary. I want to explore JSON and SwiftData in more detail.
 
 ## WEEK 6
+
+repo: [Week6](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week6)
 
 I recreated my app from scratch attempting to have a more organized structure. I separated application data, models, and ui components. I also learned about mvvm architecture which I'd like to learn more about.This time vocabulary is stored in JSON so we no longer hardcode everything into views. I tried using reusable styling components.
 
 ## WEEK 7
 
+repo: [Week7](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week7)
+
 For this week I made an app that converts an image into pixel art. I used PhotosPicker to let users select an image from their photo library. The original image is drawn onto a smaller canvas, and the size of the pixels is controlled by a slider.
 
 ## WEEK 8
+
+repo: [Week8](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week8)
 
 For this week I was a bit confused since I had been absent the previous class. I previously made something for my website that turned a 3D model into ascii art so for this week I did something similar in swift. For each frame of video, at each point it gets a brightness value and converts that to an ascii character.
 
 ## WEEK 9
 
+repo: [Week9 - MakeItSo](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week9%20-%20MakeItSo) · [proposal page](https://github.com/siksakas/molab-2026-ima-siksakas/wiki/Week-9-HW---Proposal)
+
 This week for homework I set up the MakeItSo app. It wasn't too hard, I just followed the instructions that they had in firebase. For my final, I want to build on my ideas from earlier in the semester for making a language learning app. I was inspired by a feature that Duolingo never seemed to flush out, duolingo adventures, where it would be closer to an experience of someone moving to a new country and learning the language throughout their day.
 
 ## WEEK 10
+
+repo: [Week10](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week10)
 Proposal:
 
 The app will eventually have three main sections:

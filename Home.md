@@ -10,6 +10,7 @@ Welcome to the content-2026-ima wiki!
 - Mukhlisa -- [week 12](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%2012/demo%20diary%20app%20)
 - Silvia -- [week12](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/PawHome/README.md)
 - Manda -- [week12](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/FinalProject)
+- lucastricanico -- [Marmor progress: calendar + journaling suggestions](https://github.com/molab-itp/content-2026-ima/wiki/06%E2%80%90Lucas#week-12), [repo (private)](https://github.com/lucastricanico/marmor)
 
 ## Week 11 Homework
 

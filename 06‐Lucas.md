@@ -284,3 +284,13 @@ Problems: entries disappeared if you closed the app right after saving, because 
 Plans: week 12 is the part only a phone can do: JournalingSuggestions (songs, photos, places, people from your day) and today's calendar events with EventKit, tested on my iPhone.
 
 Questions: none
+
+## Week 12
+
+Marmor now knows about your day ([repo, private](https://github.com/lucastricanico/marmor)). The Today screen shows today's calendar events (EventKit), and tapping one starts an entry about it with the event attached and a prompt like "How did Dinner go?". Entries can now hold "moments" from your day, like events, songs, places, people and workouts, shown as small chips. The editor has a From your day button that opens Apple's JournalingSuggestions picker, and whatever you pick gets added to the entry. I also redesigned the Today screen with a week view with a writing streak, a daily prompt and your recent entries.
+
+Problems: JournalingSuggestions isn't available in the simulator at all, only on a real iPhone, so that part has to be tested on my phone. Calendar events worked in the simulator.
+
+Plans: test the suggestions picker on my iPhone, then week 13: Apple Intelligence (Foundation Models) to write prompts from what you picked, and get ready for the presentation.
+
+Questions: none

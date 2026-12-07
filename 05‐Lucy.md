@@ -69,7 +69,7 @@ how I learn: ~1 hr a day, retype every example, checkpoints on paper first. comi
 
 sources / AI assistance:
 - 100 Days of SwiftUI, the molab-itp class repos, the WWDC sessions in [final-research.md](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/blob/main/Week07/final-research.md), my 2023 UX Studio research for HabitaBull, Barlow font (OFL)
-- Claude (Anthropic) wrote the Swift and helped write these notes. OpenAI Codex reviewed the code. my friend Braxton Hauw and his Claude built the 3 home screen options, I picked one. I chose what to build and fix, reviewed and tested it, and am learning how it works. AI-assisted work
+- Claude (Anthropic) helped with Swift. OpenAI Codex reviewed the code. I chose what to build and fix, reviewed and tested it, and am learning how it works. AI-assisted work
 
 ## week 12: HabitaBull, planks, cardio, and saying your week
 
@@ -97,7 +97,7 @@ sources / AI assistance:
 - docs + test notes for dec 4
 
 sources / AI assistance:
-- Claude (Anthropic) wrote the Swift code. I chose what to build, reviewed and tested it, and am learning how it works. AI-assisted work
+- Claude (Anthropic) help write the Swift code. I chose what to build, reviewed and tested it, and am learning how it works. AI-assisted work
 
 ## week 11: HabitaBull, fixing before adding
 

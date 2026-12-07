@@ -21,9 +21,83 @@ github: [wl3512-lab](https://github.com/wl3512-lab) · repo: [molab-2026-ima-wl3
 | 09 | Swift fundamentals + MakeItSo Firebase setup + due dates (AI-assisted) | 2 | [MakeItSo](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09) |
 | 10 | HabitaBull: workout loop, Live Activity, planner, progress + final proposal (AI-assisted) | 6 | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) · [Week10](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week10) |
 | 11 | HabitaBull: bug fixing from code reviews, skip rest from the Lock Screen, day kinds | – | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios/tree/feat/workout-loop) |
+| 12 | HabitaBull: cardio + planks, say your week in words, plank/run stopwatch (AI-assisted) | – | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios) |
+| 13 | HabitaBull: testing, home screen cut down, merged to main, final docs (AI-assisted) | – | [HabitaBull](https://github.com/wl3512-lab/habitabull-ios) · [Week13](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week13) |
 
 42 hrs of practice so far, days 1–16 of [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) done.
 how I learn: ~1 hr a day, retype every example, checkpoints on paper first. coming from JS the syntax is fine, types + optionals are the hard part
+
+## week 13: HabitaBull, tested, trimmed, merged
+
+[habitabull-ios repo](https://github.com/wl3512-lab/habitabull-ios) (everything is on main now) · [Week13 folder](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week13) · [assignment](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/13_workshop.md#homework-week13)
+
+### progress
+
+- **someone else tested it.** a 21 y/o who lifts and also plays basketball. two things:
+  - **too many buttons on home.** he only opens the app to log a workout or check progress, and Today had about 6 things to tap
+  - **he looked for a basketball part.** there isn't one, it's a lifting habit app. but nothing on the first screen said lifting, so that's on me
+- **home screen cut down.** 3 layouts were built and compared side by side (just Start / Start + one progress card / keep everything but stop it being tappable). I picked the middle one: the orange Start, and one quiet card with the week + your goal that opens Progress. everything that left Today already lived somewhere else
+- **first screen says what it is:** "A lifting log for the gym habit." under the name
+- **merged to main.** the repo's front page is the real app now, not the old rest timer from week 5
+- **docs:** test notes, lessons learned, next steps and sources are in the [repo README](https://github.com/wl3512-lab/habitabull-ios#readme) and the [Week13 folder](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week13)
+- **checks:** 146 rule tests + the app + 11 UI suites all pass, and the archive builds with the Lock Screen widget in it
+
+### problems
+
+- **only gym people have tested it.** a habit app is for people who don't go yet. the 2023 interviews are still the only beginners in the research
+- **no new features after dec 1** was my rule, so the Lock Screen "start rest" control didn't make it
+- **free signing runs out after 7 days**, so the app stops opening on my phone. reinstalling from xcode before the presentation
+
+### plans
+
+- a friend who is just starting the gym tests the first run (3 questions → "your first workout" → a quick workout, no plan)
+- present on the 11th, with the trailer
+- after class: Apple Developer Program → TestFlight → App Store
+
+### lessons learned
+
+- log first, set up later. people will log a workout before they'll plan a week
+- testers open the app for one or two things. fewer buttons > more features
+- say what the app is on the first screen
+- every fix needs a test that fails without it, or fixes make new bugs
+- midnight broke saving, tests and "today" in 3 different ways
+- a debug build isn't the app. the archive is what reaches someone else's phone
+
+### questions
+
+- for the presentation: demo on my phone, or the simulator on the projector?
+
+sources / AI assistance:
+- 100 Days of SwiftUI, the molab-itp class repos, the WWDC sessions in [final-research.md](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/blob/main/Week07/final-research.md), my 2023 UX Studio research for HabitaBull, Barlow font (OFL)
+- Claude (Anthropic) wrote the Swift and helped write these notes. OpenAI Codex reviewed the code. my friend Braxton Hauw and his Claude built the 3 home screen options, I picked one. I chose what to build and fix, reviewed and tested it, and am learning how it works. AI-assisted work
+
+## week 12: HabitaBull, planks, cardio, and saying your week
+
+[habitabull-ios repo](https://github.com/wl3512-lab/habitabull-ios) · [assignment](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/12_workshop.md#homework-week12)
+
+**how I'm tracking it:** same as week 11, its own repo, one commit per change, FigJam board for the flows
+
+### progress
+
+- **cardio + planks are loggable.** before this they were kept out of the planner on purpose because there was no way to log them. now a hold is seconds and a run is minutes
+- **a stopwatch for holds and runs.** "Time it" under the number. you press Start once you're down in the plank, it counts up to your target, buzzes when you hit it, and keeps going if you hold longer. Stop fills in the number
+  - it survives the app closing. a run with the phone locked in your pocket is exactly when iOS kills the app, so the start time is saved with the workout and the clock picks back up
+- **say your week in your own words.** type something like "mon wed fri, 45 min" and it shows you the days before taking them
+- **counts carry set by set.** if you did 45, 30, 30 seconds last time, it comes back 45, 30, 30 instead of 45, 45, 45
+
+### problems
+
+- **the stopwatch was built in a cloud session with no mac**, so it was only checked on linux at first. it got merged once the full xcode tests passed on it
+- **the "start rest" control (App Intents)** from my week 12 plan didn't happen. testing came first
+
+### plans
+
+- get other people to test it over break
+- fix only what testing finds, no new features after dec 1
+- docs + test notes for dec 4
+
+sources / AI assistance:
+- Claude (Anthropic) wrote the Swift code. I chose what to build, reviewed and tested it, and am learning how it works. AI-assisted work
 
 ## week 11: HabitaBull, fixing before adding
 

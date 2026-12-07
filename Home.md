@@ -19,6 +19,7 @@ Welcome to the content-2026-ima wiki!
 - darmen [week12](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/renew/renew)
 - Ali Noor [week12]()
 - john -- [week12](https://github.com/oddhorse/album-ranker/tree/main)
+- lucy -- [week 12 HabitaBull progress](https://github.com/molab-itp/content-2026-ima/wiki/05%E2%80%90Lucy#week-12-habitabull-planks-cardio-and-saying-your-week), [repo](https://github.com/wl3512-lab/habitabull-ios)
 
 ## Week 11 Homework
 

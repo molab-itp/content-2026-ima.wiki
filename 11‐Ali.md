@@ -182,3 +182,44 @@ none
 None!
 
 # Week12
+# NotIkea
+
+**A marketplace for refurbished furniture, with AR and AI to help you place it.**
+
+## Project Update
+
+### Progress
+- Drop image classifier and instead settled for the LLM ☑️
+- Finished scanning functionality for A.R ☑️
+- Backend Server Complete ☑️
+- Tunneling added via CloudFlare to make up for non-static ip ☑️
+
+### Detail
+NotIKEA is almost there! 
+The following screenshots show different stages into the app:
+
+<img width="300" height="600" alt="IMG_6913" src="https://github.com/user-attachments/assets/bd7bb517-454e-4bde-a364-14f3297871fc" />
+
+<img width="300" height="600" alt="IMG_6914" src="https://github.com/user-attachments/assets/4c88ab27-f5f5-4695-8f9c-a6179792653d" />
+
+<img width="300" height="600" alt="IMG_6915" src="https://github.com/user-attachments/assets/d0fd9d25-587c-43e8-89f2-6d82bd37b03d" />
+
+<img width="300" height="600" alt="IMG_6916" src="https://github.com/user-attachments/assets/c2193fee-415c-4d1f-ab70-7b4fc0d677fb" />
+
+<img width="300" height="600" alt="IMG_6917" src="https://github.com/user-attachments/assets/83db7f98-a10c-4fbe-9155-4edb37697a73" />
+
+<img width="300" height="600" alt="IMG_6918" src="https://github.com/user-attachments/assets/0b0f7405-845e-4052-aaa8-89aae6a4ec9a" />
+
+<img width="300" height="600" alt="IMG_6919" src="https://github.com/user-attachments/assets/18ecaa07-37e9-461c-b8e0-fa4095fe876f" />
+
+
+### Problems
+- ** As of now, the only thing that doesn't work is scanning the furniture. I tried scanning my classmate Ryan into the app but it didn't work. Most importantly, the app froze! It is a problem to fix. Will do so!
+
+### Plans
+- Fix the A.R scanning bug which causes the app to crash.
+
+# Week13
+# NotIKEA
+
+Kindly find the documentation and details in the following slides : 

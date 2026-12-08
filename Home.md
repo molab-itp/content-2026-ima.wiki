@@ -64,7 +64,7 @@ Welcome to the content-2026-ima wiki!
 **Week 09 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week09)
-- Ali Noor -- [Week 9 Part 1](https://github.com/alinoorisnerd/molab-2026-IMA-Ali/blob/main/Final%20Project/readme.md) , [Week 9 Part 2](https://github.com/alinoorisnerd/Homework9_98-MoGallery-Private/tree/Ali)
+- Ali Noor -- [Week 9 Part 1](https://github.com/molab-itp/content-2026-ima/wiki/11%E2%80%90Ali#week-9) , [Week 9 Part 2](https://github.com/alinoorisnerd/Homework9_98-MoGallery-Private/tree/Ali)
 - lucy -- [week 09 MakeItSo + final proposal draft](https://github.com/wl3512-lab/molab-2026-ima-wl3512-lab/tree/main/Week09)
 - siksaka -- [week 9](https://github.com/siksakas/molab-2026-ima-siksakas/wiki/Week-9-HW---Proposal)
 - lucastricanico -- [week 9 MoLobby Lobby Map + final proposal draft](https://github.com/lucastricanico/molab-2026-ima-lucastricanico/tree/main/Week09)

@@ -186,5 +186,17 @@ existingIssue(magazine:date:) warns when the archive already has a cover for tha
 magazine and day. That's the app's answer to "how do you check what users submit?":
 label it, keep it separate and private, and flag duplicates.
 
+# Changes I made after Week 13 class
+
+Challenge: I had issue with scraping The New Yorkers copies because of copyright issues, so I only had 8 copies of The New Yorker which is not enough archives. Hence, I added a section where you could browse The New Yorkers’ official cover website so users have the choice to directly visit the site and save the cover that they like, without having to leave the app.
+
+**In-app New Yorker cover archive (Add Cover screen)**
+
+- Added a "Find a cover" section to the Add Cover form (`AddCoverView.swift`) with a button that opens The New Yorker's official cover archive inside the app, so users don't have to switch to Safari.
+- Built the in-app browser with Apple's `SFSafariViewController`. SwiftUI has no built-in equivalent that supports iOS 17, so I wrapped it in a small `UIViewControllerRepresentable` struct (`SafariView`) that SwiftUI can display.
+- The browser opens as a sheet over the form, controlled by a `@State` variable (`showArchive`). Tapping the button also sets the zine picker to "The New Yorker" automatically.
+- User flow: browse the archive → long-press a cover → Save to Photos → close the browser → choose the image with the existing photo picker → save it to the private gallery, marked Unverified.
+- Design reasoning: the app only links to the official site; it doesn't download, store or redistribute New Yorker images. Users save covers for their own private gallery, which keeps the app clear of the copyright and scraping problems that ruled out building a New Yorker archive directly.
+- Requirements: imported the `SafariServices` framework. Saving images relies on the Photo Library Additions permission already in the app's Info settings.
 # Week 14 (Final Project Presentation)
 <!-- notionvc: 22b6ad9b-2cf0-42fd-b467-8a00e4e1fd3c -->

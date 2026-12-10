@@ -7,6 +7,7 @@ Welcome to the content-2026-ima wiki!
 **Week 13 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week13)
+- lucastricanico -- [Marmor final: AI journal with marbles](https://github.com/molab-itp/content-2026-ima/wiki/06%E2%80%90Lucas#week-13), [repo (private)](https://github.com/lucastricanico/marmor)
 
 ## Week 12 Homework
 

@@ -294,3 +294,13 @@ Problems: JournalingSuggestions isn't available in the simulator at all, only on
 Plans: test the suggestions picker on my iPhone, then week 13: Apple Intelligence (Foundation Models) to write prompts from what you picked, and get ready for the presentation.
 
 Questions: none
+
+## Week 13
+
+Marmor is ready for the presentation ([repo, private](https://github.com/lucastricanico/marmor), the README has build and test steps, sources, lessons learned and next steps). Each day you write becomes a 3D marble drawn with a Metal shader, colored by your mood and what happened that day. This week I added Apple Intelligence (Foundation Models, on the device): it writes a prompt from your calendar events and moments, helps you start an entry, and writes a weekly reflection. I also added a mood for each entry, a Face ID lock, a daily reminder, onboarding, an app icon and a cleaner design with Apple's system colors.
+
+Problems: the on-device model invented details at first (a name, a walk that never happened), so I gave it much stricter instructions and only ask it when there's real calendar or moment data. Apple Intelligence didn't work in the iOS 26.4 simulator but worked in iOS 27.1 and on the phone. JournalingSuggestions only exists on a real iPhone.
+
+Plans: present on Dec 11. After the class: widget, iCloud sync, search and "on this day".
+
+Questions: none

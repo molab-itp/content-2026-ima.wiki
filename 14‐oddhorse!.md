@@ -87,4 +87,31 @@ I still need to get a better idea of the MVVM model, because I need to learn how
 - [ ] Rank from recently played / top albums]
 
 # Week 11
-https://github.com/oddhorse/album-ranker
+## progress
+Set up repo: https://github.com/oddhorse/album-ranker
+This week, most work was just research and setting up for testing the algorithms, since the whole app is based on that part working well. Made this-or-that comparison screen for two albums, and Claude helped me implement algorithm logic within Swift.
+
+My first choice for algorithm was binary search. I quickly ran into a problem, though: it's terrible with uncertainty. What if you can't pick between a choice? It needs an answer to continue. It's also very inflexible. Say album A is ranked in the top half of the list, and Z is ranked in the bottom half. If you like album M more than album A, but less than album Z, it should probably end up between them, but the first choice in binary search will solely dictate if album M lands in the top or bottom half of the list. No good!
+
+Picked Bradley-Terry algorithm, which models the likelihood of an adversary winning against another in a dueling system with many participants, such as a sports league. It returns a strength value for each adversary based on win data, and I guess I'd just order the list from highest to lowest strength. I'm still using binary search on the list to pick which albums the user is asked to compare, but the resulting data seems a lot more accurate.
+
+I also passed Claude my entire Spotify play history, and had it pull out my most listened albums and turn them into test data; a fast source of albums to quickly ask about, without me having to think of albums every time I tested the algorithm.
+
+I first tried to do this querying Spotify's API for my history, but got rate limited, and just requested the raw play history with the GDPR exports.
+
+## problems
+Bradley-Terry has no modeling for ties! I've just been having it not consider ties as data, but I might wanna figure out something better.
+
+# Week 12
+## progress
+learned that spotify api is super locked down if you have under 200k users. importantly, it doesn't allow spotify login app flows, so i decided to cut spotify login feature.
+added itunes search api for ability to add any album. realized that itunes doesn't have lots of new releases it should have, so switched to deezer api.
+i also added checkpoints for testing. 
+
+### algo stuff
+added "too similar" and "too different" buttons. too similar means you can't pick between them and algo should consider it a tie. too different means they're so different that you can't make a comparison, and algo should probably consider this as no data at all.
+added more models, had claude add a model switcher. great that you can do this on the fly because all of these algorithms are cumulative based on solely a list of outcomes. added ELO (the chess rating system), a different version of bradley-terry i had been testing, and Davidson. Davidson is a version of Bradley-Terry that's modified to mathematically support ties.
+two things i'd been trying to model ties in BT (bradley-terry): 1. plain BT, just ignored albums reported as a tie. this led to really skewed results, probably because ties are valid data that generally means the album is somewhere around the area. 2. modified the algorithm so ties each counted as half a win for both sides. this actually gets almost the same result as the Davidson model—with 70 albums ranked there was only one ranking difference. this is really interesting!! but davidson proper is what i wanna stick with because i know it's verified for this purpose. the Davidson model is NOTICEABLY more accurate to my feelings on which albums i like the best than plain BT or any other method here.
+
+after all this i stuck the developer tooling in a submenu.
+

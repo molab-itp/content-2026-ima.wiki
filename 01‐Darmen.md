@@ -315,23 +315,20 @@ Total hours: 30
 
 **User testing**
 
-I tested the app on my own iPhone with my real subscriptions and screenshots. Most of my changes came from things that went wrong while I was using it:
+I asked my friends **Amina** and **Mukhlisa** to try the app on my iPhone. I didn't explain anything first. I gave them tasks like "add a subscription", "add one from a screenshot", "change a price" and "delete one", and watched where they got stuck. I also kept testing it myself with my real subscriptions.
 
-| What happened when testing | What I changed |
-|---|---|
-| I scanned my Spotify screenshot and the name stayed empty. The page never says "Spotify", it only shows the logo, and the scanner can only read text. | I added "clue words". If the screen says "Premium Student" or "Your Library", the app knows it's Spotify. |
-| I scanned my Claude billing page and it said the subscription was **weekly**. The page says "usage every week", which is about limits, not billing. | The app now only trusts exact billing phrases like "/month", "per year" or "weekly". |
-| The same Claude page made the app pick **$100** as the price. That was "$100 in API credits", not what I pay. | The scanner now skips lines about "credits" or "balance". |
-| The Claude page doesn't show the real price at all, so I could save a subscription for $0. | The price field now starts empty. Save stays disabled until a price is entered, and an orange hint says "Enter a price to save". |
-| The price field started with "0", which I had to delete every time. | The field starts empty and shows a gray placeholder instead. |
-| It was easy to add the same subscription twice, for example by scanning the same screenshot again. | The app now asks "You already have Spotify. Add anyway?" |
-| After a payment date passed, the row said "date has passed" forever, and the reminder stopped. | Dates now move forward by themselves (Dec 30 → Jan 30), and reminders follow the new date. |
-| Reminders always came 3 days before, which was too early for some subscriptions. | I added a Settings screen where you choose on the day, 1, 3 or 7 days before. Free trials also get an extra reminder 1 day before they end. |
+| Found by | What happened | What I changed |
+|---|---|---|
+| Amina | Scanning a Spotify screenshot left the name empty. The page only shows the Spotify logo, never the word "Spotify", and the scanner can only read text. | Added "clue words". If the screen says "Premium Student" or "Your Library", the app knows it's Spotify. |
+| Mukhlisa | Scanning a Claude billing page said the subscription was **weekly**, because the page says "usage every week". | The app now only trusts exact billing phrases like "/month", "per year" or "weekly". |
+| Mukhlisa | The same Claude page made the app pick **$100** as the price. That was "$100 in API credits", not the real price. | The scanner now skips lines about "credits" or "balance". |
+| Mukhlisa | The Claude page doesn't show the real price, so the subscription could be saved for $0. | Save stays disabled until a price is entered, with an orange hint "Enter a price to save". |
+| me | The price field started with "0", which had to be deleted every time. | The field now starts empty, with a gray placeholder. |
+| me | It was easy to add the same subscription twice, for example by scanning the same screenshot again. | The app now asks "You already have Spotify. Add anyway?" |
+| me | After a payment date passed, the row said "date has passed" and the reminder stopped. | Dates now move forward by themselves (Dec 30 → Jan 30), and reminders follow. |
+| me | Reminders always came 3 days before, which didn't fit everyone. | Added Settings: on the day, 1, 3 or 7 days before. Free trials also get a reminder 1 day before they end. |
 
-<!-- If a friend tested the app, add 1–2 rows here, e.g.:
-| My friend didn't understand what the chart showed. | I added a title above it: "Monthly spending by category". | -->
-
-The main thing I learned from testing is that **every app shows its billing page differently**, so the scanner can't be perfect. That's why it only fills in what it's sure about and leaves the rest empty for the user, instead of guessing wrong.
+The main thing I learned from testing is that **every app shows its billing page differently**, so the scanner can't be perfect. That's why it only fills in what it's sure about and leaves the rest empty, instead of guessing wrong.
 
 **What was hard**
 

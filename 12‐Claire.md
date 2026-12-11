@@ -200,7 +200,22 @@ Challenge: I had issue with scraping The New Yorkers copies because of copyright
 - Requirements: imported the `SafariServices` framework. Saving images relies on the Photo Library Additions permission already in the app's Info settings.
 
 **Carousel Animation for Cover View Mode (UI enhancement)**
+https://www.framer.com/marketplace/components/3d-image-wheel-cms/ 
+--> Inspiration
 
+
+**Fly-through depth effect**
+https://apps.apple.com/us/app/rumor-invites-that-matter/id6503365397
+Rumor: Invites That Matter
+--> Inspiration
+How it works
+
+Each cover has a depth (z) that cycles from far (6) to near (0.6). Ordinary perspective does the rest:
+
+Size and spread = 1 ÷ depth. Far covers are small and close to the center; near ones are big and pushed toward the edges, so they fly outward as they approach.
+Blur and fade depend on depth. Far covers are blurry and transparent, like out-of-focus objects in the distance, and sharpen as they come closer.
+Each cover starts at a different point in the cycle, so they arrive one after another instead of all at once.
+Each cover flies in its own direction, spaced by the "golden angle" (about 137.5°), which spreads directions evenly around the center without visible patterns.
 
 
 

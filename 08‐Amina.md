@@ -413,3 +413,12 @@ References:
 3. Which of the four effects (volume, speed, radio, reverb) did you actually use? Could you tell how the sound was changed?
 4. Did the wand button give you an arrangement you liked, or did you change it after? If you did, how?
 5. What is one thing that would make you open this app again on your way home from class?
+
+
+# week 13
+
+**homework13 (11/12/2026)**
+
+**final project**
+
+[Pocket DJ](https://github.com/am13870/molab-2026-ima-amina/tree/main/week13)

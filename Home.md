@@ -14,6 +14,7 @@ Welcome to the content-2026-ima wiki!
 - ryan -- [tug-of-war](https://github.com/jiruiryanhan/molab-tug-of-war)
 - Claire -- [ZineForlife](https://github.com/hungrykoala3/MoLAB-Final/tree/main/Zine)
 - Ali Noor -- [notIKEA](https://github.com/molab-itp/content-2026-ima/wiki/11%E2%80%90Ali#week13)
+- Amina -- [PocketDJ](https://github.com/am13870/molab-2026-ima-amina/tree/main/week13)
 
 ## Week 12 Homework
 

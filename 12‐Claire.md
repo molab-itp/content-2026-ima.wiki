@@ -208,6 +208,9 @@ https://www.framer.com/marketplace/components/3d-image-wheel-cms/
 https://apps.apple.com/us/app/rumor-invites-that-matter/id6503365397
 Rumor: Invites That Matter
 --> Inspiration
+
+
+
 How it works
 
 Each cover has a depth (z) that cycles from far (6) to near (0.6). Ordinary perspective does the rest:

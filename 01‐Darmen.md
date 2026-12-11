@@ -298,7 +298,7 @@ Total hours: 30
 
 # week 13
 
-**homework13 (DD/MM/2026)**
+**homework13 (10/12/2026)**
 
 **final project - final version**
 

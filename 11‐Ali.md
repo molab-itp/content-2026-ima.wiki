@@ -223,3 +223,17 @@ The following screenshots show different stages into the app:
 # NotIKEA
 
 Kindly find the documentation and details in the following slides : 
+https://canva.link/26ckdr9xhwxb9z9
+
+### Progress:
+
+As of now the app works as intended, including the backend server which performs CRUD operations as intended. I am happy with the progress and how far I have managed to come. The idea is purpose driven and was inspired by struggling individuals we see around us. This app is not a direct solution to most of the problems out there, but an attempt to somewhat make a difference!
+
+### Problems:
+
+There were many issues at the start, but the only known issue left is the stability and reliability of the LIDAR scan. It has been improved significantly, and doesn't crash anymore, however in a rare occurrence tends to go haywire!
+
+### Questions:
+NA
+### Plan:
+Improve reliablity and take it to the app store!

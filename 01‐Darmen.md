@@ -298,7 +298,7 @@ Total hours: 30
 
 # week 13
 
-**homework13 (10/12/2026)**
+**homework13 (DD/MM/2026)**
 
 **final project - final version**
 
@@ -330,12 +330,49 @@ I asked my friends **Amina** and **Mukhlisa** to try the app on my iPhone. I did
 
 The main thing I learned from testing is that **every app shows its billing page differently**, so the scanner can't be perfect. That's why it only fills in what it's sure about and leaves the rest empty, instead of guessing wrong.
 
+**How I built it (and how I used AI)**
+
+I used AI tools as a **tutor and helper**, mainly **Claude**, plus **ChatGPT** for the early plan and the mascot. For each feature, Claude gave me code in small pieces with explanations. I put each piece into the right files in Xcode myself, built the app, and tested it on my iPhone. I used Apple's documentation and tutorials to understand how the code works and why it's written that way.
+
+- **Planning:** ChatGPT helped me write a big feature list at the start. It was way too much for one project, so I cut it down to the features that were actually useful and built them one small step at a time.
+- **Mascot and app icon:** the mascot, a round purple character with a notification bell, was **inspired by Grokbot**. I made the image using **ChatGPT**, removed the background on my Mac for the in-app version, and used the original as the app icon.
+  - [Apple Docs: Configuring your app icon](https://developer.apple.com/documentation/xcode/configuring-your-app-icon)
+- **Saving subscriptions:** subscriptions are saved on the phone with **SwiftData**, so they stay after closing the app.
+  - [WWDC23: Meet SwiftData](https://developer.apple.com/videos/play/wwdc2023/10187/)
+  - [Hacking with Swift: SwiftData by Example](https://www.hackingwithswift.com/quick-start/swiftdata)
+- **Editing and deleting:** tap a row to edit it, swipe left to delete it. Edits save automatically through SwiftData.
+  - [Apple Docs: onDelete](https://developer.apple.com/documentation/swiftui/dynamicviewcontent/ondelete(perform:))
+- **Screenshot scanning:**
+  1. **PhotosPicker** lets you choose a screenshot.
+  2. Apple's **Vision** reads the text, on the phone itself.
+  3. My parser finds the name (known services and clue words), the price (with **Regex**) and the date (with **NSDataDetector**).
+
+  Claude helped write the parser, and after user testing I worked with it to fix the cases that went wrong.
+  - [Apple Docs: Recognizing Text in Images](https://developer.apple.com/documentation/vision/recognizing-text-in-images)
+  - [Apple Docs: PhotosPicker](https://developer.apple.com/documentation/photosui/photospicker)
+  - [Apple Docs: NSDataDetector](https://developer.apple.com/documentation/foundation/nsdatadetector)
+  - [Apple Docs: Regex](https://developer.apple.com/documentation/swift/regex)
+- **Reminders:** the app schedules **local notifications** at 9:00 AM a few days before each payment. The "how many days before" setting is saved with **AppStorage**.
+  - [Apple Docs: Scheduling a notification locally from your app](https://developer.apple.com/documentation/usernotifications/scheduling-a-notification-locally-from-your-app)
+  - [Hacking with Swift: Scheduling local notifications](https://www.hackingwithswift.com/books/ios-swiftui/scheduling-local-notifications)
+  - [Apple Docs: AppStorage](https://developer.apple.com/documentation/swiftui/appstorage)
+- **Moving payment dates forward:** I used Apple's **Calendar** instead of just adding 30 days, so it works with short months and leap years.
+  - [Apple Docs: Calendar](https://developer.apple.com/documentation/foundation/calendar)
+- **Spending chart:** a donut chart made with **Swift Charts** (`SectorMark`).
+  - [WWDC23: Explore pie charts and interactivity in Swift Charts](https://developer.apple.com/videos/play/wwdc2023/10037/)
+  - [Apple Docs: SectorMark](https://developer.apple.com/documentation/charts/sectormark)
+- **What I decided and did myself:**
+  - chose which features to build and which to skip (for example, no loading screen, and no online AI API for scanning, so it's free and private),
+  - designed the look of the app (dark theme, purple colors) and came up with the mascot idea,
+  - set up the project, assets and app icon in Xcode,
+  - ran the user testing and decided what to change based on it.
+
 **What was hard**
 
-- **Screenshot scanning:** reading the text was easy with Apple's Vision, but understanding it was hard (see the testing table).
-- **Curly braces:** pasting code in the wrong place moved a `}` and gave confusing errors like "Expected declaration". I learned to double-click a `{` in Xcode to see where its block ends.
-- **Changing saved data:** fixing a typo in how data was saved made the old data unreadable, so I had to delete the app and start over.
-- **Dates:** "one month after Jan 31" isn't simple, because months have different lengths. Apple's Calendar handles this correctly.
+- **Screenshot scanning:** reading the text was easy with Vision, but understanding it was hard (see the testing table).
+- **Curly braces:** pasting code in the wrong place moved a `}` and gave confusing errors like "Expected declaration". I used Claude to understand these errors, fixed them myself, and learned to double-click a `{` in Xcode to see where its block ends.
+- **Changing saved data:** fixing a typo in how data was saved ("Montly" → "Monthly") made the old data unreadable, so I had to delete the app and start over.
+- **Dates:** "one month after Jan 31" isn't simple, because months have different lengths.
 - **Testing notifications:** I couldn't wait days for a reminder, so I temporarily made it fire after 10 seconds.
 
 **Next steps**
@@ -347,8 +384,8 @@ The main thing I learned from testing is that **every app shows its billing page
 5. **Other currencies** (€, £, ₸), not only dollars.
 6. **Split cost** for shared plans like Spotify Duo, so only my share is counted.
 7. **Scan several screenshots at once.**
-8. **More user testing** with other people, and more services and clue words in the scanner.
+8. **More user testing** with more people, and more services and clue words in the scanner.
 
 **Reflection**
 
-I started with a simple list of subscriptions and ended up with an app I actually want to use. The most useful features turned out to be the small ones: reminders, and dates that update themselves. Building the scanner taught me that the hard part of a "smart" feature isn't the technology, it's all the messy real-world cases.
+I started with a simple list of subscriptions and ended up with an app I actually want to use. The most useful features turned out to be the small ones: reminders, and dates that update themselves. Building the scanner taught me that the hard part of a "smart" feature isn't the technology, it's all the messy real-world cases. AI made it possible to build features I couldn't have written alone yet, but I still had to understand where the code goes, why it breaks, and how to test it on a real phone.

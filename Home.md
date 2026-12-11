@@ -17,6 +17,7 @@ Welcome to the content-2026-ima wiki!
 - Amina -- [PocketDJ](https://github.com/am13870/molab-2026-ima-amina/tree/main/week13)
 - darmen --[renew](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/renew)
 - Lucy --[habitabull](https://github.com/wl3512-lab/habitabull-ios)
+- Silvia -- [week13](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/PawHome/DOCUMENTATION.md)
 ## Week 12 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/12_workshop.md#homework-week12)

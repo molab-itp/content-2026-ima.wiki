@@ -422,3 +422,6 @@ References:
 **final project**
 
 [Pocket DJ](https://github.com/am13870/molab-2026-ima-amina/tree/main/week13)
+
+<img width="634" height="604" alt="Screenshot 2026-12-11 at 09 37 00" src="https://github.com/user-attachments/assets/ea4050ad-48df-4f74-8b36-c8e37390e681" />
+

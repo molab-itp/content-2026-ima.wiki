@@ -295,3 +295,63 @@ Total hours: 30
 - The biggest feature this week is **screenshot scanning**. You pick a screenshot of a subscription page, and the app reads the text with Apple's Vision framework, all on the phone, with nothing uploaded. Then it fills in the name, price, billing and date.
 - Scanning was the hardest part. I tested it with my real Spotify and Claude screenshots, and both had problems at first. Spotify never writes "Spotify" on the page, only the logo, so I added clue words like "Premium Student". The Claude page says "usage every week", so the app thought it was a weekly subscription. It also picked up "$100 in API credits" as the price. I changed the app to only trust exact billing phrases like "/month", and to skip lines about credits. If the app can't find something, it leaves the field empty instead of guessing.
 - Next steps: grouping the list into "This week / This month / Later", a home screen widget, and a way to mark subscriptions as cancelled and see how much money you saved.
+
+# week 13
+
+**homework13 (DD/MM/2026)**
+
+**final project - final version**
+
+- This week I finished **Renew** and wrote the full documentation for it (README in the `renew` folder: features, how the app works, the main files, how scanning and reminders work, and how to run it).
+- The final app can:
+  - track subscriptions,
+  - show monthly and yearly spending,
+  - show what's due in the next 7 days,
+  - show a spending chart by category,
+  - read subscription details from a screenshot,
+  - send reminders before things renew,
+  - move payment dates forward by itself after each renewal.
+- Everything works offline and stays on the phone. There are no accounts, no internet and no bank connection.
+
+**User testing**
+
+I tested the app on my own iPhone with my real subscriptions and screenshots. Most of my changes came from things that went wrong while I was using it:
+
+| What happened when testing | What I changed |
+|---|---|
+| I scanned my Spotify screenshot and the name stayed empty. The page never says "Spotify", it only shows the logo, and the scanner can only read text. | I added "clue words". If the screen says "Premium Student" or "Your Library", the app knows it's Spotify. |
+| I scanned my Claude billing page and it said the subscription was **weekly**. The page says "usage every week", which is about limits, not billing. | The app now only trusts exact billing phrases like "/month", "per year" or "weekly". |
+| The same Claude page made the app pick **$100** as the price. That was "$100 in API credits", not what I pay. | The scanner now skips lines about "credits" or "balance". |
+| The Claude page doesn't show the real price at all, so I could save a subscription for $0. | The price field now starts empty. Save stays disabled until a price is entered, and an orange hint says "Enter a price to save". |
+| The price field started with "0", which I had to delete every time. | The field starts empty and shows a gray placeholder instead. |
+| It was easy to add the same subscription twice, for example by scanning the same screenshot again. | The app now asks "You already have Spotify. Add anyway?" |
+| After a payment date passed, the row said "date has passed" forever, and the reminder stopped. | Dates now move forward by themselves (Dec 30 → Jan 30), and reminders follow the new date. |
+| Reminders always came 3 days before, which was too early for some subscriptions. | I added a Settings screen where you choose on the day, 1, 3 or 7 days before. Free trials also get an extra reminder 1 day before they end. |
+
+<!-- If a friend tested the app, add 1–2 rows here, e.g.:
+| My friend didn't understand what the chart showed. | I added a title above it: "Monthly spending by category". | -->
+
+The main thing I learned from testing is that **every app shows its billing page differently**, so the scanner can't be perfect. That's why it only fills in what it's sure about and leaves the rest empty for the user, instead of guessing wrong.
+
+**What was hard**
+
+- **Screenshot scanning:** reading the text was easy with Apple's Vision, but understanding it was hard (see the testing table).
+- **Curly braces:** pasting code in the wrong place moved a `}` and gave confusing errors like "Expected declaration". I learned to double-click a `{` in Xcode to see where its block ends.
+- **Changing saved data:** fixing a typo in how data was saved made the old data unreadable, so I had to delete the app and start over.
+- **Dates:** "one month after Jan 31" isn't simple, because months have different lengths. Apple's Calendar handles this correctly.
+- **Testing notifications:** I couldn't wait days for a reminder, so I temporarily made it fire after 10 seconds.
+
+**Next steps**
+
+1. **Group the list** into "This week / Within a month / Later", so urgent renewals are at the top.
+2. **Home screen widget** that shows the next renewal without opening the app.
+3. **Mark as cancelled and track savings**, so the app shows how much money I saved by cancelling.
+4. **"Manage subscription" button** that opens the service's cancel page.
+5. **Other currencies** (€, £, ₸), not only dollars.
+6. **Split cost** for shared plans like Spotify Duo, so only my share is counted.
+7. **Scan several screenshots at once.**
+8. **More user testing** with other people, and more services and clue words in the scanner.
+
+**Reflection**
+
+I started with a simple list of subscriptions and ended up with an app I actually want to use. The most useful features turned out to be the small ones: reminders, and dates that update themselves. Building the scanner taught me that the hard part of a "smart" feature isn't the technology, it's all the messy real-world cases.

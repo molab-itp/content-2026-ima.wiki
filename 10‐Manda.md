@@ -146,3 +146,25 @@ I also added location. Photos from the library already have GPS stored inside th
 
 ### Questions
 - Should I switch to the newer MapKit to get rid of the warnings, or is it fine to keep the class sample's version?
+
+
+## Week 13
+
+### Progress
+This week I finished most of the features from my list. Each day can now hold many photos instead of one, which my professor suggested doing with an array. The photos swipe left and right like an Instagram post (a [TabView with the .page style](https://developer.apple.com/documentation/swiftui/pagetabviewstyle)), and each one shows where and when it was taken in its corner. The time comes from the photo's EXIF metadata, read with [ImageIO](https://developer.apple.com/documentation/imageio), the same way as the GPS. The drawing editor opens right after you take or pick a photo, an X asks "Delete this photo?" before deleting ([confirmationDialog](https://developer.apple.com/documentation/swiftui/view/confirmationdialog(_:ispresented:titlevisibility:actions:))), and every day has a note. The calendar is now the home screen. It opens on today, greys out future days, and shows the selected day read-only, with an Edit button that opens the day view. For pronunciation, recording plays a real person saying the word. I downloaded 86 recordings from Wikimedia Commons with a Python script and credited them in [CREDITS.txt](https://github.com/M-Manda/molab-2026-ima-manda_/blob/main/FinalProject/CREDITS.txt). The 4 words without a recording use Apple's voice instead. You can also record yourself, based on [10-SpeakUp](https://github.com/molab-itp/10-SpeakUp).
+
+I also added "More information" with an example sentence for every word, and a 10 m rule: if you take a photo within 10 m of an old one, the app says "Ah, visiting your favorite place again" and suggests trying somewhere new, but you can upload anyway. There's a vocab test where you pick the photo you took for a word. Right answers glow green and wrong ones glow red, using the glow from my week 6 Simon Says, and a wrong answer shows the meaning. My week 2 Dino Game now runs at the bottom of the calendar and the day view, and the app has an icon: the dino holding a camera. I cleaned up the project from 19 files to 9, and removed the parts of the 09-Location sample I didn't use. Finally, I wrote the [README](https://github.com/M-Manda/molab-2026-ima-manda_/blob/main/FinalProject/README.md) (how to build and test, sources, lessons learned) and an [AI usage log](https://github.com/M-Manda/molab-2026-ima-manda_/blob/main/FinalProject/AI_USAGE.md). [FinalProject](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/FinalProject)
+
+### Problems
+- Changing from one photo per day to an array meant changing every screen and deleting the app to start my saved data over. Next time I'd design the data first.
+- Downloading the recordings took three versions of the script. The first site's audio links were broken (404), and Wikimedia said I was asking too fast (429), so the script now waits and tries again.
+- A build error: Xcode still looking for a file I had moved.
+
+### Plans
+- Add widget
+- Multiple users in the future if I add mongolian version so that I can use it with my mom (probably the only person who'll use the app regularly).
+- Record the 4 missing words myself (sonder, murmuration, viridian, saudade)
+
+### Questions
+- The map code from 09-Location shows deprecation warnings. I'm leaving it there, but would it be a problem in the future? It probably would right?
+- I decided to drop Firebase to finish the other features well. Is it OK if the final has no multi-user part, even though my proposal had it?

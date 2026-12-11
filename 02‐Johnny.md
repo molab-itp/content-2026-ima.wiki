@@ -214,7 +214,7 @@ Additional cities, online rankings, and updates for temporary exhibitions would 
 - [Apple — MapKit for SwiftUI](https://developer.apple.com/documentation/mapkit/mapkit-for-swiftui)
 - [Apple — Location Accuracy](https://developer.apple.com/documentation/corelocation/cllocation/horizontalaccuracy)
 - [The Metropolitan Museum of Art Collection API](https://metmuseum.github.io/)
-```
+
 
 # Week 11 — JohnnyC
 

@@ -307,10 +307,11 @@ Total hours: 30
   - track subscriptions,
   - show monthly and yearly spending,
   - show what's due in the next 7 days,
-  - show a spending chart by category,
+  - show a tappable spending chart by category,
   - read subscription details from a screenshot,
   - send reminders before things renew,
   - move payment dates forward by itself after each renewal.
+- Tapping the big purple spending card opens an **All Subscriptions** page, where subscriptions are grouped into **This week**, **Within a month** and **Later**.
 - Everything works offline and stays on the phone. There are no accounts, no internet and no bank connection.
 
 **User testing**
@@ -323,12 +324,15 @@ I asked my friends **Amina** and **Mukhlisa** to try the app on my iPhone. I did
 | Mukhlisa | Scanning a Claude billing page said the subscription was **weekly**, because the page says "usage every week". | The app now only trusts exact billing phrases like "/month", "per year" or "weekly". |
 | Mukhlisa | The same Claude page made the app pick **$100** as the price. That was "$100 in API credits", not the real price. | The scanner now skips lines about "credits" or "balance". |
 | Mukhlisa | The Claude page doesn't show the real price, so the subscription could be saved for $0. | Save stays disabled until a price is entered, with an orange hint "Enter a price to save". |
+| Mukhlisa | She wanted to tap the big purple card with the total ($103/month, $1,200/year) to see all her subscriptions, instead of scrolling past everything on the home screen. | The purple card now opens an **All Subscriptions** page. The home screen became a clean dashboard (total, this week, chart), and the full list is grouped into This week / Within a month / Later. |
+| Mukhlisa | She wanted to tap the chart to see what percentage of her spending is AI, Streaming, etc. | The chart is now **tappable**. The selected slice pops out, the others fade, and the middle shows the category, its % and its monthly cost. The categories under the chart can be tapped too. |
+| Mukhlisa | She suggested a **calendar view** of renewals, for when nothing is coming up in the next 7 days. | Good idea, but bigger than the time I had left, so I moved it to Next steps. |
 | me | The price field started with "0", which had to be deleted every time. | The field now starts empty, with a gray placeholder. |
 | me | It was easy to add the same subscription twice, for example by scanning the same screenshot again. | The app now asks "You already have Spotify. Add anyway?" |
 | me | After a payment date passed, the row said "date has passed" and the reminder stopped. | Dates now move forward by themselves (Dec 30 → Jan 30), and reminders follow. |
 | me | Reminders always came 3 days before, which didn't fit everyone. | Added Settings: on the day, 1, 3 or 7 days before. Free trials also get a reminder 1 day before they end. |
 
-The main thing I learned from testing is that **every app shows its billing page differently**, so the scanner can't be perfect. That's why it only fills in what it's sure about and leaves the rest empty, instead of guessing wrong.
+The main thing I learned from testing is that **every app shows its billing page differently**, so the scanner can't be perfect. That's why it only fills in what it's sure about and leaves the rest empty, instead of guessing wrong. Mukhlisa's feedback also showed me that the home screen was trying to do too much, and splitting it into a dashboard plus a separate list made the app feel cleaner.
 
 **How I built it (and how I used AI)**
 
@@ -340,7 +344,8 @@ I used AI tools as a **tutor and helper**, mainly **Claude**, plus **ChatGPT** f
 - **Saving subscriptions:** subscriptions are saved on the phone with **SwiftData**, so they stay after closing the app.
   - [WWDC23: Meet SwiftData](https://developer.apple.com/videos/play/wwdc2023/10187/)
   - [Hacking with Swift: SwiftData by Example](https://www.hackingwithswift.com/quick-start/swiftdata)
-- **Editing and deleting:** tap a row to edit it, swipe left to delete it. Edits save automatically through SwiftData.
+- **All Subscriptions page:** the purple card is wrapped in a **NavigationLink**, so tapping it opens a new page. That page splits subscriptions into three groups using one small function that finds "subscriptions renewing between X and Y days from now". Tap a row to edit it, swipe left to delete it.
+  - [Apple Docs: NavigationLink](https://developer.apple.com/documentation/swiftui/navigationlink)
   - [Apple Docs: onDelete](https://developer.apple.com/documentation/swiftui/dynamicviewcontent/ondelete(perform:))
 - **Screenshot scanning:**
   1. **PhotosPicker** lets you choose a screenshot.
@@ -358,11 +363,12 @@ I used AI tools as a **tutor and helper**, mainly **Claude**, plus **ChatGPT** f
   - [Apple Docs: AppStorage](https://developer.apple.com/documentation/swiftui/appstorage)
 - **Moving payment dates forward:** I used Apple's **Calendar** instead of just adding 30 days, so it works with short months and leap years.
   - [Apple Docs: Calendar](https://developer.apple.com/documentation/foundation/calendar)
-- **Spending chart:** a donut chart made with **Swift Charts** (`SectorMark`).
+- **Tappable spending chart:** a donut chart made with **Swift Charts** (`SectorMark`). **chartAngleSelection** tells the app *where* around the circle you tapped, as a number like "27 out of 45". A small loop adds up the slices one by one until it passes that number, and that's the slice under your finger. The selected slice pops out, the others fade, and the middle shows its percentage.
   - [WWDC23: Explore pie charts and interactivity in Swift Charts](https://developer.apple.com/videos/play/wwdc2023/10037/)
   - [Apple Docs: SectorMark](https://developer.apple.com/documentation/charts/sectormark)
+  - [Apple Docs: chartAngleSelection](https://developer.apple.com/documentation/swiftui/view/chartangleselection(value:))
 - **What I decided and did myself:**
-  - chose which features to build and which to skip (for example, no loading screen, and no online AI API for scanning, so it's free and private),
+  - chose which features to build and which to skip (for example, no loading screen, no calendar for now, and no online AI API for scanning, so it's free and private),
   - designed the look of the app (dark theme, purple colors) and came up with the mascot idea,
   - set up the project, assets and app icon in Xcode,
   - ran the user testing and decided what to change based on it.
@@ -370,14 +376,15 @@ I used AI tools as a **tutor and helper**, mainly **Claude**, plus **ChatGPT** f
 **What was hard**
 
 - **Screenshot scanning:** reading the text was easy with Vision, but understanding it was hard (see the testing table).
-- **Curly braces:** pasting code in the wrong place moved a `}` and gave confusing errors like "Expected declaration". I used Claude to understand these errors, fixed them myself, and learned to double-click a `{` in Xcode to see where its block ends.
+- **Curly braces:** pasting code in the wrong place moved a `}` and gave confusing errors like "Expected declaration". Once, a misplaced `}` even put one piece of my code *inside* another, which only broke later when a new page needed it. I used Claude to understand these errors, fixed them myself, and learned to double-click a `{` in Xcode to see where its block ends.
+- **Replacing code carefully:** when I made the purple card tappable, I accidentally deleted the lines that painted it purple, and it turned black. I learned to check exactly where a block starts and ends before replacing it.
 - **Changing saved data:** fixing a typo in how data was saved ("Montly" → "Monthly") made the old data unreadable, so I had to delete the app and start over.
 - **Dates:** "one month after Jan 31" isn't simple, because months have different lengths.
 - **Testing notifications:** I couldn't wait days for a reminder, so I temporarily made it fire after 10 seconds.
 
 **Next steps**
 
-1. **Group the list** into "This week / Within a month / Later", so urgent renewals are at the top.
+1. **Calendar view** (Mukhlisa's idea): a month grid with dots on renewal days, and tapping a day shows what's due.
 2. **Home screen widget** that shows the next renewal without opening the app.
 3. **Mark as cancelled and track savings**, so the app shows how much money I saved by cancelling.
 4. **"Manage subscription" button** that opens the service's cancel page.
@@ -388,4 +395,4 @@ I used AI tools as a **tutor and helper**, mainly **Claude**, plus **ChatGPT** f
 
 **Reflection**
 
-I started with a simple list of subscriptions and ended up with an app I actually want to use. The most useful features turned out to be the small ones: reminders, and dates that update themselves. Building the scanner taught me that the hard part of a "smart" feature isn't the technology, it's all the messy real-world cases. AI made it possible to build features I couldn't have written alone yet, but I still had to understand where the code goes, why it breaks, and how to test it on a real phone.
+I started with a simple list of subscriptions and ended up with an app I actually want to use. The most useful features turned out to be the small ones: reminders, and dates that update themselves. User testing changed the app more than I expected. Amina and Mukhlisa found problems I would never have noticed alone, and Mukhlisa's ideas made the home screen much cleaner. Building the scanner taught me that the hard part of a "smart" feature isn't the technology, it's all the messy real-world cases. AI made it possible to build features I couldn't have written alone yet, but I still had to understand where the code goes, why it breaks, and how to test it on a real phone.

@@ -521,7 +521,9 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 - **Documentation is complete:** the [README](https://github.com/maggiesapplejuice/chud#readme) now covers how to try it, how it works, sources, lessons learned and possible next steps, and [PROMPTS.md](https://github.com/maggiesapplejuice/chud/blob/main/PROMPTS.md) maps each AI prompt to the code it produced.
 - **Buildable:** the iOS app builds in Xcode, and all 24 backend tests pass.
 - **Testable by another person:** download it from the App Store, or open `ios/LeaveNow.xcodeproj` and run the simulator with `-demo` (no server or sign-in needed).
-- **Friend testing:** 2–3 friends who take the subway installed Chud from the App Store and used it for real trips. Their main feedback: they wanted more ways to customize the character instead of only the blueberry. So Chud 2.0 has 18 fruit chuds to pick from (Settings → your chud), and build 20 asks you to pick yours right after sign-in.
+- **Friend testing:** 2–3 friends who take the subway installed Chud from the App Store and used it for real trips. Their feedback, and what I changed:
+  - **More ways to customize the character** instead of only the blueberry → Chud 2.0 has 18 fruit chuds to pick from (Settings → your chud), and build 20 asks you to pick yours right after sign-in.
+  - **The app should know when you leave the house** instead of you tapping "I'm leaving" → Chud 2.0 notices when you walk out of Home (location "Always") and marks you as left, with an Undo. The button only shows up if you don't allow location.
 
 **Problems**
 

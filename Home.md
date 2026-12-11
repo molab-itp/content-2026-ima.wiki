@@ -9,6 +9,7 @@ Welcome to the content-2026-ima wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week13)
 - lucastricanico -- [Marmor final: AI journal with marbles](https://github.com/molab-itp/content-2026-ima/wiki/06%E2%80%90Lucas#week-13), [repo (private)](https://github.com/lucastricanico/marmor)
 - Manda -- [VocabADay](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/FinalProject)
+- maggiesapplejuice -- [Chud final: leave for the subway at the exact second](https://github.com/molab-itp/content-2026-ima/wiki/07%E2%80%90Maggie#week-14), [repo (private)](https://github.com/maggiesapplejuice/chud), [App Store](https://apps.apple.com/us/app/chud-five-more-minutes/id6841809224)
 
 ## Week 12 Homework
 

@@ -506,3 +506,46 @@ I'm changing my final project. SOS (Weeks 4–10) stays in this repo as my homew
 - Is it worth going through Google's verification before the final, or is iPhone calendar enough for the demo?
 - When there's no signal underground, is it better to warn people before they go down, or to just trust the last plan?
 - For a real app, should the server move off the free VM, and what would you use?
+
+---
+
+## week 14
+
+**Repo:** [maggiesapplejuice/chud](https://github.com/maggiesapplejuice/chud) (private) · [commits](https://github.com/maggiesapplejuice/chud/commits/main) · [App Store](https://apps.apple.com/us/app/chud-five-more-minutes/id6841809224)
+
+**Progress**
+
+- **Chud 2.0 (build 19):** "ways to go" lets you tap any train, later train, other route or walking to take it instead, with "back to chud's pick" to undo. Chud notices when you walk out of Home and marks you as left (with Undo). You can pick your chud from 18 fruit mascots.
+- **Build 20:** onboarding asks you to pick your chud right after sign-in.
+- **Google Calendar:** set up getchud.vercel.app so Google can verify the domain, and Google sign-in now shows for a list of chosen test users while verification is pending.
+- **Documentation is complete:** the [README](https://github.com/maggiesapplejuice/chud#readme) now covers how to try it, how it works, sources, lessons learned and possible next steps, and [PROMPTS.md](https://github.com/maggiesapplejuice/chud/blob/main/PROMPTS.md) maps each AI prompt to the code it produced.
+- **Buildable:** the iOS app builds in Xcode, and all 24 backend tests pass.
+- **Testable by another person:** download it from the App Store, or open `ios/LeaveNow.xcodeproj` and run the simulator with `-demo` (no server or sign-in needed).
+- **Friend testing:** 2–3 friends who take the subway installed Chud from the App Store and used it for real trips. Their main feedback: they wanted more ways to customize the character instead of only the blueberry. So Chud 2.0 has 18 fruit chuds to pick from (Settings → your chud), and build 20 asks you to pick yours right after sign-in.
+
+**Problems**
+
+- Google's verification still isn't finished, so most people use the iPhone calendar (which already includes Google accounts added on the phone).
+- Alerts still depend on one free Google Cloud VM.
+- No signal underground means late changes can't always reach the phone.
+
+**Plans**
+
+- Final presentation: demo video, live App Store app, how the leave-time engine works.
+- After the class: finish Google verification, then anywhere-to-anywhere routing and buses (full list in the README's next steps).
+
+**Questions**
+
+- For the presentation, is a recorded demo enough, or should I show a live trip on the phone?
+- Would it be better to move more of the planning onto the phone so it works without my server?
+
+**Sources** (also in the [README](https://github.com/maggiesapplejuice/chud#sources))
+
+- Data: [MTA real-time GTFS feeds](https://api.mta.info/), [MTA static subway GTFS](https://rrgtfsfeeds.s3.amazonaws.com/gtfs_subway.zip)
+- Apple: [SwiftUI](https://developer.apple.com/documentation/swiftui), [ActivityKit](https://developer.apple.com/documentation/activitykit), [WidgetKit](https://developer.apple.com/documentation/widgetkit), [EventKit](https://developer.apple.com/documentation/eventkit), [Core Location](https://developer.apple.com/documentation/corelocation), [MapKit](https://developer.apple.com/documentation/mapkit), [User Notifications](https://developer.apple.com/documentation/usernotifications), [APNs](https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns), [Sign in with Apple](https://developer.apple.com/sign-in-with-apple/), [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), [privacy manifest](https://developer.apple.com/documentation/bundleresources/privacy-manifest-files)
+- Server: [FastAPI](https://fastapi.tiangolo.com/), [Uvicorn](https://www.uvicorn.org/), [SQLAlchemy](https://www.sqlalchemy.org/), [HTTPX](https://www.python-httpx.org/), [PyJWT](https://pyjwt.readthedocs.io/), [gtfs-realtime-bindings](https://github.com/MobilityData/gtfs-realtime-bindings), [icalendar](https://github.com/collective/icalendar), [recurring-ical-events](https://github.com/niccokunzmann/python-recurring-ical-events), [pytest](https://pytest.org/), [Google Cloud free tier](https://cloud.google.com/free), [sslip.io](https://sslip.io/), [Vercel](https://vercel.com/), [Google Calendar API](https://developers.google.com/calendar), [Claude API](https://docs.anthropic.com/)
+- Fonts ([Google Fonts](https://fonts.google.com/), [SIL Open Font License](https://openfontlicense.org/)): [Permanent Marker](https://fonts.google.com/specimen/Permanent+Marker), [Patrick Hand](https://fonts.google.com/specimen/Patrick+Hand), [Gochi Hand](https://fonts.google.com/specimen/Gochi+Hand), [Mynerve](https://fonts.google.com/specimen/Mynerve)
+- Learning and help: [Hacking with Swift: 100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui), [molab-itp/content-2026-ima](https://github.com/molab-itp/content-2026-ima), [Claude](https://claude.ai/) and [Claude Code](https://claude.com/claude-code) as a coding assistant
+- **AI prompts → code:** [PROMPTS.md](https://github.com/maggiesapplejuice/chud/blob/main/PROMPTS.md) lists every prompt I gave Claude, the commit it led to and the files it changed
+
+**Lessons learned and next steps:** see the [README](https://github.com/maggiesapplejuice/chud#lessons-learned).

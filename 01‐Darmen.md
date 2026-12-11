@@ -282,7 +282,7 @@ Total hours: 30
 
 # week 12
 
-**homework12 (DD/MM/2026)**
+**homework12 (04/12/2026)**
 
 **final project - progress**
 

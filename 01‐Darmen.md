@@ -265,3 +265,37 @@ Total hours: 30
 - I plan to build it with SwiftUI, MapKit, Core Location, AVFoundation, and Firebase for storing notes and audio.
 - The main challenges will be GPS accuracy around tall buildings and demoing it in class, so I will leave notes in the classroom ahead of time.
 - If I have extra time, I will add a notification when you walk past a note.
+
+# week 11
+
+**homework11 (20/11/2026)**
+
+**final project - progress**
+
+[First prototype](LINK-TO-VIDEO-OR-SCREENSHOT)
+
+- This week I started my final project, **Renew**, an app that helps you keep track of your subscriptions (Spotify, Netflix, ChatGPT, etc.) so you don't get surprised by charges you forgot about.
+- I set up the data model with SwiftData. Each subscription has a name, price, billing cycle (weekly, monthly or yearly), category, next payment date and a free trial toggle. The app saves everything on the phone, so the list stays after you close the app.
+- The main screen shows how much you spend per month in big numbers, and how much that is per year. Weekly and yearly subscriptions are converted to a monthly amount, so everything can be added together fairly.
+- Below the total there's a list of all subscriptions, sorted by the closest payment date. Each row shows the price, the billing cycle and a countdown like "Renews in 3 days" or "Renews tomorrow". Free trials are shown in orange, with "Trial ends" instead of "Renews".
+- The + button opens a form where you can add a new subscription.
+- I also created empty files for the reminders and the spending chart, which I plan to build next.
+- Problems I noticed in this version: I made a typo in "Monthly", the form doesn't let you choose a category yet, and there's no way to edit or delete a subscription. These are the first things I will fix next week.
+
+# week 12
+
+**homework12 (DD/MM/2026)**
+
+**final project - progress**
+
+[Second version](LINK-TO-VIDEO-OR-SCREENSHOT)
+
+- This week I turned the prototype into a full working app. I fixed the "Monthly" typo and added the missing category picker. Fixing the typo taught me that changing how saved data looks is risky: old data no longer matched, and I had to delete the app and start fresh.
+- I gave the app its own look: a dark theme with purple colors, all stored in one Theme file so I can change them in one place. I also added a mascot, a round purple character with a bell, which floats gently on the screen and is also the app icon.
+- You can now tap a subscription to edit it, or swipe left to delete it. The app warns you if you try to add a subscription you already have, and you can't save one without a price.
+- I added reminders. The app sends a notification a few days before something renews, and in Settings you can choose 1, 3 or 7 days before, or on the day. Free trials get an extra reminder one day before they end, since that's the last chance to cancel. To test this without waiting days, I temporarily set the reminder to show after 10 seconds.
+- Payment dates now move forward by themselves. When a renewal date passes, the app jumps it to the next one (Dec 30 → Jan 30). I used Apple's Calendar for this, so it works with short months and leap years.
+- The home screen now has a "Coming up this week" card that shows the real amount you'll be charged in the next 7 days, and a donut chart showing which categories cost the most.
+- The biggest feature this week is **screenshot scanning**. You pick a screenshot of a subscription page, and the app reads the text with Apple's Vision framework, all on the phone, with nothing uploaded. Then it fills in the name, price, billing and date.
+- Scanning was the hardest part. I tested it with my real Spotify and Claude screenshots, and both had problems at first. Spotify never writes "Spotify" on the page, only the logo, so I added clue words like "Premium Student". The Claude page says "usage every week", so the app thought it was a weekly subscription. It also picked up "$100 in API credits" as the price. I changed the app to only trust exact billing phrases like "/month", and to skip lines about credits. If the app can't find something, it leaves the field empty instead of guessing.
+- Next steps: grouping the list into "This week / This month / Later", a home screen widget, and a way to mark subscriptions as cancelled and see how much money you saved.

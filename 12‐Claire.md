@@ -200,6 +200,10 @@ Challenge: I had issue with scraping The New Yorkers copies because of copyright
 - Requirements: imported the `SafariServices` framework. Saving images relies on the Photo Library Additions permission already in the app's Info settings.
 
 **Carousel Animation for Cover View Mode (UI enhancement)**
+
+
+
+
 **Liquid Glass Effect**
 Learned that Apple introduced Liquid Glass as its navigation-layer material system so it's for controls that float above content.
 # Week 14 (Final Project Presentation)

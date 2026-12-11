@@ -18,6 +18,8 @@ Welcome to the content-2026-ima wiki!
 - darmen --[renew](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/renew)
 - Lucy --[habitabull](https://github.com/wl3512-lab/habitabull-ios)
 - Silvia -- [week13](https://github.com/SilviaZzz1/molab-2026-ima-FinalProject-Silvia/blob/main/PawHome/DOCUMENTATION.md)
+- siksaka -- [week 13](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week13)
+
 ## Week 12 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/12_workshop.md#homework-week12)
@@ -38,7 +40,7 @@ Welcome to the content-2026-ima wiki!
 - Ali Noor [week12]()
 - john -- [week12](https://github.com/oddhorse/album-ranker/tree/main)
 - lucy -- [week 12 HabitaBull progress](https://github.com/molab-itp/content-2026-ima/wiki/05%E2%80%90Lucy#week-12-habitabull-planks-cardio-and-saying-your-week), [repo](https://github.com/wl3512-lab/habitabull-ios)
-- siksaka -- [week 13](https://github.com/siksakas/molab-2026-ima-siksakas/tree/main/Week13)
+
 
 ## Week 11 Homework
 

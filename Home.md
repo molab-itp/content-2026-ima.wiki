@@ -16,6 +16,7 @@ Welcome to the content-2026-ima wiki!
 - Ali Noor -- [notIKEA](https://github.com/molab-itp/content-2026-ima/wiki/11%E2%80%90Ali#week13)
 - Amina -- [PocketDJ](https://github.com/am13870/molab-2026-ima-amina/tree/main/week13)
 - darmen --[renew](https://github.com/darveloff/molab-2026-ima-darmen/tree/main/renew)
+- Lucy --[habitabull](https://github.com/wl3512-lab/habitabull-ios)
 ## Week 12 Homework
 
 - [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/12_workshop.md#homework-week12)

@@ -11,6 +11,7 @@ Welcome to the content-2026-ima wiki!
 - Manda -- [VocabADay](https://github.com/M-Manda/molab-2026-ima-manda_/tree/main/FinalProject)
 - maggiesapplejuice -- [Chud final: leave for the subway at the exact second](https://github.com/molab-itp/content-2026-ima/wiki/07%E2%80%90Maggie#week-14), [repo (private)](https://github.com/maggiesapplejuice/chud), [App Store](https://apps.apple.com/us/app/chud-five-more-minutes/id6841809224)
 - Mukhlisa -- [week 13](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%2013)
+- ryan -- [tug-of-war](https://github.com/jiruiryanhan/molab-tug-of-war)
 
 ## Week 12 Homework
 

@@ -13,6 +13,7 @@ Welcome to the content-2026-ima wiki!
 - Mukhlisa -- [week 13](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%2013)
 - ryan -- [tug-of-war](https://github.com/jiruiryanhan/molab-tug-of-war)
 - Claire -- [ZineForlife](https://github.com/hungrykoala3/MoLAB-Final/tree/main/Zine)
+- Ali Noor -- [notIKEA](https://github.com/molab-itp/content-2026-ima/wiki/11%E2%80%90Ali#week13)
 
 ## Week 12 Homework
 

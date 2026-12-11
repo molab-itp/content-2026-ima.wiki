@@ -272,8 +272,6 @@ Total hours: 30
 
 **final project - progress**
 
-[First prototype](LINK-TO-VIDEO-OR-SCREENSHOT)
-
 - This week I started my final project, **Renew**, an app that helps you keep track of your subscriptions (Spotify, Netflix, ChatGPT, etc.) so you don't get surprised by charges you forgot about.
 - I set up the data model with SwiftData. Each subscription has a name, price, billing cycle (weekly, monthly or yearly), category, next payment date and a free trial toggle. The app saves everything on the phone, so the list stays after you close the app.
 - The main screen shows how much you spend per month in big numbers, and how much that is per year. Weekly and yearly subscriptions are converted to a monthly amount, so everything can be added together fairly.
@@ -287,8 +285,6 @@ Total hours: 30
 **homework12 (DD/MM/2026)**
 
 **final project - progress**
-
-[Second version](LINK-TO-VIDEO-OR-SCREENSHOT)
 
 - This week I turned the prototype into a full working app. I fixed the "Monthly" typo and added the missing category picker. Fixing the typo taught me that changing how saved data looks is risky: old data no longer matched, and I had to delete the app and start fresh.
 - I gave the app its own look: a dark theme with purple colors, all stored in one Theme file so I can change them in one place. I also added a mascot, a round purple character with a bell, which floats gently on the screen and is also the app icon.

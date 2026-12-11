@@ -236,4 +236,4 @@ There were many issues at the start, but the only known issue left is the stabil
 ### Questions:
 NA
 ### Plan:
-Improve reliablity and take it to the app store!
+Improve reliability and take it to the app store!

@@ -59,6 +59,7 @@ Welcome to the content-2026-ima wiki!
 - Mukhlisa -- [week 11](https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%2011/week%2011)
 - Silvia -- [week11](https://github.com/molab-itp/content-2026-ima/wiki/15%E2%80%90Silvia-Zhou)
 - Johnny -- [Week11](https://github.com/JohnnyChen535/molar-2026-IMA-JohnnyC/tree/main/FinalProject)
+- Claire -- [Week 11](https://github.com/molab-itp/content-2026-ima/wiki/12%E2%80%90Claire#week-11-13-final-project-development-weeks)
 
 ## Week 10 Homework
 

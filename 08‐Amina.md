@@ -436,39 +436,41 @@ References:
 
 **Code references**
 
-* Apple Developer: sample code and articles
-[Building an audio sequencer to arrange and play clips](https://developer.apple.com/documentation/avfaudio/building-an-audio-sequencer-to-arrange-and-play-clips)
-[AVAEMixerSample (README)](https://developer-mdn.apple.com/library/archive/samplecode/AVAEMixerSample/Listings/README_md.html)
-[Performing offline audio processing](https://developer.apple.com/documentation/avfaudio/performing-offline-audio-processing)
+_**Apple Developer: sample code and articles**_
+* [Building an audio sequencer to arrange and play clips](https://developer.apple.com/documentation/avfaudio/building-an-audio-sequencer-to-arrange-and-play-clips)
+* [AVAEMixerSample (README)](https://developer-mdn.apple.com/library/archive/samplecode/AVAEMixerSample/Listings/README_md.html)
+* [Performing offline audio processing](https://developer.apple.com/documentation/avfaudio/performing-offline-audio-processing)
 
-* Apple Developer: audio documentation
-[AVAudioEngine](https://developer.apple.com/documentation/avfaudio/avaudioengine)
-[AVAudioPlayerNode](https://developer.apple.com/documentation/avfaudio/avaudioplayernode)
-[AVAudioUnitVarispeed](https://developer.apple.com/documentation/avfaudio/avaudiounitvarispeed)
-[AVAudioUnitDistortion](https://developer.apple.com/documentation/avfaudio/avaudiounitdistortion)
-[AVAudioUnitDistortion: wetDryMix](https://developer.apple.com/documentation/avfaudio/avaudiounitdistortion/wetdrymix)
+_**Apple Developer: audio documentation**_
+* [AVAudioEngine](https://developer.apple.com/documentation/avfaudio/avaudioengine)
+* [AVAudioPlayerNode](https://developer.apple.com/documentation/avfaudio/avaudioplayernode)
+* [AVAudioUnitVarispeed](https://developer.apple.com/documentation/avfaudio/avaudiounitvarispeed)
+* [AVAudioUnitDistortion](https://developer.apple.com/documentation/avfaudio/avaudiounitdistortion)
+* [AVAudioUnitDistortion: wetDryMix](https://developer.apple.com/documentation/avfaudio/avaudiounitdistortion/wetdrymix)
 
-* Apple Developer: SwiftUI and system documentation
-[ButtonStyle](https://developer.apple.com/documentation/swiftui/buttonstyle)
-[contextMenu(menuItems:)](https://developer.apple.com/documentation/swiftui/view/contextmenu(menuitems:))
-[swipeActions(edge:allowsFullSwipe:content:)](https://developer.apple.com/documentation/swiftui/view/swipeactions(edge:allowsfullswipe:content:))
-[sheet(isPresented:onDismiss:content:)](https://developer.apple.com/documentation/swiftui/view/sheet(ispresented:ondismiss:content:))
-[presentationDetents(_:)](https://developer.apple.com/documentation/swiftui/view/presentationdetents(_:))
-[dismiss](https://developer.apple.com/documentation/swiftui/environmentvalues/dismiss)
-[ToolbarItemPlacement](https://developer.apple.com/documentation/swiftui/toolbaritemplacement)
-[trim(from:to:)](https://developer.apple.com/documentation/swiftui/shape/trim(from:to:))
-[ShareLink](https://developer.apple.com/documentation/swiftui/sharelink)
-[asyncAfter(deadline:execute:)](https://developer.apple.com/documentation/dispatch/dispatchqueue/asyncafter(deadline:execute:))
+_**Apple Developer: SwiftUI and system documentation**_
+* [ButtonStyle](https://developer.apple.com/documentation/swiftui/buttonstyle)
+* [contextMenu(menuItems:)](https://developer.apple.com/documentation/swiftui/view/contextmenu(menuitems:))
+* [swipeActions(edge:allowsFullSwipe:content:)](https://developer.apple.com/documentation/swiftui/view/swipeactions(edge:allowsfullswipe:content:))
+* [sheet(isPresented:onDismiss:content:)](https://developer.apple.com/documentation/swiftui/view/sheet(ispresented:ondismiss:content:))
+* [presentationDetents(_:)](https://developer.apple.com/documentation/swiftui/view/presentationdetents(_:))
+* [dismiss](https://developer.apple.com/documentation/swiftui/environmentvalues/dismiss)
+* [ToolbarItemPlacement](https://developer.apple.com/documentation/swiftui/toolbaritemplacement)
+* [trim(from:to:)](https://developer.apple.com/documentation/swiftui/shape/trim(from:to:))
+* [ShareLink](https://developer.apple.com/documentation/swiftui/sharelink)
+* [asyncAfter(deadline:execute:)](https://developer.apple.com/documentation/dispatch/dispatchqueue/asyncafter(deadline:execute:))
 
-* Apple Developer Forum
-[Renaming a UIDocument in iCloud](https://developer.apple.com/forums/thread/88695)
-AudioKit Cookbook
-[Drums.swift](https://github.com/AudioKit/Cookbook/blob/main/Cookbook/CookbookCommon/Sources/CookbookCommon/Recipes/MiniApps/Drums.swift)
-[Reverb.swift](https://github.com/AudioKit/Cookbook/blob/main/Cookbook/CookbookCommon/Sources/CookbookCommon/Recipes/Reverbs/Reverb.swift)
+_**Apple Developer Forum**_
+* [Renaming a UIDocument in iCloud](https://developer.apple.com/forums/thread/88695)
 
-* Class materials
-VoiceRecorder sample
-The class audio sample
+_**AudioKit Cookbook**_
+* [Drums.swift](https://github.com/AudioKit/Cookbook/blob/main/Cookbook/CookbookCommon/Sources/CookbookCommon/Recipes/MiniApps/Drums.swift)
+* [Reverb.swift](https://github.com/AudioKit/Cookbook/blob/main/Cookbook/CookbookCommon/Sources/CookbookCommon/Recipes/Reverbs/Reverb.swift)
+
+_**Class materials**_
+* VoiceRecorder sample
+* The class audio sample
 
 **Process screenshots**
+
 <img width="400" height="256" alt="Screenshot 2026-12-02 at 11 33 28" src="https://github.com/user-attachments/assets/0140bde3-f459-4274-806e-f6e22b10b2e3" />

@@ -433,7 +433,7 @@ References:
 * Following professor’s comments from the in-class demonstration, I added a way to rename samples in the Library. Swiping a sample from the left shows a rename button, which opens a pop-up with the current name ready to edit, while swiping from the right still deletes. The name is part of the file name, so renaming a sample renames its file, keeping the category. Empty names, names containing “/”, and names already used in the same category are not accepted. If a renamed sample is already on a mixer pad, the pad is updated, too, so it shows the new name and the sample cannot be added to the grid twice.
 * Before the final presentation from the phone I added the microphone permission and an app icon. I have been regularly using the app myself, extending the collection of samples and trying different soundscape combinations. A few of my friends shared that they had been thinking about purchasing a portable sound mixer, but did not want to spend their money on it, so they installed my app (built from my laptop for now) and are using it regularly, too. I am considering getting an Apple Developer account and publishing it on AppStore in the future.
 
-/n
+<br>
 
 **Code references**
 

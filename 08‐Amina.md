@@ -472,7 +472,7 @@ _**Class materials**_
 * VoiceRecorder sample
 * The class audio sample
 
-
+<br>
 
 **Process screenshots**
 
@@ -480,68 +480,68 @@ _**Class materials**_
 
 _First version of the Home Screen_
 
-
+<br>
 
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 10 38 40" src="https://github.com/user-attachments/assets/f3b735f0-cab2-4a30-a218-f33ef9407792" />
 
 _First version of the Record page_
 
-
+<br>
 
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 10 39 03" src="https://github.com/user-attachments/assets/d6207ad4-0ba5-402e-a394-1602150d8015" />
 
 _First version of the Library page_
 
-
+<br>
 
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 10 39 49" src="https://github.com/user-attachments/assets/c51dc02d-4118-4135-b879-601f69e4cfb8" />
 
 _First version of the Pads_
 
 
-
+<br>
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 11 05 08" src="https://github.com/user-attachments/assets/8330846e-102b-41f9-aca5-f1a7f80473ba" />
 
 _First version of the Song_
 
-
+<br>
 
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 11 05 25" src="https://github.com/user-attachments/assets/23a8464c-cea6-4083-8303-18ed4c8da545" />
 
 _Song export_
-
+<br>
 
 
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 10 38 52" src="https://github.com/user-attachments/assets/95cf1971-f228-482f-9c8e-180b3a3e4331" />
 
 _Updated Record page - custom categories_
 
-
+<br>
 
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 10 39 13" src="https://github.com/user-attachments/assets/3c80ceb5-94c3-46d7-855a-d195e0b14fb2" />
 
 _Updated Pads (empty)_
 
-
+<br>
 
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 10 39 21" src="https://github.com/user-attachments/assets/f362fc2f-0ffc-43a8-9190-904f76940d1f" />
 
 _Filling Pads_
 
-
+<br>
 
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 10 39 34" src="https://github.com/user-attachments/assets/bdf37922-0f71-4d8f-bfa2-e6012f43d20d" />
 
 _Pads filled_
 
-
+<br>
 
 <img width="400" height="256" alt="Screenshot 2026-12-02 at 11 33 28" src="https://github.com/user-attachments/assets/0140bde3-f459-4274-806e-f6e22b10b2e3" />
 <img width="400" height="256" alt="Screenshot 2026-12-02 at 12 03 19" src="https://github.com/user-attachments/assets/fa5bc88e-5dfe-49f0-ab3e-c124769e0b69" />
 
 _Designing the Home Screen illustration_
 
-
+<br>
 
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 12 05 20" src="https://github.com/user-attachments/assets/f187ff54-ef87-42b7-86ec-3697a693dae3" />
 <img width="193" height="385" alt="Screenshot 2026-12-02 at 12 04 17" src="https://github.com/user-attachments/assets/bebe46bd-77ab-4bf2-b33e-ae437123618d" />

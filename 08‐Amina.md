@@ -425,3 +425,50 @@ References:
 
 <img width="634" height="604" alt="Screenshot 2026-12-11 at 09 37 00" src="https://github.com/user-attachments/assets/ea4050ad-48df-4f74-8b36-c8e37390e681" />
 
+* This week I finished the app’s UI, so every page now matches the Home Screen I designed in Illustrator. The Home Screen uses my illustration as a background image that is zoomed to fill any iPhone screen. The record button in the pocket is a separate image that scales by the same amount as the background, so it always stays centered on the drawing. Library and Mixer are pill-shaped buttons at the bottom of the screen.
+* All other pages share one style: light grey background, Helvetica Neue for all text, thin black outlines, pill and circle shapes for buttons and controls. The colours come from a limited palette of seven colours from the illustration (pink, denim, sky blue, red, yellow, grey and brown), saved in Assets so that every page uses exactly the same shades. The app is also locked to light mode to make the colours stay as designed.
+* To keep consistent I created two reusable button styles: a pill and a circle, each with a black outline and a fill colour I can choose. They are used for every button in the app, and they shrink slightly when pressed. Apple’s segmented controls (the Pads/Song tabs, song length, and the library filter) cannot be restyled, so I replaced them with rows of pill buttons where the selected one is filled with colour.
+* Each category now uses a colour from the palette, and text and icons are black on every colour, so everything stays readable. On the Record page, the chosen category tile is filled with its colour and has a thicker outline. The “saved” note is now a white pill with a black outline instead of a green one.
+* On the Mixer page pads are always filled with their category colour. The selected pad gets a thicker outline, and a playing pad gets the thickest one, so you can see what is playing at a glance. The same idea is used on the Song tab, where the part of the song that is playing right now is outlined.
+* Following professor’s comments from the in-class demonstration, I added a way to rename samples in the Library. Swiping a sample from the left shows a rename button, which opens a pop-up with the current name ready to edit, while swiping from the right still deletes. The name is part of the file name, so renaming a sample renames its file, keeping the category. Empty names, names containing “/”, and names already used in the same category are not accepted. If a renamed sample is already on a mixer pad, the pad is updated, too, so it shows the new name and the sample cannot be added to the grid twice.
+* Before the final presentation from the phone I added the microphone permission and an app icon. I have been regularly using the app myself, extending the collection of samples and trying different soundscape combinations. A few of my friends shared that they had been thinking about purchasing a portable sound mixer, but did not want to spend their money on it, so they installed my app (built from my laptop for now) and are using it regularly, too. I am considering getting an Apple Developer account and publishing it on AppStore in the future.
+
+
+**Code references**
+
+* Apple Developer: sample code and articles
+[Building an audio sequencer to arrange and play clips](https://developer.apple.com/documentation/avfaudio/building-an-audio-sequencer-to-arrange-and-play-clips)
+[AVAEMixerSample (README)](https://developer-mdn.apple.com/library/archive/samplecode/AVAEMixerSample/Listings/README_md.html)
+[Performing offline audio processing](https://developer.apple.com/documentation/avfaudio/performing-offline-audio-processing)
+
+* Apple Developer: audio documentation
+[AVAudioEngine](https://developer.apple.com/documentation/avfaudio/avaudioengine)
+[AVAudioPlayerNode](https://developer.apple.com/documentation/avfaudio/avaudioplayernode)
+[AVAudioUnitVarispeed](https://developer.apple.com/documentation/avfaudio/avaudiounitvarispeed)
+[AVAudioUnitDistortion](https://developer.apple.com/documentation/avfaudio/avaudiounitdistortion)
+[AVAudioUnitDistortion: wetDryMix](https://developer.apple.com/documentation/avfaudio/avaudiounitdistortion/wetdrymix)
+
+* Apple Developer: SwiftUI and system documentation
+[ButtonStyle](https://developer.apple.com/documentation/swiftui/buttonstyle)
+[contextMenu(menuItems:)](https://developer.apple.com/documentation/swiftui/view/contextmenu(menuitems:))
+[swipeActions(edge:allowsFullSwipe:content:)](https://developer.apple.com/documentation/swiftui/view/swipeactions(edge:allowsfullswipe:content:))
+[sheet(isPresented:onDismiss:content:)](https://developer.apple.com/documentation/swiftui/view/sheet(ispresented:ondismiss:content:))
+[presentationDetents(_:)](https://developer.apple.com/documentation/swiftui/view/presentationdetents(_:))
+[dismiss](https://developer.apple.com/documentation/swiftui/environmentvalues/dismiss)
+[ToolbarItemPlacement](https://developer.apple.com/documentation/swiftui/toolbaritemplacement)
+[trim(from:to:)](https://developer.apple.com/documentation/swiftui/shape/trim(from:to:))
+[ShareLink](https://developer.apple.com/documentation/swiftui/sharelink)
+[asyncAfter(deadline:execute:)](https://developer.apple.com/documentation/dispatch/dispatchqueue/asyncafter(deadline:execute:))
+
+* Apple Developer Forum
+[Renaming a UIDocument in iCloud](https://developer.apple.com/forums/thread/88695)
+AudioKit Cookbook
+[Drums.swift](https://github.com/AudioKit/Cookbook/blob/main/Cookbook/CookbookCommon/Sources/CookbookCommon/Recipes/MiniApps/Drums.swift)
+[Reverb.swift](https://github.com/AudioKit/Cookbook/blob/main/Cookbook/CookbookCommon/Sources/CookbookCommon/Recipes/Reverbs/Reverb.swift)
+
+* Class materials
+VoiceRecorder sample
+The class audio sample
+
+** Process screenshots **
+<img width="1512" height="982" alt="Screenshot 2026-12-02 at 11 33 28" src="https://github.com/user-attachments/assets/0140bde3-f459-4274-806e-f6e22b10b2e3" />

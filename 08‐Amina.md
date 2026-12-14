@@ -470,5 +470,5 @@ AudioKit Cookbook
 VoiceRecorder sample
 The class audio sample
 
-** Process screenshots **
-<img width="1512" height="982" alt="Screenshot 2026-12-02 at 11 33 28" src="https://github.com/user-attachments/assets/0140bde3-f459-4274-806e-f6e22b10b2e3" />
+**Process screenshots**
+<img width="400" height="256" alt="Screenshot 2026-12-02 at 11 33 28" src="https://github.com/user-attachments/assets/0140bde3-f459-4274-806e-f6e22b10b2e3" />

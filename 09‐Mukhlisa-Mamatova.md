@@ -52,6 +52,12 @@ project: https://github.com/Mukhlisa09/molar-2026-ima-mm13942/tree/main/week%205
 
 progress and issues: this week I continued working with last week's project to expand it with the class examples. I added App storage so it remembers the sound picked last time. furthermore, I added motion detection on phone, so when you shake your phone the timer resets. some of the issues I ran into was figuring out all the class materials because I skipped the previous classing it took me some time to cover all the examples. 
 
+# week 6
+
+- This iteration of the app introduces a simple journaling experience called "Daily Wins". It allows users to record small daily achievements and positive moments by adding short text entries. Users can view their previous entries in a list and delete them when needed. The main idea is to encourage users to appreciate small accomplishments and keep track of their personal progress.
+- I used SwiftUI to build the interface, with a custom Win struct to represent each entry. I also implemented Identifiable to display entries in a List and @State to update the interface whenever a new entry is added or deleted. For data persistence, I used Codable to encode and decode entries into JSON format and FileManager to save and load the data locally, so entries remain available after restarting the app.
+- One challenging step was implementing JSON saving and loading and making sure the data was updated whenever an entry was added or deleted.
+
 # week 7
 
 Progress: I started from my diary app code and rebuilt it into a photo editing app. The app now lets me pick a photo from my library with PhotosPicker, apply four Core Image filters (Sepia, Blur, Pixelate, Noir), and change the filter strength with a slider. I also added a caption feature that draws small text onto the bottom of the photo, and a share button that saves or shares the finished picture with the caption included.
@@ -63,6 +69,11 @@ Photo Filters is a simple iPhone app built with SwiftUI. You pick a photo, choos
 
 Issues: I got the error “Cannot find type ‘UIImage’ in scope” because Xcode was set to run on a Mac. I fixed it by switching the run destination to an iPhone simulator. The Xcode preview can’t open the real photo library, so I had to test in the Simulator instead. Very long captions run off the edge of the photo. A future improvement would be to make the text wrap or shrink to fit.
 
+# week 8
+
+- I created an app that introduces video manipulation functionality. It allows users to select videos from their photo library, preview them, and experiment with different visual filters and effects. Users can adjust filter intensity and modify the appearance of their videos, creating different visual results from the original footage.
+- I based the project on the camera and video manipulation examples discussed in class, particularly 08-CameraRecorder and 07-Instafilter. I explored Apple's media frameworks, including SwiftUI for the interface, PhotosPicker for selecting videos, and AVFoundation for working with video content. I also explored how Core Image filters can be applied to media to change its visual appearance.
+- One challenging step was understanding how video processing differs from image processing, especially when applying filters to a moving video while maintaining smooth playback.
 
 # week 9
 
